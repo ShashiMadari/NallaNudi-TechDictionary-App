@@ -34,7 +34,7 @@ import android.widget.Toast
 import android.net.ConnectivityManager
 import android.net.NetworkCapabilities
 import android.content.Context
-
+import com.example.nallanudibridgedictionaryfortechnicalterms.ui.home.WordOfDaySection
 fun isInternetAvailable(context: Context): Boolean {
     val cm = context.getSystemService(Context.CONNECTIVITY_SERVICE) as ConnectivityManager
     val network = cm.activeNetwork ?: return false
@@ -82,6 +82,7 @@ fun HomeScreen(
                 Brush.verticalGradient(
                     colors = listOf(
                         Color(0xFFFFF3E0),
+                        Color(0xFFFFCC80),
                         Color(0xFFFFE0B2),
                         Color(0xFFFFFFFF)
                     )
@@ -708,6 +709,9 @@ fun HomeScreen(
 
             Spacer(modifier = Modifier.height(20.dp))
 
+            WordOfDaySection(db = db)
+
+            Spacer(modifier = Modifier.height(20.dp))
             Row(
                 modifier = Modifier.fillMaxWidth().padding(top = 16.dp),
                 horizontalArrangement = Arrangement.End

@@ -62,6 +62,7 @@ fun SavedScreen(
                 Brush.verticalGradient(
                     colors = listOf(
                         Color(0xFFFFF3E0),
+                        Color(0xFFFFCC80),
                         Color(0xFFFFE0B2),
                         Color(0xFFFFFFFF)
                     )

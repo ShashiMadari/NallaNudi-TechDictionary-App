@@ -13,7 +13,7 @@ suspend fun getAIResult(word: String): AIResult {
 
     val model = GenerativeModel(
         modelName = "gemini-2.5-flash",
-        apiKey = "AIzaSyDT2nj6d2zJVlp_GMqasAM6Ac5vo-XbF44"
+        apiKey = "AIzaSyA1iCV14UjQupWecTJgmuTDH_7FtY8WVlE"
     )
 
     val prompt = """

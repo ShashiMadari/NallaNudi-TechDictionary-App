@@ -646,7 +646,7 @@
     "englishWord": "Liquidity",
     "kannadaMeaning": "ನಗದು ಲಭ್ಯತೆ (ಲಿಕ್ವಿಡಿಟಿ)",
     "englishExplanation": "The ease with which an asset can be converted into cash.",
-    "kannadaMeaning": "ಆಸ್ತಿಯನ್ನು ಸುಲಭವಾಗಿ ನಗದಾಗಿ ಪರಿವರ್ತಿಸಬಲ್ಲ ಸಾಮರ್ಥ್ಯ.",
+    "kannadaExplanation": "ಆಸ್ತಿಯನ್ನು ಸುಲಭವಾಗಿ ನಗದಾಗಿ ಪರಿವರ್ತಿಸಬಲ್ಲ ಸಾಮರ್ಥ್ಯ.",
     "englishExample": "Savings accounts have high liquidity compared to real estate.",
     "kannadaExample": "ರಿಯಲ್ ಎಸ್ಟೇಟ್‌ಗೆ ಹೋಲಿಸಿದರೆ ಉಳಿತಾಯ ಖಾತೆಗಳು ಹೆಚ್ಚಿನ ಲಿಕ್ವಿಡಿಟಿ ಹೊಂದಿವೆ."
   },
@@ -1279,7 +1279,7 @@
     "englishWord": "Physiotherapy",
     "kannadaMeaning": "ಭೌತಚಿಕಿತ್ಸೆ (ಫಿಸಿಯೋಥೆರಪಿ)",
     "englishExplanation": "The treatment of disease, injury, or deformity by physical methods such as massage or exercise.",
-    "kannadaMeaning": "ವ್ಯಾಯಾಮ ಅಥವಾ ಮಸಾಜ್‌ನಂತಹ ಭೌತಿಕ ವಿಧಾನಗಳ ಮೂಲಕ ಮಾಡುವ ಚಿಕಿತ್ಸೆ.",
+    "kannadaExplanation": "ವ್ಯಾಯಾಮ ಅಥವಾ ಮಸಾಜ್‌ನಂತಹ ಭೌತಿಕ ವಿಧಾನಗಳ ಮೂಲಕ ಮಾಡುವ ಚಿಕಿತ್ಸೆ.",
     "englishExample": "Physiotherapy helped him walk again after the accident.",
     "kannadaExample": "ಅಪಘಾತದ ನಂತರ ಅವರು ಮತ್ತೆ ನಡೆಯಲು ಭೌತಚಿಕಿತ್ಸೆ ಸಹಾಯ ಮಾಡಿತು."
   },
@@ -1640,7 +1640,7 @@
     "englishWord": "Antibody",
     "kannadaMeaning": "ಪ್ರತಿಕಾಯ (ಆಂಟಿಬಾಡಿ)",
     "englishExplanation": "A blood protein produced in response to and counteracting a specific antigen.",
-    "kannadaMeaning": "ರೋಗಕಾರಕಗಳನ್ನು ಎದುರಿಸಲು ದೇಹವು ಉತ್ಪಾದಿಸುವ ರಕ್ಷಣಾತ್ಮಕ ಪ್ರೋಟೀನ್.",
+    "kannadaExplanation": "ರೋಗಕಾರಕಗಳನ್ನು ಎದುರಿಸಲು ದೇಹವು ಉತ್ಪಾದಿಸುವ ರಕ್ಷಣಾತ್ಮಕ ಪ್ರೋಟೀನ್.",
     "englishExample": "Antibodies protect the body from viruses.",
     "kannadaExample": "ಪ್ರತಿಕಾಯಗಳು ವೈರಸ್‌ಗಳಿಂದ ದೇಹವನ್ನು ರಕ್ಷಿಸುತ್ತವೆ."
   },
@@ -2699,7 +2699,7 @@
     "englishWord": "Revenue Recognition",
     "kannadaMeaning": "ಆದಾಯ ಗುರುತಿಸುವಿಕೆ",
     "englishExplanation": "An accounting principle that outlines the specific conditions under which revenue is recognized or accounted for.",
-    "kannadaMeaning": "ಯಾವ ಸಮಯದಲ್ಲಿ ಆದಾಯವನ್ನು ಅಧಿಕೃತವಾಗಿ ದಾಖಲಿಸಬೇಕು ಎಂದು ತಿಳಿಸುವ ಲೆಕ್ಕಪರಿಶೋಧನಾ ನಿಯಮ.",
+    "kannadaExplanation": "ಯಾವ ಸಮಯದಲ್ಲಿ ಆದಾಯವನ್ನು ಅಧಿಕೃತವಾಗಿ ದಾಖಲಿಸಬೇಕು ಎಂದು ತಿಳಿಸುವ ಲೆಕ್ಕಪರಿಶೋಧನಾ ನಿಯಮ.",
     "englishExample": "Accurate revenue recognition is vital for financial reporting.",
     "kannadaExample": "ಹಣಕಾಸಿನ ವರದಿಗಾಗಿ ನಿಖರವಾದ ಆದಾಯ ಗುರುತಿಸುವಿಕೆ ಅತ್ಯಗತ್ಯ."
   },
@@ -2805,7 +2805,7 @@
     "englishExplanation": "A measurement of the type of acceleration that causes a perception of weight.",
     "kannadaExample": "ತೂಕದ ಅನುಭವವನ್ನು ನೀಡುವ ವೇಗವರ್ಧನೆಯ ಅಳತೆ.",
     "englishExample": "Fighter pilots experience high G-force during sharp turns.",
-    "kannadaExample": "ಫೈಟರ್ ಪೈಲಟ್‌ಗಳು ತಿರುವುಗಳ ಸಮಯದಲ್ಲಿ ಹೆಚ್ಚಿನ ಜಿ-ಫೋರ್ಸ್ ಅನ್ನು ಅನುಭವಿಸುತ್ತಾರೆ."
+    "kannadaExplanation" : "ಫೈಟರ್ ಪೈಲಟ್‌ಗಳು ತಿರುವುಗಳ ಸಮಯದಲ್ಲಿ ಹೆಚ್ಚಿನ ಜಿ-ಫೋರ್ಸ್ ಅನ್ನು ಅನುಭವಿಸುತ್ತಾರೆ."
   },
   {
     "englishWord": "Hypoxia",
@@ -3597,7 +3597,7 @@
     "englishWord": "Photon",
     "kannadaMeaning": "ಫೋಟಾನ್ (ಬೆಳಕಿನ ಕಣ)",
     "englishExplanation": "A particle representing a quantum of light or other electromagnetic radiation.",
-    "kannadaExample": "ಬೆಳಕಿನ ಮೂಲಭೂತ ಶಕ್ತಿಯನ್ನು ಪ್ರತಿನಿಧಿಸುವ ಕಣ.",
+    "kannadaExplanation": "ಬೆಳಕಿನ ಮೂಲಭೂತ ಶಕ್ತಿಯನ್ನು ಪ್ರತಿನಿಧಿಸುವ ಕಣ.",
     "englishExample": "Solar panels convert photons from the sun into electricity.",
     "kannadaExample": "ಸೌರ ಫಲಕಗಳು ಸೂರ್ಯನ ಫೋಟಾನ್‌ಗಳನ್ನು ವಿದ್ಯುತ್ ಆಗಿ ಪರಿವರ್ತಿಸುತ್ತವೆ."
   },
@@ -4728,7 +4728,7 @@
       "englishWord": "Interoperability",
       "kannadaMeaning": "ಅಂತರ್-ಕಾರ್ಯಸಾಧ್ಯತೆ",
       "englishExplanation": "The ability of computer systems or software to exchange and make use of information.",
-      "kannadaMeaning": "ವಿವಿಧ ಕಂಪ್ಯೂಟರ್ ವ್ಯವಸ್ಥೆಗಳು ಅಥವಾ ಸಾಫ್ಟ್‌ವೇರ್‌ಗಳು ಪರಸ್ಪರ ಮಾಹಿತಿ ವಿನಿಮಯ ಮಾಡಿಕೊಳ್ಳುವ ಮತ್ತು ಬಳಸುವ ಸಾಮರ್ಥ್ಯ.",
+      "kannadaExplanation": "ವಿವಿಧ ಕಂಪ್ಯೂಟರ್ ವ್ಯವಸ್ಥೆಗಳು ಅಥವಾ ಸಾಫ್ಟ್‌ವೇರ್‌ಗಳು ಪರಸ್ಪರ ಮಾಹಿತಿ ವಿನಿಮಯ ಮಾಡಿಕೊಳ್ಳುವ ಮತ್ತು ಬಳಸುವ ಸಾಮರ್ಥ್ಯ.",
       "englishExample": "The lack of interoperability between healthcare systems can hinder patient care.",
       "kannadaExample": "ಆರೋಗ್ಯ ರಕ್ಷಣಾ ವ್ಯವಸ್ಥೆಗಳ ನಡುವೆ ಅಂತರ್-ಕಾರ್ಯಸಾಧ್ಯತೆಯ ಕೊರತೆಯು ರೋಗಿಗಳ ಆರೈಕೆಗೆ ಅಡ್ಡಿಯಾಗಬಹುದು."
     },
@@ -4768,7 +4768,7 @@
       "englishWord": "Non-Disclosure Agreement (NDA)",
       "kannadaMeaning": "ರಹಸ್ಯ ಕಾಪಾಡುವ ಒಪ್ಪಂದ (ಎನ್‌ಡಿಎ)",
       "englishExplanation": "A legal contract between at least two parties that outlines confidential material, knowledge, or information.",
-      "kannadaMeaning": "ಮಾಹಿತಿಯನ್ನು ಗೌಪ್ಯವಾಗಿ ಇಡಲು ಎರಡು ವ್ಯಕ್ತಿಗಳು ಅಥವಾ ಕಂಪನಿಗಳ ನಡುವೆ ನಡೆಯುವ ಕಾನೂನುಬದ್ಧ ಒಪ್ಪಂದ.",
+      "kannadaExplanation": "ಮಾಹಿತಿಯನ್ನು ಗೌಪ್ಯವಾಗಿ ಇಡಲು ಎರಡು ವ್ಯಕ್ತಿಗಳು ಅಥವಾ ಕಂಪನಿಗಳ ನಡುವೆ ನಡೆಯುವ ಕಾನೂನುಬದ್ಧ ಒಪ್ಪಂದ.",
       "englishExample": "Employees often sign an NDA to protect the company's trade secrets.",
       "kannadaExample": "ಕಂಪನಿಯ ವ್ಯವಹಾರ ರಹಸ್ಯಗಳನ್ನು ರಕ್ಷಿಸಲು ಉದ್ಯೋಗಿಗಳು ಸಾಮಾನ್ಯವಾಗಿ ಎನ್‌ಡಿಎಗೆ ಸಹಿ ಹಾಕುತ್ತಾರೆ."
     },
@@ -5955,7 +5955,7 @@
       "englishWord": "Liquid Crystal Display (LCD)",
       "kannadaMeaning": "ಲಿಕ್ವಿಡ್ ಕ್ರಿಸ್ಟಲ್ ಡಿಸ್ಪ್ಲೇ (ಎಲ್.ಸಿ.ಡಿ)",
       "englishExplanation": "A flat-panel display technology that uses the light-modulating properties of liquid crystals.",
-      "kannadaMeaning": "ದ್ರವ ಸ್ಫಟಿಕಗಳ ಬೆಳಕಿನ ಗುಣಗಳನ್ನು ಬಳಸಿ ಚಿತ್ರಗಳನ್ನು ಪ್ರದರ್ಶಿಸುವ ಪರದೆ ತಂತ್ರಜ್ಞಾನ.",
+      "kannadaExplanation": "ದ್ರವ ಸ್ಫಟಿಕಗಳ ಬೆಳಕಿನ ಗುಣಗಳನ್ನು ಬಳಸಿ ಚಿತ್ರಗಳನ್ನು ಪ್ರದರ್ಶಿಸುವ ಪರದೆ ತಂತ್ರಜ್ಞಾನ.",
       "englishExample": "Most modern digital watches use an LCD screen to show the time.",
       "kannadaExample": "ಹೆಚ್ಚಿನ ಆಧುನಿಕ ಡಿಜಿಟಲ್ ವಾಚ್‌ಗಳು ಸಮಯ ತೋರಿಸಲು ಎಲ್.ಸಿ.ಡಿ ಪರದೆಯನ್ನು ಬಳಸುತ್ತವೆ."
     },
@@ -6243,7 +6243,7 @@
       "englishWord": "Variable",
       "kannadaMeaning": "ಚರಾಕ್ಷರ / ವ್ಯತ್ಯಯಕಾರಿ (ವೇರಿಯಬಲ್)",
       "englishExplanation": "A value that can change depending on conditions or information passed to the program.",
-      "kannadaMeaning": "ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಅಥವಾ ಗಣಿತದಲ್ಲಿ ಬದಲಾಗಬಹುದಾದ ಮೌಲ್ಯ ಅಥವಾ ಸಂಖ್ಯೆ.",
+      "kannadaExplanation": "ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಅಥವಾ ಗಣಿತದಲ್ಲಿ ಬದಲಾಗಬಹುದಾದ ಮೌಲ್ಯ ಅಥವಾ ಸಂಖ್ಯೆ.",
       "englishExample": "In the code, the variable 'x' stores the user's age.",
       "kannadaExample": "ಕೋಡ್‌ನಲ್ಲಿ, 'x' ಎಂಬ ಚರಾಕ್ಷರವು ಬಳಕೆದಾರರ ವಯಸ್ಸನ್ನು ದಾಖಲಿಸುತ್ತದೆ."
     },
@@ -6789,7 +6789,7 @@
       "englishWord": "Platform as a Service (PaaS)",
       "kannadaMeaning": "ಸೇವೆಯಾಗಿ ವೇದಿಕೆ (ಪಿ.ಎ.ಎ.ಎಸ್)",
       "englishExplanation": "A cloud computing model that provides a platform allowing customers to develop, run, and manage applications.",
-      "kannadaExample": "ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ತಯಾರಿಸಲು ಮತ್ತು ನಡೆಸಲು ಬೇಕಾದ ವೇದಿಕೆಯನ್ನು ಇಂಟರ್ನೆಟ್ ಮೂಲಕ ಒದಗಿಸುವ ಕ್ಲೌಡ್ ಸೇವೆ.",
+      "kannadaExplanation": "ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ತಯಾರಿಸಲು ಮತ್ತು ನಡೆಸಲು ಬೇಕಾದ ವೇದಿಕೆಯನ್ನು ಇಂಟರ್ನೆಟ್ ಮೂಲಕ ಒದಗಿಸುವ ಕ್ಲೌಡ್ ಸೇವೆ.",
       "englishExample": "Heroku is a PaaS that makes it easy to deploy web applications.",
       "kannadaExample": "ವೆಬ್ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಸುಲಭವಾಗಿ ಲೋಡ್ ಮಾಡಲು ಹೆರೋಕು (Heroku) ಒಂದು ಉತ್ತಮ ವೇದಿಕೆಯಾಗಿದೆ."
     },
@@ -7158,7 +7158,7 @@
       "englishWord": "Load Bearing Wall",
       "kannadaMeaning": "ಭಾರ ಹೊರುವ ಗೋಡೆ",
       "englishExplanation": "A wall that is an active structural element of a building, which holds the weight of the elements above it.",
-      "kannadaExample": "ಕಟ್ಟಡದ ಮೇಲಿನ ಭಾಗದ ಭಾರವನ್ನು ಹೊತ್ತು ನಿಲ್ಲುವ ಪ್ರಮುಖ ಗೋಡೆ.",
+      "kannadaExplanation": "ಕಟ್ಟಡದ ಮೇಲಿನ ಭಾಗದ ಭಾರವನ್ನು ಹೊತ್ತು ನಿಲ್ಲುವ ಪ್ರಮುಖ ಗೋಡೆ.",
       "englishExample": "You cannot remove a load bearing wall without installing a support beam first.",
       "kannadaExample": "ಸಪೋರ್ಟ್ ಬೀಮ್ ಅಳವಡಿಸದೆ ಭಾರ ಹೊರುವ ಗೋಡೆಯನ್ನು ತೆಗೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ."
     },
@@ -7847,7 +7847,7 @@
       "englishWord": "Variable",
       "kannadaMeaning": "ಚರಾಂಶ (ವೇರಿಯಬಲ್)",
       "englishExplanation": "A value that can change depending on conditions or information passed to the program.",
-      "kannadaExample": "ಪರಿಸ್ಥಿತಿಗೆ ಅನುಗುಣವಾಗಿ ಬದಲಾಗುವ ಮೌಲ್ಯ ಅಥವಾ ಸಂಖ್ಯೆ.",
+      "kannadaExplanation": "ಪರಿಸ್ಥಿತಿಗೆ ಅನುಗುಣವಾಗಿ ಬದಲಾಗುವ ಮೌಲ್ಯ ಅಥವಾ ಸಂಖ್ಯೆ.",
       "englishExample": "The programmer defined a variable to store the user's age.",
       "kannadaExample": "ಬಳಕೆದಾರರ ವಯಸ್ಸನ್ನು ಸಂಗ್ರಹಿಸಲು ಪ್ರೋಗ್ರಾಮರ್ ಒಂದು ಚರಾಂಶವನ್ನು ಬಳಸಿದನು."
     },
@@ -8233,7 +8233,7 @@
       "englishWord": "Arrhythmia",
       "kannadaMeaning": "ಹೃದಯದ ಲಯ ತಪ್ಪುವಿಕೆ (ಅರಿತ್ಮಿಯಾ)",
       "englishExplanation": "A condition in which the heart beats with an irregular or abnormal rhythm.",
-      "kannadaMeaning": "ಹೃದಯದ ಬಡಿತವು ಕ್ರಮಬದ್ಧವಾಗಿಲ್ಲದೆ ಏರುಪೇರಾಗುವ ಸ್ಥಿತಿ.",
+      "kannadaExplanation": "ಹೃದಯದ ಬಡಿತವು ಕ್ರಮಬದ್ಧವಾಗಿಲ್ಲದೆ ಏರುಪೇರಾಗುವ ಸ್ಥಿತಿ.",
       "englishExample": "The patient was diagnosed with an arrhythmia after experiencing palpitations.",
       "kannadaExample": "ಎದೆಬಡಿತದ ಏರಿಳಿತ ಕಂಡುಬಂದ ಮೇಲೆ ರೋಗಿಗೆ ಅರಿತ್ಮಿಯಾ ಇರುವುದು ದೃಢಪಟ್ಟಿತು."
     },
@@ -8482,7 +8482,7 @@
       "englishWord": "Whiplash",
       "kannadaMeaning": "ಕುತ್ತಿಗೆಯ ಜಕ್ಕನೆ ಪೆಟ್ಟು (ವಿಪ್‌ಲ್ಯಾಶ್)",
       "englishExplanation": "Injury caused by a severe jerk to the head, typically in a car accident.",
-      "kannadaExample": "ಹಠಾತ್ ವೇಗ ಅಥವಾ ಅಪಘಾತದ ಸಂಭ್ರಮದಲ್ಲಿ ತಲೆಯು ವೇಗವಾಗಿ ಮುಂದೆ ಮತ್ತು ಹಿಂದೆ ಚಲಿಸಿ ಕುತ್ತಿಗೆಗೆ ಆಗುವ ಗಾಯ.",
+      "kannadaExplanation": "ಹಠಾತ್ ವೇಗ ಅಥವಾ ಅಪಘಾತದ ಸಂಭ್ರಮದಲ್ಲಿ ತಲೆಯು ವೇಗವಾಗಿ ಮುಂದೆ ಮತ್ತು ಹಿಂದೆ ಚಲಿಸಿ ಕುತ್ತಿಗೆಗೆ ಆಗುವ ಗಾಯ.",
       "englishExample": "He suffered from whiplash after his car was hit from behind.",
       "kannadaExample": "ಕಾರು ಹಿಂಬದಿಯಿಂದ ಡಿಕ್ಕಿ ಹೊಡೆದಾಗ ಅವನ ಕುತ್ತಿಗೆಗೆ ತೀವ್ರವಾದ ವಿಪ್‌ಲ್ಯಾಶ್ ಪೆಟ್ಟಾಯಿತು."
     },
@@ -8788,7 +8788,7 @@
       "englishWord": "Petroglyph",
       "kannadaMeaning": "ಶಿಲಾ ಕೆತ್ತನೆ (ಪೆಟ್ರೋಗ್ಲಿಫ್)",
       "englishExplanation": "A rock carving, especially one made in prehistoric times.",
-      "kannadaMeaning": "ಮುಖ್ಯವಾಗಿ ಇತಿಹಾಸಪೂರ್ವ ಕಾಲದಲ್ಲಿ ಬಂಡೆಗಳ ಮೇಲೆ ಮಾಡಿದ ಕೆತ್ತನೆ.",
+      "kannadaExplanation": "ಮುಖ್ಯವಾಗಿ ಇತಿಹಾಸಪೂರ್ವ ಕಾಲದಲ್ಲಿ ಬಂಡೆಗಳ ಮೇಲೆ ಮಾಡಿದ ಕೆತ್ತನೆ.",
       "englishExample": "Archaeologists found ancient petroglyphs in the desert caves.",
       "kannadaExample": "ಪುರಾತತ್ವಶಾಸ್ತ್ರಜ್ಞರು ಮರುಭೂಮಿಯ ಗುಹೆಗಳಲ್ಲಿ ಪ್ರಾಚೀನ ಶಿಲಾ ಕೆತ್ತನೆಗಳನ್ನು ಪತ್ತೆಹಚ್ಚಿದರು."
     },
@@ -8925,7 +8925,7 @@
       "englishWord": "Nihilism",
       "kannadaMeaning": "ಶೂನ್ಯವಾದ (ನಿಹಿಲಿಸಂ)",
       "englishExplanation": "The rejection of all religious and moral principles, often in the belief that life is meaningless.",
-      "kannadaMeaning": "ಜೀವನಕ್ಕೆ ಯಾವುದೇ ಅರ್ಥವಿಲ್ಲ ಎಂಬ ನಂಬಿಕೆಯೊಂದಿಗೆ ಎಲ್ಲಾ ಧಾರ್ಮಿಕ ಮತ್ತು ನೈತಿಕ ತತ್ವಗಳನ್ನು ತಿರಸ್ಕರಿಸುವ ವಾದ.",
+      "kannadaExplanation": "ಜೀವನಕ್ಕೆ ಯಾವುದೇ ಅರ್ಥವಿಲ್ಲ ಎಂಬ ನಂಬಿಕೆಯೊಂದಿಗೆ ಎಲ್ಲಾ ಧಾರ್ಮಿಕ ಮತ್ತು ನೈತಿಕ ತತ್ವಗಳನ್ನು ತಿರಸ್ಕರಿಸುವ ವಾದ.",
       "englishExample": "Extreme nihilism can lead to a sense of total despair and aimlessness.",
       "kannadaExample": "ತೀವ್ರ ಶೂನ್ಯವಾದವು ಸಂಪೂರ್ಣ ಹತಾಶೆ ಮತ್ತು ಗುರಿಯಿಲ್ಲದ ಜೀವನಕ್ಕೆ ಕಾರಣವಾಗಬಹುದು."
     },
@@ -8965,7 +8965,7 @@
       "englishWord": "Solipsism",
       "kannadaMeaning": "ಸ್ವಮಾತ್ರವಾದ (ಸೋಲಿಪ್ಸಿಸಂ)",
       "englishExplanation": "The view or theory that the self is all that can be known to exist.",
-      "kannadaMeaning": "ತನ್ನ ಅಸ್ತಿತ್ವ ಮಾತ್ರ ಸತ್ಯ ಮತ್ತು ಉಳಿದದ್ದೆಲ್ಲವೂ ಅನಿಶ್ಚಿತ ಎಂಬ ತಾತ್ವಿಕ ಸಿದ್ಧಾಂತ.",
+      "kannadaExplanation": "ತನ್ನ ಅಸ್ತಿತ್ವ ಮಾತ್ರ ಸತ್ಯ ಮತ್ತು ಉಳಿದದ್ದೆಲ್ಲವೂ ಅನಿಶ್ಚಿತ ಎಂಬ ತಾತ್ವಿಕ ಸಿದ್ಧಾಂತ.",
       "englishExample": "Solipsism is an extreme form of subjective idealism.",
       "kannadaExample": "ಸ್ವಮಾತ್ರವಾದವು ವ್ಯಕ್ತಿನಿಷ್ಠ ಆದರ್ಶವಾದದ ಒಂದು ತೀವ್ರ ಸ್ವರೂಪವಾಗಿದೆ."
     },
@@ -9233,7 +9233,2582 @@
       "kannadaExplanation": "ಜನರು ತೀವ್ರ ಸಂಕಷ್ಟ ಅಥವಾ ಅನ್ಯಾಯವನ್ನು ಅನುಭವಿಸುವ ಒಂದು ಕಲ್ಪಿತ ಕೆಟ್ಟ ಸಮಾಜ ಅಥವಾ ಲೋಕ.",
       "englishExample": "Many science fiction novels depict a dark future in a dystopia ruled by machines.",
       "kannadaExample": "ಅನೇಕ ವೈಜ್ಞಾನಿಕ ಕಾದಂಬರಿಗಳು ಯಂತ್ರಗಳಿಂದ ಆಳಲ್ಪಡುವ ದುಃಖಮಯ ಲೋಕದ (Dystopia) ಭವಿಷ್ಯವನ್ನು ಚಿತ್ರಿಸುತ್ತವೆ."
-    }
+    },
 
+    {
+      "englishWord": "Photosynthesis",
+      "kannadaMeaning": "ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ (ಫೋಟೋಸಿಂಥೆಸಿಸ್)",
+      "englishExplanation": "The process by which green plants use sunlight to synthesize nutrients from carbon dioxide and water.",
+      "kannadaExplanation": "ಹಸಿರು ಸಸ್ಯಗಳು ಸೂರ್ಯನ ಬೆಳಕನ್ನು ಬಳಸಿ ಇಂಗಾಲದ ಡೈಆಕ್ಸೈಡ್ ಮತ್ತು ನೀರಿನಿಂದ ಆಹಾರವನ್ನು ತಯಾರಿಸುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "Photosynthesis usually involves the green pigment chlorophyll and generates oxygen as a byproduct.",
+      "kannadaExample": "ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆಯು ಕ್ಲೋರೊಫಿಲ್ ಎಂಬ ಹಸಿರು ವರ್ಣದ್ರವ್ಯವನ್ನು ಒಳಗೊಂಡಿರುತ್ತದೆ ಮತ್ತು ಆಮ್ಲಜನಕವನ್ನು ಹೊರಹಾಕುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Herbivore",
+      "kannadaMeaning": "ಸಸ್ಯಾಹಾರಿ (ಹರ್ಬಿವೋರ್)",
+      "englishExplanation": "An animal that feeds on plants.",
+      "kannadaExplanation": "ಸಸ್ಯಗಳನ್ನು ಮಾತ್ರ ತಿಂದು ಬದುಕುವ ಪ್ರಾಣಿ.",
+      "englishExample": "Cows and elephants are examples of herbivores.",
+      "kannadaExample": "ಹಸುಗಳು ಮತ್ತು ಆನೆಗಳು ಸಸ್ಯಾಹಾರಿಗಳಿಗೆ ಉದಾಹರಣೆಗಳಾಗಿವೆ."
+    },
+    {
+      "englishWord": "Evaporation",
+      "kannadaMeaning": "ಬಾಷ್ಪೀಕರಣ (ಇವಾಪರೇಷನ್)",
+      "englishExplanation": "The process of turning from liquid into vapor.",
+      "kannadaExplanation": "ದ್ರವ ಪದಾರ್ಥವು ಆವಿಯಾಗಿ ಬದಲಾಗುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "Heat from the sun causes the evaporation of water from lakes and oceans.",
+      "kannadaExample": "ಸೂರ್ಯನ ಶಾಖವು ಸರೋವರಗಳು ಮತ್ತು ಸಮುದ್ರಗಳಿಂದ ನೀರು ಬಾಷ್ಪೀಕರಣಗೊಳ್ಳಲು ಕಾರಣವಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Pollination",
+      "kannadaMeaning": "ಪರಾಗಸ್ಪರ್ಶ (ಪಾಲಿನೇಷನ್)",
+      "englishExplanation": "The transfer of pollen from the male part of a plant to the female part, enabling fertilization.",
+      "kannadaExplanation": "ಸಸ್ಯದ ಗಂಡು ಭಾಗದಿಂದ ಹೆಣ್ಣು ಭಾಗಕ್ಕೆ ಪರಾಗರೇಣು ವರ್ಗಾವಣೆಯಾಗಿ ಗರ್ಭಧಾರಣೆಗೆ ಸಹಕರಿಸುವ ಕ್ರಿಯೆ.",
+      "englishExample": "Bees play a vital role in the pollination of flowers.",
+      "kannadaExample": "ಹೂವುಗಳ ಪರಾಗಸ್ಪರ್ಶದಲ್ಲಿ ಜೇನುನೊಣಗಳು ಪ್ರಮುಖ ಪಾತ್ರವಹಿಸುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Friction",
+      "kannadaMeaning": "ಘರ್ಷಣೆ (ಫ್ರಿಕ್ಷನ್)",
+      "englishExplanation": "The resistance that one surface or object encounters when moving over another.",
+      "kannadaExplanation": "ಒಂದು ವಸ್ತುವು ಇನ್ನೊಂದು ಮೇಲ್ಮೈ ಮೇಲೆ ಚಲಿಸುವಾಗ ಉಂಟಾಗುವ ಪ್ರತಿರೋಧ ಅಥವಾ ತಡೆ.",
+      "englishExample": "Rough surfaces produce more friction than smooth surfaces.",
+      "kannadaExample": "ನುಣುಪಾದ ಮೇಲ್ಮೈಗಳಿಗಿಂತ ಒರಟಾದ ಮೇಲ್ಮೈಗಳು ಹೆಚ್ಚಿನ ಘರ್ಷಣೆಯನ್ನು ಉಂಟುಮಾಡುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Habitat",
+      "kannadaMeaning": "ವಾಸಸ್ಥಾನ / ಆವಾಸಸ್ಥಾನ (ಹ್ಯಾಬಿಟ್ಯಾಟ್)",
+      "englishExplanation": "The natural home or environment of an animal, plant, or other organism.",
+      "kannadaExplanation": "ಒಂದು ಪ್ರಾಣಿ ಅಥವಾ ಸಸ್ಯವು ನೈಸರ್ಗಿಕವಾಗಿ ವಾಸಿಸುವ ಪರಿಸರ.",
+      "englishExample": "The desert is a harsh habitat for most animals.",
+      "kannadaExample": "ಮರುಭೂಮಿಯು ಹೆಚ್ಚಿನ ಪ್ರಾಣಿಗಳಿಗೆ ಕಠಿಣವಾದ ಆವಾಸಸ್ಥಾನವಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Opaque",
+      "kannadaMeaning": "ಅಪಾರದರ್ಶಕ (ಒಪೇಕ್)",
+      "englishExplanation": "Not able to be seen through; not transparent.",
+      "kannadaExplanation": "ತನ್ನ ಮೂಲಕ ಬೆಳಕನ್ನು ಬಿಟ್ಟುಕೊಡದ ಅಥವಾ ಅದರ ಮೂಲಕ ಕಾಣಿಸದ ವಸ್ತು.",
+      "englishExample": "Wood and stone are opaque materials.",
+      "kannadaExample": "ಮರ ಮತ್ತು ಕಲ್ಲು ಅಪಾರದರ್ಶಕ ವಸ್ತುಗಳಾಗಿವೆ."
+    },
+    {
+      "englishWord": "Balanced Diet",
+      "kannadaMeaning": "ಸಮತೋಲನ ಆಹಾರ (ಬ್ಯಾಲೆನ್ಸ್ಡ್ ಡಯೆಟ್)",
+      "englishExplanation": "A diet consisting of a variety of different types of food and providing adequate amounts of the nutrients necessary for good health.",
+      "kannadaExplanation": "ಆರೋಗ್ಯಕ್ಕೆ ಅಗತ್ಯವಿರುವ ಎಲ್ಲಾ ಪೋಷಕಾಂಶಗಳನ್ನು ಸರಿಯಾದ ಪ್ರಮಾಣದಲ್ಲಿ ಒಳಗೊಂಡಿರುವ ಆಹಾರ.",
+      "englishExample": "A balanced diet is essential for the growth of school children.",
+      "kannadaExample": "ಶಾಲಾ ಮಕ್ಕಳ ಬೆಳವಣಿಗೆಗೆ ಸಮತೋಲನ ಆಹಾರ ಅತ್ಯಗತ್ಯ."
+    },
+    {
+      "englishWord": "Magnetism",
+      "kannadaMeaning": "ಕಾಂತೀಯತೆ (ಮ್ಯಾಗ್ನೆಟಿಸಂ)",
+      "englishExplanation": "A physical phenomenon produced by the motion of electric charge, resulting in attractive and repulsive forces between objects.",
+      "kannadaExplanation": "ವಸ್ತುಗಳ ನಡುವೆ ಆಕರ್ಷಣೆ ಅಥವಾ ವಿಕರ್ಷಣೆಯನ್ನು ಉಂಟುಮಾಡುವ ಶಕ್ತಿ.",
+      "englishExample": "Magnetism can be used to separate iron filings from sand.",
+      "kannadaExample": "ಮರಳಿನಿಂದ ಕಬ್ಬಿಣದ ಪುಡಿಯನ್ನು ಬೇರ್ಪಡಿಸಲು ಕಾಂತೀಯತೆಯನ್ನು ಬಳಸಬಹುದು."
+    },
+    {
+      "englishWord": "Condensation",
+      "kannadaMeaning": "ಸಾಂದ್ರೀಕರಣ (ಕಂಡೆನ್ಸೇಷನ್)",
+      "englishExplanation": "The conversion of a vapor or gas to a liquid.",
+      "kannadaExplanation": "ಅನಿಲ ಅಥವಾ ಆವಿಯು ತಂಪಾಗಿ ದ್ರವ ರೂಪಕ್ಕೆ ಬದಲಾಗುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "Condensation of water vapor forms clouds in the sky.",
+      "kannadaExample": "ನೀರಿನ ಆವಿಯ ಸಾಂದ್ರೀಕರಣವು ಆಕಾಶದಲ್ಲಿ ಮೋಡಗಳನ್ನು ರೂಪಿಸುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Latitude",
+      "kannadaMeaning": "ಅಕ್ಷಾಂಶ (ಲ್ಯಾಟಿಟ್ಯೂಡ್)",
+      "englishExplanation": "The angular distance of a place north or south of the earth's equator.",
+      "kannadaExplanation": "ಭೂಮಧ್ಯರೇಖೆಯ ಉತ್ತರಕ್ಕೆ ಅಥವಾ ದಕ್ಷಿಣಕ್ಕೆ ಇರುವ ಕಾಲ್ಪನಿಕ ಅಡ್ಡ ರೇಖೆಗಳು.",
+      "englishExample": "The equator is at zero degrees latitude.",
+      "kannadaExample": "ಭೂಮಧ್ಯರೇಖೆಯು ಶೂನ್ಯ ಡಿಗ್ರಿ ಅಕ್ಷಾಂಶದಲ್ಲಿದೆ."
+    },
+    {
+      "englishWord": "Longitude",
+      "kannadaMeaning": "ರೇಖಾಂಶ (ಲಾಂಜಿಟ್ಯೂಡ್)",
+      "englishExplanation": "The angular distance of a place east or west of the Greenwich meridian.",
+      "kannadaExplanation": "ಗ್ರೀನ್ ವಿಚ್ ರೇಖೆಯ ಪೂರ್ವಕ್ಕೆ ಅಥವಾ ಪಶ್ಚಿಮಕ್ಕೆ ಇರುವ ಕಾಲ್ಪನಿಕ ಲಂಬ ರೇಖೆಗಳು.",
+      "englishExample": "Longitude helps in determining the time zones of different countries.",
+      "kannadaExample": "ರೇಖಾಂಶವು ವಿವಿಧ ದೇಶಗಳ ಸಮಯದ ವಲಯಗಳನ್ನು ನಿರ್ಧರಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Monarchy",
+      "kannadaMeaning": "ರಾಜಪ್ರಭುತ್ವ (ಮೊನಾರ್ಕಿ)",
+      "englishExplanation": "A form of government with a monarch (king or queen) at the head.",
+      "kannadaExplanation": "ರಾಜ ಅಥವಾ ರಾಣಿಯ ನೇತೃತ್ವದಲ್ಲಿ ನಡೆಯುವ ಆಡಳಿತ ವ್ಯವಸ್ಥೆ.",
+      "englishExample": "Many ancient Indian kingdoms followed a monarchy system.",
+      "kannadaExample": "ಅನೇಕ ಪ್ರಾಚೀನ ಭಾರತೀಯ ರಾಜ್ಯಗಳು ರಾಜಪ್ರಭುತ್ವದ ವ್ಯವಸ್ಥೆಯನ್ನು ಅನುಸರಿಸುತ್ತಿದ್ದವು."
+    },
+    {
+      "englishWord": "Precipitation",
+      "kannadaMeaning": "ಮಳೆ / ಅವಪಾತ (ಪ್ರೆಸಿಪಿಟೇಷನ್)",
+      "englishExplanation": "Rain, snow, sleet, or hail that falls to the ground.",
+      "kannadaExplanation": "ಮಳೆ, ಹಿಮ ಅಥವಾ ಆಲಿಕಲ್ಲು ಮಳೆಯ ರೂಪದಲ್ಲಿ ಭೂಮಿಗೆ ಬೀಳುವ ನೀರು.",
+      "englishExample": "Heavy precipitation caused flooding in the river basin.",
+      "kannadaExample": "ಭಾರೀ ಮಳೆಯು (ಅವಪಾತ) ನದಿ ಪಾತ್ರದಲ್ಲಿ ಪ್ರವಾಹಕ್ಕೆ ಕಾರಣವಾಯಿತು."
+    },
+    {
+      "englishWord": "Biodegradable",
+      "kannadaMeaning": "ಜೈವಿಕ ವಿಘಟನೀಯ (ಬಯೋಡಿಗ್ರೇಡಬಲ್)",
+      "englishExplanation": "Capable of being decomposed by bacteria or other living organisms.",
+      "kannadaExplanation": "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಅಥವಾ ಇತರ ಜೀವಿಗಳಿಂದ ಮಣ್ಣಿನಲ್ಲಿ ಸುಲಭವಾಗಿ ಕರಗಬಲ್ಲ ವಸ್ತುಗಳು.",
+      "englishExample": "Paper and fruit peels are biodegradable waste.",
+      "kannadaExample": "ಕಾಗದ ಮತ್ತು ಹಣ್ಣಿನ ಸಿಪ್ಪೆಗಳು ಜೈವಿಕ ವಿಘಟನೀಯ ತ್ಯಾಜ್ಯಗಳಾಗಿವೆ."
+    },
+    {
+      "englishWord": "Atmosphere",
+      "kannadaMeaning": "ವಾತಾವರಣ (ಅಟ್ಮಾಸ್ಪಿಯರ್)",
+      "englishExplanation": "The envelope of gases surrounding the earth or another planet.",
+      "kannadaExplanation": "ಭೂಮಿಯನ್ನು ಸುತ್ತುವರೆದಿರುವ ಅನಿಲಗಳ ಪದರ.",
+      "englishExample": "The earth's atmosphere contains nitrogen and oxygen.",
+      "kannadaExample": "ಭೂಮಿಯ ವಾತಾವರಣವು ಸಾರಜನಕ ಮತ್ತು ಆಮ್ಲಜನಕವನ್ನು ಒಳಗೊಂಡಿದೆ."
+    },
+    {
+      "englishWord": "Constitution",
+      "kannadaMeaning": "ಸಂವಿಧಾನ (ಕಾನ್ಸ್ಟಿಟ್ಯೂಷನ್)",
+      "englishExplanation": "A body of fundamental principles according to which a state is governed.",
+      "kannadaExplanation": "ದೇಶದ ಆಡಳಿತವನ್ನು ನಡೆಸಲು ಇರುವ ಮೂಲಭೂತ ನಿಯಮಗಳ ಪುಸ್ತಕ.",
+      "englishExample": "India has the longest written constitution in the world.",
+      "kannadaExample": "ಭಾರತವು ವಿಶ್ವದ ಅತಿ ಉದ್ದವಾದ ಲಿಖಿತ ಸಂವಿಧಾನವನ್ನು ಹೊಂದಿದೆ."
+    },
+    {
+      "englishWord": "Metamorphic Rock",
+      "kannadaMeaning": "ರೂಪಾಂತರ ಶಿಲೆ (ಮೆಟಾಮಾರ್ಫಿಕ್ ರಾಕ್)",
+      "englishExplanation": "Rock that has undergone transformation by heat and pressure.",
+      "kannadaExplanation": "ಅತಿಯಾದ ಶಾಖ ಮತ್ತು ಒತ್ತಡದಿಂದ ತನ್ನ ಮೂಲ ರೂಪವನ್ನು ಬದಲಿಸಿಕೊಂಡ ಶಿಲೆ.",
+      "englishExample": "Marble is a type of metamorphic rock formed from limestone.",
+      "kannadaExample": "ಅಮೃತಶಿಲೆಯು ಸುಣ್ಣದಕಲ್ಲಿನಿಂದ ಉಂಟಾದ ಒಂದು ರೂಪಾಂತರ ಶಿಲೆಯಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Erosion",
+      "kannadaMeaning": "ಮಣ್ಣಿನ ಸವೆತ (ಇರೋಷನ್)",
+      "englishExplanation": "The process of eroding or being eroded by wind, water, or other natural agents.",
+      "kannadaExplanation": "ಗಾಳಿ ಅಥವಾ ನೀರಿನ ಹರಿವಿನಿಂದ ಭೂಮಿಯ ಮೇಲ್ಪದರ ಸವೆದು ಹೋಗುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "Planting trees helps in preventing soil erosion.",
+      "kannadaExample": "ಗಿಡಗಳನ್ನು ನೆಡುವುದು ಮಣ್ಣಿನ ಸವೆತವನ್ನು ತಡೆಯಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Reflection",
+      "kannadaMeaning": "ಪ್ರತಿಫಲನ (ರಿಫ್ಲೆಕ್ಷನ್)",
+      "englishExplanation": "The throwing back by a body or surface of light, heat, or sound without absorbing it.",
+      "kannadaExplanation": "ಬೆಳಕು ಅಥವಾ ಶಬ್ದವು ಒಂದು ಮೇಲ್ಮೈಗೆ ತಗುಲಿ ಮತ್ತೆ ಹಿಂತಿರುಗುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "We can see our face in a mirror due to the reflection of light.",
+      "kannadaExample": "ಬೆಳಕಿನ ಪ್ರತಿಫಲನದಿಂದಾಗಿ ನಾವು ಕನ್ನಡಿಯಲ್ಲಿ ನಮ್ಮ ಮುಖವನ್ನು ನೋಡಬಹುದು."
+    },
+  {
+    "englishWord": "Central Processing Unit (CPU)",
+    "kannadaMeaning": "ಕೇಂದ್ರೀಯ ಸಂಸ್ಕಾರಕ ಘಟಕ (ಸಿಪಿಯು)",
+    "englishExplanation": "The main part of a computer that processes instructions and manages data; often called the brain of the computer.",
+    "kannadaExplanation": "ಗಣಕಯಂತ್ರದ ಸೂಚನೆಗಳನ್ನು ಸಂಸ್ಕರಿಸುವ ಮತ್ತು ದತ್ತಾಂಶವನ್ನು ನಿರ್ವಹಿಸುವ ಮುಖ್ಯ ಭಾಗ; ಇದನ್ನು ಕಂಪ್ಯೂಟರ್‌ನ ಮಿದುಳು ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.",
+    "englishExample": "A faster CPU allows the computer to run complex programs smoothly.",
+    "kannadaExample": "ವೇಗವಾದ ಸಿಪಿಯು ಕಂಪ್ಯೂಟರ್ ಸಂಕೀರ್ಣ ಪ್ರೋಗ್ರಾಂಗಳನ್ನು ಸುಗಮವಾಗಿ ನಡೆಸಲು ಅನುವು ಮಾಡಿಕೊಡುತ್ತದೆ."
+  },
+  {
+    "englishWord": "Radio Waves",
+    "kannadaMeaning": "ರೇಡಿಯೋ ತರಂಗಗಳು",
+    "englishExplanation": "A type of electromagnetic radiation used for long-distance communication like radio and television broadcasting.",
+    "kannadaExplanation": "ರೇಡಿಯೋ ಮತ್ತು ದೂರದರ್ಶನ ಪ್ರಸಾರದಂತಹ ದೂರಸಂಪರ್ಕಕ್ಕಾಗಿ ಬಳಸಲಾಗುವ ವಿದ್ಯುತ್ಕಾಂತೀಯ ವಿಕಿರಣದ ಒಂದು ವಿಧ.",
+    "englishExample": "Radio waves travel through the air to reach your receiver.",
+    "kannadaExample": "ರೇಡಿಯೋ ತರಂಗಗಳು ಗಾಳಿಯ ಮೂಲಕ ಚಲಿಸಿ ನಿಮ್ಮ ರಿಸೀವರ್ ಅನ್ನು ತಲುಪುತ್ತವೆ."
+  },
+  {
+    "englishWord": "Algorithm",
+    "kannadaMeaning": "ಅಲ್ಗಾರಿದಮ್ / ಕಲನವಿಧಿ",
+    "englishExplanation": "A step-by-step set of operations or rules to be followed in calculations or problem-solving.",
+    "kannadaExplanation": "ಲೆಕ್ಕಾಚಾರ ಅಥವಾ ಸಮಸ್ಯೆಗಳನ್ನು ಬಿಡಿಸಲು ಅನುಸರಿಸಬೇಕಾದ ಹಂತ-ಹಂತದ ನಿಯಮಗಳ ಗುಂಪು.",
+    "englishExample": "Computers use algorithms to sort data in alphabetical order.",
+    "kannadaExample": "ಮಾಹಿತಿಯನ್ನು ಅಕಾರಾದಿಯಾಗಿ ಜೋಡಿಸಲು ಕಂಪ್ಯೂಟರ್‌ಗಳು ಅಲ್ಗಾರಿದಮ್‌ಗಳನ್ನು ಬಳಸುತ್ತವೆ."
+  },
+  {
+    "englishWord": "Denominator",
+    "kannadaMeaning": "ಛೇದ (ಡಿನೋಮಿನೇಟರ್)",
+    "englishExplanation": "The number below the line in a fraction; it shows how many equal parts the whole is divided into.",
+    "kannadaExplanation": "ಭಿನ್ನರಾಶಿಯಲ್ಲಿ ರೇಖೆಯ ಕೆಳಗಿರುವ ಸಂಖ್ಯೆ; ಇದು ಪೂರ್ಣ ಭಾಗವನ್ನು ಎಷ್ಟು ಸಮಾನ ಭಾಗಗಳಾಗಿ ವಿಂಗಡಿಸಲಾಗಿದೆ ಎಂದು ತೋರಿಸುತ್ತದೆ.",
+    "englishExample": "In the fraction 3/4, the number 4 is the denominator.",
+    "kannadaExample": "3/4 ಭಿನ್ನರಾಶಿಯಲ್ಲಿ, 4 ಸಂಖ್ಯೆಯು ಛೇದವಾಗಿದೆ."
+  },
+  {
+    "englishWord": "Gravity",
+    "kannadaMeaning": "ಗುರುತ್ವಾಕರ್ಷಣೆ (ಗ್ರಾವಿಟಿ)",
+    "englishExplanation": "The force that attracts a body toward the center of the earth, or toward any other physical body having mass.",
+    "kannadaExplanation": "ವಸ್ತುಗಳನ್ನು ಭೂಮಿಯ ಕೇಂದ್ರದ ಕಡೆಗೆ ಅಥವಾ ದ್ರವ್ಯರಾಶಿ ಹೊಂದಿರುವ ಯಾವುದೇ ವಸ್ತುವಿನ ಕಡೆಗೆ ಸೆಳೆಯುವ ಶಕ್ತಿ.",
+    "englishExample": "Gravity is the force that keeps the planets in orbit around the sun.",
+    "kannadaExample": "ಗುರುತ್ವಾಕರ್ಷಣೆಯು ಗ್ರಹಗಳನ್ನು ಸೂರ್ಯನ ಸುತ್ತ ಸುತ್ತುವಂತೆ ಮಾಡುವ ಶಕ್ತಿಯಾಗಿದೆ."
+  },
+  {
+    "englishWord": "Operating System (OS)",
+    "kannadaMeaning": "ಕಾರ್ಯಾಚರಣ ವ್ಯವಸ್ಥೆ (ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್)",
+    "englishExplanation": "The software that supports a computer's basic functions, such as scheduling tasks and controlling peripherals.",
+    "kannadaExplanation": "ಕಂಪ್ಯೂಟರ್‌ನ ಮೂಲಭೂತ ಕಾರ್ಯಗಳನ್ನು ಬೆಂಬಲಿಸುವ ಮತ್ತು ಇತರೆ ಭಾಗಗಳನ್ನು ನಿಯಂತ್ರಿಸುವ ತಂತ್ರಾಂಶ.",
+    "englishExample": "Windows and Linux are popular operating systems.",
+    "kannadaExample": "ವಿಂಡೋಸ್ ಮತ್ತು ಲಿನಕ್ಸ್ ಜನಪ್ರಿಯ ಕಾರ್ಯಾಚರಣ ವ್ಯವಸ್ಥೆಗಳಾಗಿವೆ."
+  },
+  {
+    "englishWord": "Prime Number",
+    "kannadaMeaning": "ಅವಿಭಾಜ್ಯ ಸಂಖ್ಯೆ (ಪ್ರೈಮ್ ನಂಬರ್)",
+    "englishExplanation": "A whole number greater than 1 whose only divisors are 1 and itself.",
+    "kannadaExplanation": "1 ಮತ್ತು ಅದೇ ಸಂಖ್ಯೆಯನ್ನು ಬಿಟ್ಟು ಬೇರೆ ಯಾವುದೇ ಸಂಖ್ಯೆಯಿಂದ ಭಾಗವಾಗದ 1ಕ್ಕಿಂತ ದೊಡ್ಡದಾದ ಪೂರ್ಣ ಸಂಖ್ಯೆ.",
+    "englishExample": "The numbers 2, 3, 5, and 7 are prime numbers.",
+    "kannadaExample": "2, 3, 5 ಮತ್ತು 7 ಸಂಖ್ಯೆಗಳು ಅವಿಭಾಜ್ಯ ಸಂಖ್ಯೆಗಳಾಗಿವೆ."
+  },
+  {
+    "englishWord": "Thermal Energy",
+    "kannadaMeaning": "ಉಷ್ಣ ಶಕ್ತಿ (ಥರ್ಮಲ್ ಎನರ್ಜಿ)",
+    "englishExplanation": "The energy that comes from heat, generated by the movement of tiny particles within an object.",
+    "kannadaExplanation": "ವಸ್ತುವಿನೊಳಗಿನ ಸಣ್ಣ ಕಣಗಳ ಚಲನೆಯಿಂದ ಉತ್ಪತ್ತಿಯಾಗುವ ಶಾಖದ ರೂಪದ ಶಕ್ತಿ.",
+    "englishExample": "Boiling water converts electrical energy into thermal energy.",
+    "kannadaExample": "ಕುದಿಯುವ ನೀರು ವಿದ್ಯುತ್ ಶಕ್ತಿಯನ್ನು ಉಷ್ಣ ಶಕ್ತಿಯನ್ನಾಗಿ ಪರಿವರ್ತಿಸುತ್ತದೆ."
+  },
+  {
+    "englishWord": "Panchayat Raj",
+    "kannadaMeaning": "ಪಂಚಾಯತ್ ರಾಜ್",
+    "englishExplanation": "A system of local self-government in India for rural areas.",
+    "kannadaExplanation": "ಭಾರತದ ಗ್ರಾಮೀಣ ಪ್ರದೇಶಗಳಲ್ಲಿ ಜಾರಿಯಲ್ಲಿರುವ ಸ್ಥಳೀಯ ಸ್ವಯಂ ಆಡಳಿತ ವ್ಯವಸ್ಥೆ.",
+    "englishExample": "The Panchayat Raj system helps in the development of villages.",
+    "kannadaExample": "ಪಂಚಾಯತ್ ರಾಜ್ ವ್ಯವಸ್ಥೆಯು ಹಳ್ಳಿಗಳ ಅಭಿವೃದ್ಧಿಗೆ ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+  },
+  {
+    "englishWord": "Software",
+    "kannadaMeaning": "ತಂತ್ರಾಂಶ (ಸಾಫ್ಟ್‌ವೇರ್)",
+    "englishExplanation": "A set of instructions, data, or programs used to operate computers and execute specific tasks.",
+    "kannadaExplanation": "ಕಂಪ್ಯೂಟರ್ ಅನ್ನು ನಿರ್ವಹಿಸಲು ಮತ್ತು ನಿರ್ದಿಷ್ಟ ಕೆಲಸಗಳನ್ನು ಮಾಡಲು ಬಳಸುವ ಸೂಚನೆಗಳು ಅಥವಾ ಪ್ರೋಗ್ರಾಂಗಳ ಗುಂಪು.",
+    "englishExample": "Anti-virus is a type of security software.",
+    "kannadaExample": "ಆಂಟಿ-ವೈರಸ್ ಒಂದು ರೀತಿಯ ಭದ್ರತಾ ತಂತ್ರಾಂಶವಾಗಿದೆ."
+  },
+  {
+    "englishWord": "Diameter",
+    "kannadaMeaning": "ವ್ಯಾಸ (ಡಯಾಮೀಟರ್)",
+    "englishExplanation": "A straight line passing from side to side through the center of a circle.",
+    "kannadaExplanation": "ವೃತ್ತದ ಕೇಂದ್ರದ ಮೂಲಕ ಹಾದುಹೋಗುವ ಮತ್ತು ವೃತ್ತದ ಎರಡು ತುದಿಗಳನ್ನು ಜೋಡಿಸುವ ಸರಳರೇಖೆ.",
+    "englishExample": "The diameter of a circle is twice the length of its radius.",
+    "kannadaExample": "ವೃತ್ತದ ವ್ಯಾಸವು ಅದರ ತ್ರಿಜ್ಯದ ಎರಡರಷ್ಟು ಇರುತ್ತದೆ."
+  },
+  {
+    "englishWord": "Fundamental Rights",
+    "kannadaMeaning": "ಮೂಲಭೂತ ಹಕ್ಕುಗಳು",
+    "englishExplanation": "A group of rights that have been recognized by the Supreme Court as requiring a high degree of protection from government encroachment.",
+    "kannadaExplanation": "ಸಂವಿಧಾನವು ತನ್ನ ನಾಗರಿಕರಿಗೆ ನೀಡಿರುವ ಅತ್ಯಗತ್ಯವಾದ ಮತ್ತು ರಕ್ಷಿಸಲ್ಪಟ್ಟ ಹಕ್ಕುಗಳು.",
+    "englishExample": "The right to education is one of the fundamental rights in India.",
+    "kannadaExample": "ಶಿಕ್ಷಣದ ಹಕ್ಕು ಭಾರತದ ಮೂಲಭೂತ ಹಕ್ಕುಗಳಲ್ಲಿ ಒಂದಾಗಿದೆ."
+  },
+  {
+    "englishWord": "Internet",
+    "kannadaMeaning": "ಅಂತರಜಾಲ (ಇಂಟರ್ನೆಟ್)",
+    "englishExplanation": "A global computer network providing a variety of information and communication facilities.",
+    "kannadaExplanation": "ಮಾಹಿತಿ ಮತ್ತು ಸಂವಹನ ಸೌಲಭ್ಯಗಳನ್ನು ಒದಗಿಸುವ ಜಾಗತಿಕ ಕಂಪ್ಯೂಟರ್ ಜಾಲ.",
+    "englishExample": "We use the internet to research topics for school projects.",
+    "kannadaExample": "ಶಾಲಾ ಯೋಜನೆಗಳಿಗಾಗಿ ಮಾಹಿತಿ ಹುಡುಕಲು ನಾವು ಅಂತರಜಾಲವನ್ನು ಬಳಸುತ್ತೇವೆ."
+  },
+  {
+    "englishWord": "Equation",
+    "kannadaMeaning": "ಸಮೀಕರಣ (ಇಕ್ವೇಷನ್)",
+    "englishExplanation": "A mathematical statement that asserts the equality of two expressions.",
+    "kannadaExplanation": "ಎರಡು ಗಣಿತದ ಪದಗುಚ್ಛಗಳು ಸಮನಾಗಿವೆ ಎಂದು ತೋರಿಸುವ ಹೇಳಿಕೆ.",
+    "englishExample": "In the equation x + 2 = 5, the value of x is 3.",
+    "kannadaExample": "x + 2 = 5 ಸಮೀಕರಣದಲ್ಲಿ, x ನ ಬೆಲೆ 3 ಆಗಿದೆ."
+  },
+  {
+    "englishWord": "Resource",
+    "kannadaMeaning": "ಸಂಪನ್ಮೂಲ (ರಿಸೋರ್ಸ್)",
+    "englishExplanation": "A stock or supply of money, materials, staff, and other assets that can be drawn on by a person or organization in order to function effectively.",
+    "kannadaExplanation": "ಅಗತ್ಯಗಳನ್ನು ಪೂರೈಸಲು ಲಭ್ಯವಿರುವ ನೈಸರ್ಗಿಕ ಅಥವಾ ಮಾನವ ನಿರ್ಮಿತ ವಸ್ತುಗಳು.",
+    "englishExample": "Water is a precious natural resource.",
+    "kannadaExample": "ನೀರು ಅಮೂಲ್ಯವಾದ ನೈಸರ್ಗಿಕ ಸಂಪನ್ಮೂಲವಾಗಿದೆ."
+  },
+  {
+    "englishWord": "Hard Drive",
+    "kannadaMeaning": "ಹಾರ್ಡ್ ಡ್ರೈವ್ (ಸಂಗ್ರಹಣಾ ಸಾಧನ)",
+    "englishExplanation": "A high-capacity, self-contained storage device containing a read-write mechanism plus one or more hard disks.",
+    "kannadaExplanation": "ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಹೆಚ್ಚಿನ ಮಾಹಿತಿಯನ್ನು ಶಾಶ್ವತವಾಗಿ ಸಂಗ್ರಹಿಸಿಡುವ ಸಾಧನ.",
+    "englishExample": "All your photos and documents are saved on the computer's hard drive.",
+    "kannadaExample": "ನಿಮ್ಮ ಎಲ್ಲಾ ಫೋಟೋಗಳು ಮತ್ತು ದಾಖಲೆಗಳು ಕಂಪ್ಯೂಟರ್‌ನ ಹಾರ್ಡ್ ಡ್ರೈವ್‌ನಲ್ಲಿ ಉಳಿಸಲ್ಪಡುತ್ತವೆ."
+  },
+  {
+    "englishWord": "Atmospheric Pressure",
+    "kannadaMeaning": "ವಾತಾವರಣದ ಒತ್ತಡ (ಅಟ್ಮಾಸ್ಪಿಯರಿಕ್ ಪ್ರೆಶರ್)",
+    "englishExplanation": "The pressure exerted by the weight of the atmosphere.",
+    "kannadaExplanation": "ಗಾಳಿಯ ತೂಕದಿಂದ ಭೂಮಿಯ ಮೇಲ್ಮೈ ಮೇಲೆ ಉಂಟಾಗುವ ಒತ್ತಡ.",
+    "englishExample": "Atmospheric pressure decreases as you climb higher up a mountain.",
+    "kannadaExample": "ನೀವು ಪರ್ವತವನ್ನು ಏರಿದಂತೆ ವಾತಾವರಣದ ಒತ್ತಡವು ಕಡಿಮೆಯಾಗುತ್ತದೆ."
+  },
+  {
+    "englishWord": "Secular",
+    "kannadaMeaning": "ಜಾತ್ಯತೀತ (ಸೆಕ್ಯುಲರ್)",
+    "englishExplanation": "Not connected with religious or spiritual matters.",
+    "kannadaExplanation": "ಯಾವುದೇ ಒಂದು ನಿರ್ದಿಷ್ಟ ಧರ್ಮಕ್ಕೆ ಸೀಮಿತವಾಗದ ಅಥವಾ ಎಲ್ಲಾ ಧರ್ಮಗಳನ್ನು ಸಮಾನವಾಗಿ ಕಾಣುವ.",
+    "englishExample": "India is a secular country where all religions are respected.",
+    "kannadaExample": "ಭಾರತವು ಎಲ್ಲಾ ಧರ್ಮಗಳನ್ನು ಗೌರವಿಸುವ ಒಂದು ಜಾತ್ಯತೀತ ರಾಷ್ಟ್ರವಾಗಿದೆ."
+  },
+  {
+    "englishWord": "Velocity",
+    "kannadaMeaning": "ವೇಗೋತ್ಕರ್ಷ / ವೇಗ (ವೆಲಾಸಿಟಿ)",
+    "englishExplanation": "The speed of something in a given direction.",
+    "kannadaExplanation": "ಒಂದು ನಿರ್ದಿಷ್ಟ ದಿಕ್ಕಿನಲ್ಲಿ ವಸ್ತುವಿನ ಚಲನೆಯ ದರ.",
+    "englishExample": "The wind velocity was recorded at 50 km/h heading North.",
+    "kannadaExample": "ಗಾಳಿಯ ವೇಗವು ಉತ್ತರ ದಿಕ್ಕಿಗೆ ಗಂಟೆಗೆ 50 ಕಿ.ಮೀ ಎಂದು ದಾಖಲಾಗಿದೆ."
+  },
+  {
+    "englishWord": "Binary Code",
+    "kannadaMeaning": "ದ್ವಿಮಾನ ಸಂಕೇತ (ಬೈನರಿ ಕೋಡ್)",
+    "englishExplanation": "A coding system using the binary digits 0 and 1 to represent a letter, digit, or other character in a computer.",
+    "kannadaExplanation": "ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಮಾಹಿತಿಗಳನ್ನು ಪ್ರತಿನಿಧಿಸಲು 0 ಮತ್ತು 1 ಎಂಬ ಎರಡು ಅಂಕಿಗಳನ್ನು ಬಳಸುವ ಸಂಕೇತ ವ್ಯವಸ್ಥೆ.",
+    "englishExample": "Computers process everything using binary code.",
+    "kannadaExample": "ಕಂಪ್ಯೂಟರ್‌ಗಳು ಎಲ್ಲವನ್ನೂ ದ್ವಿಮಾನ ಸಂಕೇತದ ಮೂಲಕ ಸಂಸ್ಕರಿಸುತ್ತವೆ."
+  },
+
+    {
+      "englishWord": "Motherboard",
+      "kannadaMeaning": "ತಾಯಿಹಲಗೆ (ಮದರ್-ಬೋರ್ಡ್)",
+      "englishExplanation": "The main printed circuit board in a computer that holds and allows communication between many of the crucial electronic components.",
+      "kannadaExplanation": "ಕಂಪ್ಯೂಟರ್‌ನ ಮುಖ್ಯ ಸರ್ಕ್ಯೂಟ್ ಬೋರ್ಡ್, ಇದು ಎಲ್ಲಾ ಪ್ರಮುಖ ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಭಾಗಗಳನ್ನು ಸಂಪರ್ಕಿಸುತ್ತದೆ.",
+      "englishExample": "The CPU and RAM are plugged directly into the motherboard.",
+      "kannadaExample": "ಸಿಪಿಯು ಮತ್ತು ರಾಮ್ ಅನ್ನು ನೇರವಾಗಿ ಮದರ್-ಬೋರ್ಡ್‌ಗೆ ಜೋಡಿಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "RAM (Random Access Memory)",
+      "kannadaMeaning": "ತಾತ್ಕಾಲಿಕ ನೆನಪಿನ ಶಕ್ತಿ (ರಾಮ್)",
+      "englishExplanation": "A type of computer memory that can be accessed randomly; it stores data that is currently being used.",
+      "kannadaExplanation": "ಕಂಪ್ಯೂಟರ್ ಚಾಲನೆಯಲ್ಲಿರುವಾಗ ಬಳಸುವ ದತ್ತಾಂಶವನ್ನು ಸಂಗ್ರಹಿಸುವ ತಾತ್ಕಾಲಿಕ ಮೆಮೊರಿ.",
+      "englishExample": "Having more RAM allows you to run multiple apps at the same time without slowing down.",
+      "kannadaExample": "ಹೆಚ್ಚಿನ ರಾಮ್ ಇದ್ದರೆ ಕಂಪ್ಯೂಟರ್ ನಿಧಾನವಾಗದಂತೆ ಏಕಕಾಲದಲ್ಲಿ ಹಲವು ಆಪ್‌ಗಳನ್ನು ಬಳಸಬಹುದು."
+    },
+    {
+      "englishWord": "Input Device",
+      "kannadaMeaning": "ನಮೂದನಾ ಸಾಧನ / ಇನ್‌ಪುಟ್ ಸಾಧನ",
+      "englishExplanation": "A piece of equipment used to provide data and control signals to a computer (e.g., keyboard, mouse).",
+      "kannadaExplanation": "ಕಂಪ್ಯೂಟರ್‌ಗೆ ಮಾಹಿತಿ ಅಥವಾ ಸೂಚನೆಗಳನ್ನು ನೀಡಲು ಬಳಸುವ ಸಾಧನಗಳು (ಉದಾಹರಣೆಗೆ ಕೀಬೋರ್ಡ್, ಮೌಸ್).",
+      "englishExample": "A scanner is an input device used to convert paper documents into digital images.",
+      "kannadaExample": "ಸ್ಕ್ಯಾನರ್ ಒಂದು ಇನ್‌ಪುಟ್ ಸಾಧನವಾಗಿದ್ದು, ಕಾಗದದ ದಾಖಲೆಗಳನ್ನು ಡಿಜಿಟಲ್ ರೂಪಕ್ಕೆ ಬದಲಾಯಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Output Device",
+      "kannadaMeaning": "ಫಲಿತಾಂಶ ಸಾಧನ / ಔಟ್‌ಪುಟ್ ಸಾಧನ",
+      "englishExplanation": "Any device that receives data from a computer, usually for display or projection (e.g., monitor, printer).",
+      "kannadaExplanation": "ಕಂಪ್ಯೂಟರ್ ಸಂಸ್ಕರಿಸಿದ ಮಾಹಿತಿಯನ್ನು ಪ್ರದರ್ಶಿಸುವ ಅಥವಾ ನೀಡುವ ಸಾಧನಗಳು (ಉದಾಹರಣೆಗೆ ಮಾನಿಟರ್, ಪ್ರಿಂಟರ್).",
+      "englishExample": "The monitor is the most common output device for displaying visual information.",
+      "kannadaExample": "ದೃಶ್ಯ ಮಾಹಿತಿಯನ್ನು ಪ್ರದರ್ಶಿಸಲು ಮಾನಿಟರ್ ಅತ್ಯಂತ ಸಾಮಾನ್ಯವಾದ ಔಟ್‌ಪುಟ್ ಸಾಧನವಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Malware",
+      "kannadaMeaning": "ದುರುದ್ದೇಶಪೂರಿತ ತಂತ್ರಾಂಶ (ಮಾಲ್‌ವೇರ್)",
+      "englishExplanation": "Software that is specifically designed to disrupt, damage, or gain unauthorized access to a computer system.",
+      "kannadaExplanation": "ಕಂಪ್ಯೂಟರ್ ವ್ಯವಸ್ಥೆಗೆ ಹಾನಿ ಮಾಡಲು ಅಥವಾ ಮಾಹಿತಿಯನ್ನು ಕದಿಯಲು ವಿನ್ಯಾಸಗೊಳಿಸಲಾದ ಕೆಟ್ಟ ತಂತ್ರಾಂಶ.",
+      "englishExample": "Always install an antivirus to protect your computer from malware.",
+      "kannadaExample": "ಮಾಲ್‌ವೇರ್‌ನಿಂದ ನಿಮ್ಮ ಕಂಪ್ಯೂಟರ್ ಅನ್ನು ರಕ್ಷಿಸಲು ಯಾವಾಗಲೂ ಆಂಟಿವೈರಸ್ ಅಳವಡಿಸಿ."
+    },
+    {
+      "englishWord": "Variable",
+      "kannadaMeaning": "ಚರಾಂಶ (ವೇರಿಯಬಲ್)",
+      "englishExplanation": "A quantity that during a calculation or in an equation is assumed to vary or be capable of varying in value.",
+      "kannadaExplanation": "ಗಣಿತ ಅಥವಾ ಪ್ರೋಗ್ರಾಂನಲ್ಲಿ ಬೆಲೆಯು ಬದಲಾಗಬಹುದಾದ ಸಂಕೇತ ಅಥವಾ ಅಂಶ.",
+      "englishExample": "In the math problem 'x + 5 = 10', 'x' is the variable.",
+      "kannadaExample": "'x + 5 = 10' ಎಂಬ ಲೆಕ್ಕದಲ್ಲಿ 'x' ಚರಾಂಶವಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Rectangle",
+      "kannadaMeaning": "ಆಯತ (ರೆಕ್ಟ್ಯಾಂಗಲ್)",
+      "englishExplanation": "A plane figure with four straight sides and four right angles, especially one with unequal adjacent sides.",
+      "kannadaExplanation": "ನಾಲ್ಕು ನೇರ ಬಾಹುಗಳು ಮತ್ತು ನಾಲ್ಕು ಲಂಬಕೋನಗಳನ್ನು ಹೊಂದಿರುವ ಸಮತಟ್ಟಾದ ಆಕೃತಿ.",
+      "englishExample": "The blackboard in our classroom is in the shape of a rectangle.",
+      "kannadaExample": "ನಮ್ಮ ತರಗತಿಯ ಕಪ್ಪುಹಲಗೆ ಆಯತದ ಆಕಾರದಲ್ಲಿದೆ."
+    },
+    {
+      "englishWord": "Electromagnetism",
+      "kannadaMeaning": "ವಿದ್ಯುತ್ಕಾಂತೀಯತೆ",
+      "englishExplanation": "The interaction of electric currents or fields and magnetic fields.",
+      "kannadaExplanation": "ವಿದ್ಯುತ್ ಪ್ರವಾಹ ಮತ್ತು ಕಾಂತೀಯ ಕ್ಷೇತ್ರಗಳ ನಡುವಿನ ಪರಸ್ಪರ ಕ್ರಿಯೆ.",
+      "englishExample": "Electric motors work on the principle of electromagnetism.",
+      "kannadaExample": "ವಿದ್ಯುತ್ ಮೋಟಾರ್‌ಗಳು ವಿದ್ಯುತ್ಕಾಂತೀಯತೆಯ ತತ್ವದ ಮೇಲೆ ಕೆಲಸ ಮಾಡುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Democracy",
+      "kannadaMeaning": "ಪ್ರಜಾಪ್ರಭುತ್ವ (ಡೆಮಾಕ್ರಸಿ)",
+      "englishExplanation": "A system of government by the whole population, typically through elected representatives.",
+      "kannadaExplanation": "ಜನರಿಂದ, ಜನರಿಗಾಗಿ ಮತ್ತು ಜನರಿಗೋಸ್ಕರ ನಡೆಯುವ ಆಡಳಿತ ವ್ಯವಸ್ಥೆ.",
+      "englishExample": "India is the largest democracy in the world.",
+      "kannadaExample": "ಭಾರತವು ವಿಶ್ವದ ಅತಿದೊಡ್ಡ ಪ್ರಜಾಪ್ರಭುತ್ವ ರಾಷ್ಟ್ರವಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Browser",
+      "kannadaMeaning": "ಬ್ರೌಸರ್ / ಜಾಲಶೋಧಕ",
+      "englishExplanation": "A software application used to locate, retrieve, and display content on the World Wide Web.",
+      "kannadaExplanation": "ಅಂತರಜಾಲದಲ್ಲಿ ಮಾಹಿತಿಯನ್ನು ಹುಡುಕಲು ಮತ್ತು ನೋಡಲು ಬಳಸುವ ತಂತ್ರಾಂಶ.",
+      "englishExample": "Google Chrome and Mozilla Firefox are popular web browsers.",
+      "kannadaExample": "ಗೂಗಲ್ ಕ್ರೋಮ್ ಮತ್ತು ಮೊಜಿಲ್ಲಾ ಫೈರ್‌ಫಾಕ್ಸ್ ಜನಪ್ರಿಯ ವೆಬ್ ಬ್ರೌಸರ್‌ಗಳಾಗಿವೆ."
+    },
+    {
+      "englishWord": "Cloud Computing",
+      "kannadaMeaning": "ಕ್ಲೌಡ್ ಕಂಪ್ಯೂಟಿಂಗ್ / ಮೋಡದ ಕಂಪ್ಯೂಟಿಂಗ್",
+      "englishExplanation": "The practice of using a network of remote servers hosted on the internet to store, manage, and process data.",
+      "kannadaExplanation": "ದತ್ತಾಂಶವನ್ನು ಸಂಗ್ರಹಿಸಲು ಮತ್ತು ಸಂಸ್ಕರಿಸಲು ಸ್ವಂತ ಕಂಪ್ಯೂಟರ್ ಬದಲು ಅಂತರಜಾಲದಲ್ಲಿರುವ ಸರ್ವರ್‌ಗಳನ್ನು ಬಳಸುವುದು.",
+      "englishExample": "Google Drive is an example of cloud computing.",
+      "kannadaExample": "ಗೂಗಲ್ ಡ್ರೈವ್ ಕ್ಲೌಡ್ ಕಂಪ್ಯೂಟಿಂಗ್‌ಗೆ ಒಂದು ಉದಾಹರಣೆಯಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Hardware",
+      "kannadaMeaning": "ಯಂತ್ರಾಂಶ (ಹಾರ್ಡ್‌ವೇರ್)",
+      "englishExplanation": "The physical parts of a computer, such as the monitor, keyboard, and internal components.",
+      "kannadaExplanation": "ನಾವು ಕಣ್ಣಿನಿಂದ ನೋಡಬಹುದಾದ ಮತ್ತು ಸ್ಪರ್ಶಿಸಬಹುದಾದ ಕಂಪ್ಯೂಟರ್‌ನ ಭೌತಿಕ ಭಾಗಗಳು.",
+      "englishExample": "The mouse and printer are examples of computer hardware.",
+      "kannadaExample": "ಮೌಸ್ ಮತ್ತು ಪ್ರಿಂಟರ್ ಕಂಪ್ಯೂಟರ್ ಯಂತ್ರಾಂಶಕ್ಕೆ ಉದಾಹರಣೆಗಳಾಗಿವೆ."
+    },
+    {
+      "englishWord": "Percentage",
+      "kannadaMeaning": "ಶೇಕಡಾವಾರು (ಪರ್ಸೆಂಟೇಜ್)",
+      "englishExplanation": "A rate, number, or amount in each hundred.",
+      "kannadaExplanation": "ನೂರಕ್ಕೆ ಇಷ್ಟು ಎಂಬ ಲೆಕ್ಕಾಚಾರ ಅಥವಾ ಪ್ರಮಾಣ.",
+      "englishExample": "He scored 90 percentage in his final exams.",
+      "kannadaExample": "ಅವನು ತನ್ನ ಅಂತಿಮ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಶೇಕಡಾ 90 ಅಂಕಗಳನ್ನು ಪಡೆದಿದ್ದಾನೆ."
+    },
+    {
+      "englishWord": "Fossil Fuel",
+      "kannadaMeaning": "ಪಳೆಯುಳಿಕೆ ಇಂಧನ (ಫಾಸಿಲ್ ಫ್ಯುಯೆಲ್)",
+      "englishExplanation": "A natural fuel such as coal or gas, formed in the geological past from the remains of living organisms.",
+      "kannadaExplanation": "ಲಕ್ಷಾಂತರ ವರ್ಷಗಳ ಹಿಂದೆ ಭೂಮಿಯಡಿಯಲ್ಲಿ ಹೂತುಹೋದ ಜೀವಿಗಳ ಅವಶೇಷಗಳಿಂದ ಉಂಟಾದ ಇಂಧನ (ಉದಾ: ಕಲ್ಲಿದ್ದಲು, ಪೆಟ್ರೋಲಿಯಂ).",
+      "englishExample": "Burning fossil fuels contributes to global warming.",
+      "kannadaExample": "ಪಳೆಯುಳಿಕೆ ಇಂಧನಗಳನ್ನು ಸುಡುವುದರಿಂದ ಜಾಗತಿಕ ತಾಪಮಾನ ಏರಿಕೆಗೆ ಕಾರಣವಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Histogram",
+      "kannadaMeaning": "ಹಿಸ್ಟೋಗ್ರಾಮ್ / ಆಯತ ಚಿತ್ರ",
+      "englishExplanation": "A diagram consisting of rectangles whose area is proportional to the frequency of a variable.",
+      "kannadaExplanation": "ಮಾಹಿತಿಯ ಆವರ್ತನವನ್ನು ತೋರಿಸಲು ಬಳಸುವ ಆಯತಗಳ ಚಿತ್ರಾತ್ಮಕ ಪ್ರಾತಿನಿಧ್ಯ.",
+      "englishExample": "The teacher used a histogram to show the distribution of marks in the class.",
+      "kannadaExample": "ತರಗತಿಯ ಅಂಕಗಳ ಹಂಚಿಕೆಯನ್ನು ತೋರಿಸಲು ಶಿಕ್ಷಕರು ಹಿಸ್ಟೋಗ್ರಾಮ್ ಬಳಸಿದರು."
+    },
+    {
+      "englishWord": "Transmitter",
+      "kannadaMeaning": "ಪ್ರಸಾರಕ ಸಾಧನ (ಟ್ರಾನ್ಸ್-ಮಿಟರ್)",
+      "englishExplanation": "An electronic device which, with the aid of an antenna, produces radio waves.",
+      "kannadaExplanation": "ರೇಡಿಯೋ ತರಂಗಗಳನ್ನು ಉತ್ಪಾದಿಸಿ ಪ್ರಸಾರ ಮಾಡುವ ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಸಾಧನ.",
+      "englishExample": "The radio station uses a powerful transmitter to send signals across the city.",
+      "kannadaExample": "ರೇಡಿಯೋ ಕೇಂದ್ರವು ನಗರದಾದ್ಯಂತ ಸಂಕೇತಗಳನ್ನು ಕಳುಹಿಸಲು ಶಕ್ತಿಯುತ ಪ್ರಸಾರಕವನ್ನು ಬಳಸುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Equator",
+      "kannadaMeaning": "ಭೂಮಧ್ಯರೇಖೆ (ಇಕ್ವೇಟರ್)",
+      "englishExplanation": "An imaginary line drawn around the earth equally distant from both poles, dividing the earth into northern and southern hemispheres.",
+      "kannadaExplanation": "ಭೂಮಿಯನ್ನು ಉತ್ತರ ಮತ್ತು ದಕ್ಷಿಣ ಗೋಳಾರ್ಧಗಳಾಗಿ ವಿಭಜಿಸುವ ಭೂಮಿಯ ಮಧ್ಯದಲ್ಲಿರುವ ಕಾಲ್ಪನಿಕ ರೇಖೆ.",
+      "englishExample": "Countries near the equator usually have a hot climate throughout the year.",
+      "kannadaExample": "ಭೂಮಧ್ಯರೇಖೆಯ ಸಮೀಪವಿರುವ ದೇಶಗಳು ಸಾಮಾನ್ಯವಾಗಿ ವರ್ಷವಿಡೀ ಬಿಸಿ ಹವಾಮಾನವನ್ನು ಹೊಂದಿರುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Kilobyte (KB)",
+      "kannadaMeaning": "ಕಿಲೋಬೈಟ್ (ಕೆಬಿ)",
+      "englishExplanation": "A unit of memory or data equal to 1,024 bytes.",
+      "kannadaExplanation": "1,024 ಬೈಟ್‌ಗಳಿಗೆ ಸಮನಾದ ದತ್ತಾಂಶ ಅಥವಾ ಮೆಮೊರಿಯ ಅಳತೆ.",
+      "englishExample": "A simple text document is usually only a few kilobytes in size.",
+      "kannadaExample": "ಒಂದು ಸಾಧಾರಣ ಪಠ್ಯ ದಾಖಲೆಯು ಸಾಮಾನ್ಯವಾಗಿ ಕೆಲವೇ ಕಿಲೋಬೈಟ್‌ಗಳಷ್ಟು ಗಾತ್ರವನ್ನು ಹೊಂದಿರುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Integer",
+      "kannadaMeaning": "ಪೂರ್ಣಾಂಕ (ಇಂಟಿಜರ್)",
+      "englishExplanation": "A whole number (not a fractional number) that can be positive, negative, or zero.",
+      "kannadaExplanation": "ಧನ, ಋಣ ಅಥವಾ ಶೂನ್ಯವಾಗಿರಬಹುದಾದ ಭಿನ್ನರಾಶಿಯಲ್ಲದ ಪೂರ್ಣ ಸಂಖ್ಯೆ.",
+      "englishExample": "-5, 0, and 12 are all examples of integers.",
+      "kannadaExample": "-5, 0 ಮತ್ತು 12 ಇವೆಲ್ಲವೂ ಪೂರ್ಣಾಂಕಗಳಿಗೆ ಉದಾಹರಣೆಗಳಾಗಿವೆ."
+    },
+    {
+      "englishWord": "Atmosphere",
+      "kannadaMeaning": "ವಾತಾವರಣ (ಅಟ್ಮಾಸ್ಪಿಯರ್)",
+      "englishExplanation": "The envelope of gases surrounding the earth or another planet.",
+      "kannadaExplanation": "ಭೂಮಿಯನ್ನು ಸುತ್ತುವರೆದಿರುವ ಅನಿಲಗಳ ಪದರ.",
+      "englishExample": "The atmosphere protects us from the harmful rays of the sun.",
+      "kannadaExample": "ವಾತಾವರಣವು ಸೂರ್ಯನ ಹಾನಿಕಾರಕ ಕಿರಣಗಳಿಂದ ನಮ್ಮನ್ನು ರಕ್ಷಿಸುತ್ತದೆ."
+    },
+
+    {
+      "englishWord": "Firewall",
+      "kannadaMeaning": "ಅಗ್ನಿಗೋಡೆ / ಫೈರ್‌ವಾಲ್",
+      "englishExplanation": "A network security system that monitors and controls incoming and outgoing network traffic based on security rules.",
+      "kannadaExplanation": "ಭದ್ರತಾ ನಿಯಮಗಳ ಆಧಾರದ ಮೇಲೆ ಅಂತರಜಾಲದ ಸಂಚಾರವನ್ನು ನಿಯಂತ್ರಿಸುವ ಕಂಪ್ಯೂಟರ್ ಭದ್ರತಾ ವ್ಯವಸ್ಥೆ.",
+      "englishExample": "A strong firewall prevents hackers from accessing your personal data.",
+      "kannadaExample": "ಬಲಿಷ್ಠವಾದ ಫೈರ್‌ವಾಲ್ ಹ್ಯಾಕರ್‌ಗಳು ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಯನ್ನು ಪಡೆಯದಂತೆ ತಡೆಯುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Atom",
+      "kannadaMeaning": "ಪರಮಾಣು (ಆಟಮ್)",
+      "englishExplanation": "The smallest unit of an element that maintains the properties of that element.",
+      "kannadaExplanation": "ಒಂದು ಮೂಲವಸ್ತುವಿನ ಅತ್ಯಂತ ಸಣ್ಣ ಭಾಗ ಅಥವಾ ಕಣ.",
+      "englishExample": "Everything around us is made up of tiny particles called atoms.",
+      "kannadaExample": "ನಮ್ಮ ಸುತ್ತಲಿರುವ ಪ್ರತಿಯೊಂದು ವಸ್ತುವು ಪರಮಾಣು ಎಂಬ ಸಣ್ಣ ಕಣಗಳಿಂದ ಮಾಡಲ್ಪಟ್ಟಿದೆ."
+    },
+    {
+      "englishWord": "Coefficient",
+      "kannadaMeaning": "ಗುಣಾಂಕ (ಕೋ-ಎಫಿಶಿಯಂಟ್)",
+      "englishExplanation": "A numerical or constant factor in a mathematical term (e.g., the 3 in 3x).",
+      "kannadaExplanation": "ಗಣಿತದ ಪದದಲ್ಲಿ ಚರಾಂಶದ ಜೊತೆಗಿರುವ ಸಂಖ್ಯೆ (ಉದಾಹರಣೆಗೆ 3x ನಲ್ಲಿರುವ 3).",
+      "englishExample": "In the expression 4y, 4 is the coefficient of y.",
+      "kannadaExample": "4y ಎಂಬ ಪದದಲ್ಲಿ, 4 ಎಂಬುದು y ನ ಗುಣಾಂಕವಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Monarchy",
+      "kannadaMeaning": "ರಾಜಪ್ರಭುತ್ವ (ಮೊನಾರ್ಕಿ)",
+      "englishExplanation": "A form of government with a monarch (king or queen) at the head.",
+      "kannadaExplanation": "ರಾಜ ಅಥವಾ ರಾಣಿಯ ನೇತೃತ್ವದಲ್ಲಿ ನಡೆಯುವ ಆಡಳಿತ ವ್ಯವಸ್ಥೆ.",
+      "englishExample": "Ashoka the Great ruled over a vast monarchy in ancient India.",
+      "kannadaExample": "ಪ್ರಾಚೀನ ಭಾರತದಲ್ಲಿ ಮಹಾನ್ ಅಶೋಕನು ವಿಶಾಲವಾದ ರಾಜಪ್ರಭುತ್ವವನ್ನು ಆಳಿದನು."
+    },
+    {
+      "englishWord": "Database",
+      "kannadaMeaning": "ದತ್ತಸಂಚಯ (ಡೇಟಾಬೇಸ್)",
+      "englishExplanation": "A structured set of data held in a computer, especially one that is accessible in various ways.",
+      "kannadaExplanation": "ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ವ್ಯವಸ್ಥಿತವಾಗಿ ಸಂಗ್ರಹಿಸಿಡಲಾದ ಮಾಹಿತಿಯ ಸಂಗ್ರಹ.",
+      "englishExample": "The school uses a database to keep track of student attendance.",
+      "kannadaExample": "ಶಾಲೆಯು ವಿದ್ಯಾರ್ಥಿಗಳ ಹಾಜರಾತಿಯನ್ನು ದಾಖಲಿಸಲು ದತ್ತಸಂಚಯವನ್ನು ಬಳಸುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Catalyst",
+      "kannadaMeaning": "ಉತ್ಪ್ರೇರಕ (ಕ್ಯಾಟಲಿಸ್ಟ್)",
+      "englishExplanation": "A substance that increases the rate of a chemical reaction without undergoing any permanent chemical change itself.",
+      "kannadaExplanation": "ತಾನು ಯಾವುದೇ ಬದಲಾವಣೆಗೆ ಒಳಗಾಗದೆ ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಯ ವೇಗವನ್ನು ಹೆಚ್ಚಿಸುವ ವಸ್ತು.",
+      "englishExample": "Enzymes act as catalysts in the human body to help digestion.",
+      "kannadaExample": "ಜೀರ್ಣಕ್ರಿಯೆಗೆ ಸಹಾಯ ಮಾಡಲು ಕಿಣ್ವಗಳು ಮಾನವ ದೇಹದಲ್ಲಿ ಉತ್ಪೇರಕಗಳಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Inequality",
+      "kannadaMeaning": "ಅಸಮಾನತೆ (ಇನ್-ಇಕ್ವಾಲಿಟಿ)",
+      "englishExplanation": "A mathematical statement that compares two expressions using signs like greater than (>) or less than (<).",
+      "kannadaExplanation": "ಎರಡು ಪದಗಳನ್ನು ದೊಡ್ಡದು (>) ಅಥವಾ ಸಣ್ಣದು (<) ಎಂಬ ಚಿಹ್ನೆಗಳ ಮೂಲಕ ಹೋಲಿಸುವ ಗಣಿತದ ಹೇಳಿಕೆ.",
+      "englishExample": "The inequality x > 10 means that x can be any number larger than ten.",
+      "kannadaExample": "x > 10 ಎಂಬ ಅಸಮಾನತೆಯು x ಹತ್ತಕ್ಕಿಂತ ದೊಡ್ಡದಾದ ಯಾವುದೇ ಸಂಖ್ಯೆಯಾಗಿರಬಹುದು ಎಂದು ತಿಳಿಸುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Renaissance",
+      "kannadaMeaning": "ನವೋದಯ / ಪುನರುಜ್ಜೀವನ (ರಿನೈಸಾನ್ಸ್)",
+      "englishExplanation": "A period in history marking the transition from the Middle Ages to modernity, known for a revival in art and learning.",
+      "kannadaExplanation": "ಕಲೆ ಮತ್ತು ಜ್ಞಾನದ ಮರುಹುಟ್ಟಿಗೆ ಸಾಕ್ಷಿಯಾದ ಇತಿಹಾಸದ ಒಂದು ಪ್ರಮುಖ ಕಾಲಘಟ್ಟ.",
+      "englishExample": "The Renaissance period produced famous artists like Leonardo da Vinci.",
+      "kannadaExample": "ನವೋದಯ ಕಾಲವು ಲಿಯೊನಾರ್ಡೊ ಡಾ ವಿಂಚಿಯಂತಹ ಪ್ರಸಿದ್ಧ ಕಲಾವಿದರನ್ನು ನೀಡಿತು."
+    },
+    {
+      "englishWord": "Protocol",
+      "kannadaMeaning": "ನಿಯಮಾವಳಿ (ಪ್ರೋಟೋಕಾಲ್)",
+      "englishExplanation": "A set of rules governing the exchange or transmission of data between devices.",
+      "kannadaExplanation": "ಕಂಪ್ಯೂಟರ್‌ಗಳ ನಡುವೆ ಮಾಹಿತಿ ವಿನಿಮಯಕ್ಕಾಗಿ ಬಳಸುವ ನಿಯಮಗಳ ಗುಂಪು (ಉದಾ: HTTP).",
+      "englishExample": "IP stands for Internet Protocol, which helps computers find each other on a network.",
+      "kannadaExample": "IP ಎಂದರೆ ಇಂಟರ್ನೆಟ್ ಪ್ರೋಟೋಕಾಲ್, ಇದು ಕಂಪ್ಯೂಟರ್‌ಗಳು ಜಾಲಬಂಧದಲ್ಲಿ ಪರಸ್ಪರ ಹುಡುಕಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Evaporation",
+      "kannadaMeaning": "ಬಾಷ್ಪೀಕರಣ (ಇವಾಪರೇಷನ್)",
+      "englishExplanation": "The process of a substance in a liquid state changing to a gaseous state due to an increase in temperature.",
+      "kannadaExplanation": "ತಾಪಮಾನ ಹೆಚ್ಚಾದಾಗ ದ್ರವ ಪದಾರ್ಥವು ಅನಿಲ ರೂಪಕ್ಕೆ ಬದಲಾಗುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "The sun causes the evaporation of water from the oceans to form clouds.",
+      "kannadaExample": "ಸೂರ್ಯನ ಶಾಖವು ಸಮುದ್ರದ ನೀರು ಬಾಷ್ಪೀಕರಣಗೊಂಡು ಮೋಡಗಳಾಗಲು ಕಾರಣವಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Exponent",
+      "kannadaMeaning": "ಘಾತಾಂಕ (ಎಕ್ಸ್-ಪೋನೆಂಟ್)",
+      "englishExplanation": "A quantity representing the power to which a fixed number or expression is to be raised.",
+      "kannadaExplanation": "ಒಂದು ಸಂಖ್ಯೆಯನ್ನು ಎಷ್ಟು ಬಾರಿ ಗುಣಿಸಬೇಕು ಎಂದು ತೋರಿಸುವ ಸಂಖ್ಯೆ.",
+      "englishExample": "In 5 to the power of 2 (5²), the number 2 is the exponent.",
+      "kannadaExample": "5 ರ ಘಾತ 2 (5²) ರಲ್ಲಿ, 2 ಸಂಖ್ಯೆಯು ಘಾತಾಂಕವಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Colonization",
+      "kannadaMeaning": "ವಸಾಹತುಶಾಹಿ (ಕಲೋನೈಸೇಶನ್)",
+      "englishExplanation": "The action or process of settling among and establishing control over the indigenous people of an area.",
+      "kannadaExplanation": "ಒಂದು ರಾಷ್ಟ್ರವು ಮತ್ತೊಂದು ಪ್ರದೇಶವನ್ನು ವಶಪಡಿಸಿಕೊಂಡು ಅಲ್ಲಿ ತನ್ನ ಆಡಳಿತವನ್ನು ಸ್ಥಾಪಿಸುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "British colonization significantly changed the history of India.",
+      "kannadaExample": "ಬ್ರಿಟಿಷ್ ವಸಾಹತುಶಾಹಿಯು ಭಾರತದ ಇತಿಹಾಸವನ್ನು ಗಣನೀಯವಾಗಿ ಬದಲಿಸಿತು."
+    },
+    {
+      "englishWord": "Bandwidth",
+      "kannadaMeaning": "ಬ್ಯಾಂಡ್-ವಿಡ್ತ್ / ಮಾಹಿತಿ ಪ್ರಸರಣ ಸಾಮರ್ಥ್ಯ",
+      "englishExplanation": "The maximum amount of data transmitted over an internet connection in a given amount of time.",
+      "kannadaExplanation": "ಒಂದು ನಿರ್ದಿಷ್ಟ ಸಮಯದಲ್ಲಿ ಅಂತರಜಾಲದ ಮೂಲಕ ರವಾನಿಸಬಹುದಾದ ಮಾಹಿತಿಯ ಗರಿಷ್ಠ ಪ್ರಮಾಣ.",
+      "englishExample": "Streaming high-definition video requires a high bandwidth connection.",
+      "kannadaExample": "ಹೆಚ್ಚಿನ ಗುಣಮಟ್ಟದ ವಿಡಿಯೋ ನೋಡಲು ಹೆಚ್ಚಿನ ಬ್ಯಾಂಡ್-ವಿಡ್ತ್ ಸಂಪರ್ಕದ ಅಗತ್ಯವಿದೆ."
+    },
+    {
+      "englishWord": "Molecule",
+      "kannadaMeaning": "ಅಣು (ಮಾಲಿಕ್ಯೂಲ್)",
+      "englishExplanation": "A group of atoms bonded together, representing the smallest fundamental unit of a chemical compound.",
+      "kannadaExplanation": "ಎರಡು ಅಥವಾ ಹೆಚ್ಚಿನ ಪರಮಾಣುಗಳು ಸೇರಿ ಉಂಟಾಗುವ ಮೂಲ ಘಟಕ.",
+      "englishExample": "A water molecule is made of two hydrogen atoms and one oxygen atom.",
+      "kannadaExample": "ನೀರಿನ ಒಂದು ಅಣು ಎರಡು ಹೈಡ್ರೋಜನ್ ಮತ್ತು ಒಂದು ಆಮ್ಲಜನಕದ ಪರಮಾಣುಗಳಿಂದ ಮಾಡಲ್ಪಟ್ಟಿದೆ."
+    },
+    {
+      "englishWord": "Linear Equation",
+      "kannadaMeaning": "ಸರಳ ಸಮೀಕರಣ (ಲೀನಿಯರ್ ಇಕ್ವೇಷನ್)",
+      "englishExplanation": "An equation between two variables that gives a straight line when plotted on a graph.",
+      "kannadaExplanation": "ಗ್ರಾಫ್‌ನಲ್ಲಿ ಗುರುತಿಸಿದಾಗ ಸರಳರೇಖೆಯನ್ನು ನೀಡುವ ಎರಡು ಚರಾಂಶಗಳ ನಡುವಿನ ಸಮೀಕರಣ.",
+      "englishExample": "y = 2x + 3 is a common example of a linear equation.",
+      "kannadaExample": "y = 2x + 3 ಎಂಬುದು ಸರಳ ಸಮೀಕರಣಕ್ಕೆ ಒಂದು ಉದಾಹರಣೆಯಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Artifact",
+      "kannadaMeaning": "ಪ್ರಾಚೀನ ಕಲಾಕೃತಿ / ಪಳೆಯುಳಿಕೆ (ಆರ್ಟಿಫ್ಯಾಕ್ಟ್)",
+      "englishExplanation": "An object made by a human being, typically one of cultural or historical interest.",
+      "kannadaExplanation": "ಮಾನವ ನಿರ್ಮಿತ ಮತ್ತು ಐತಿಹಾಸಿಕ ಅಥವಾ ಸಾಂಸ್ಕೃತಿಕ ಮಹತ್ವವಿರುವ ವಸ್ತು.",
+      "englishExample": "Museums display ancient artifacts like pottery and coins from the Indus Valley Civilization.",
+      "kannadaExample": "ವಸ್ತುಸಂಗ್ರಹಾಲಯಗಳು ಸಿಂಧೂ ನಾಗರಿಕತೆಯ ಕಾಲದ ಮಣ್ಣಿನ ಪಾತ್ರೆಗಳು ಮತ್ತು ನಾಣ್ಯಗಳಂತಹ ಕಲಾಕೃತಿಗಳನ್ನು ಪ್ರದರ್ಶಿಸುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Algorithm",
+      "kannadaMeaning": "ಅಲ್ಗಾರಿದಮ್ / ಕಲನವಿಧಿ",
+      "englishExplanation": "A sequence of logical instructions for solving a problem, often used by computers.",
+      "kannadaExplanation": "ಸಮಸ್ಯೆಯನ್ನು ಬಗೆಹರಿಸಲು ಕಂಪ್ಯೂಟರ್ ಬಳಸುವ ಹಂತ ಹಂತದ ಸೂಚನೆಗಳು.",
+      "englishExample": "A search engine uses a complex algorithm to show the best results.",
+      "kannadaExample": "ಸರ್ಚ್ ಇಂಜಿನ್ ಅತ್ಯುತ್ತಮ ಫಲಿತಾಂಶಗಳನ್ನು ತೋರಿಸಲು ಸಂಕೀರ್ಣವಾದ ಅಲ್ಗಾರಿದಮ್ ಅನ್ನು ಬಳಸುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Precipitate",
+      "kannadaMeaning": "ಅವಕ್ಷೇಪ (ಪ್ರೆಸಿಪಿಟೇಟ್)",
+      "englishExplanation": "An insoluble solid that emerges from a liquid solution during a chemical reaction.",
+      "kannadaExplanation": "ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಯ ಸಮಯದಲ್ಲಿ ದ್ರಾವಣದಲ್ಲಿ ಉಂಟಾಗುವ ಕರಗದ ಘನವಸ್ತು.",
+      "englishExample": "A white precipitate formed when the two clear liquids were mixed in the test tube.",
+      "kannadaExample": "ಪರೀಕ್ಷಾ ನಳಿಕೆಯಲ್ಲಿ ಎರಡು ದ್ರವಗಳನ್ನು ಬೆರೆಸಿದಾಗ ಬಿಳಿ ಬಣ್ಣದ ಅವಕ್ಷೇಪ ಉಂಟಾಯಿತು."
+    },
+    {
+      "englishWord": "Polynomial",
+      "kannadaMeaning": "ಬಹುಪದೋಕ್ತಿ (ಪಾಲಿನೋಮಿಯಲ್)",
+      "englishExplanation": "An expression of more than two algebraic terms, especially the sum of several terms that contain different powers of the same variable.",
+      "kannadaExplanation": "ಎರಡಕ್ಕಿಂತ ಹೆಚ್ಚು ಬೀಜಗಣಿತದ ಪದಗಳನ್ನು ಒಳಗೊಂಡಿರುವ ಗಣಿತದ ಪದಗುಚ್ಛ.",
+      "englishExample": "3x² + 2x + 5 is a polynomial expression.",
+      "kannadaExample": "3x² + 2x + 5 ಎಂಬುದು ಒಂದು ಬಹುಪದೋಕ್ತಿಯಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Feudalism",
+      "kannadaMeaning": "ಸರಂಜಾಮು ಪದ್ಧತಿ (ಫ್ಯೂಡಲಿಸಂ)",
+      "englishExplanation": "A social system in medieval Europe where people worked for nobles who gave them protection and the use of land in return.",
+      "kannadaExplanation": "ಮಧ್ಯಕಾಲೀನ ಯುರೋಪ್‌ನಲ್ಲಿದ್ದ ಭೂಮಿ ಮತ್ತು ರಕ್ಷಣೆಯ ಬದಲಾಗಿ ಕೆಲಸ ಮಾಡುವ ಸಾಮಾಜಿಕ ವ್ಯವಸ್ಥೆ.",
+      "englishExample": "Feudalism was the dominant social structure before the rise of modern states.",
+      "kannadaExample": "ಆಧುನಿಕ ರಾಷ್ಟ್ರಗಳ ಉದಯಕ್ಕೆ ಮೊದಲು ಸರಂಜಾಮು ಪದ್ಧತಿಯು ಪ್ರಮುಖ ಸಾಮಾಜಿಕ ರಚನೆಯಾಗಿತ್ತು."
+    },
+
+    {
+      "englishWord": "Server",
+      "kannadaMeaning": "ಸೇವಕ ಗಣಕ / ಸರ್ವರ್",
+      "englishExplanation": "A computer or system that provides resources, data, or services to other computers, known as clients, over a network.",
+      "kannadaExplanation": "ಜಾಲಬಂಧದ ಮೂಲಕ ಇತರ ಕಂಪ್ಯೂಟರ್‌ಗಳಿಗೆ ಮಾಹಿತಿ ಅಥವಾ ಸೇವೆಗಳನ್ನು ಒದಗಿಸುವ ಮುಖ್ಯ ಕಂಪ್ಯೂಟರ್ ವ್ಯವಸ್ಥೆ.",
+      "englishExample": "When you visit a website, your browser requests information from a web server.",
+      "kannadaExample": "ನೀವು ವೆಬ್‌ಸೈಟ್‌ಗೆ ಭೇಟಿ ನೀಡಿದಾಗ, ನಿಮ್ಮ ಬ್ರೌಸರ್ ವೆಬ್ ಸರ್ವರ್‌ನಿಂದ ಮಾಹಿತಿಯನ್ನು ಪಡೆಯುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Element",
+      "kannadaMeaning": "ಮೂಲವಸ್ತು (ಎಲಿಮೆಂಟ್)",
+      "englishExplanation": "A substance consisting of atoms which all have the same number of protons; it cannot be broken down into simpler substances.",
+      "kannadaExplanation": "ಒಂದೇ ರೀತಿಯ ಪ್ರೋಟಾನ್‌ಗಳನ್ನು ಹೊಂದಿರುವ ಪರಮಾಣುಗಳಿಂದ ಕೂಡಿದ ಮತ್ತು ಸರಳವಾಗಿ ವಿಭಜಿಸಲು ಸಾಧ್ಯವಿಲ್ಲದ ಶುದ್ಧ ವಸ್ತು.",
+      "englishExample": "Gold, iron, and oxygen are examples of chemical elements.",
+      "kannadaExample": "ಚಿನ್ನ, ಕಬ್ಬಿಣ ಮತ್ತು ಆಮ್ಲಜನಕಗಳು ರಾಸಾಯನಿಕ ಮೂಲವಸ್ತುಗಳಿಗೆ ಉದಾಹರಣೆಗಳಾಗಿವೆ."
+    },
+    {
+      "englishWord": "Monomial",
+      "kannadaMeaning": "ಏಕಪದೋಕ್ತಿ (ಮೊನೊಮಿಯಲ್)",
+      "englishExplanation": "An algebraic expression consisting of only one term.",
+      "kannadaExplanation": "ಕೇವಲ ಒಂದೇ ಪದವನ್ನು ಹೊಂದಿರುವ ಬೀಜಗಣಿತದ ಪದಗುಚ್ಛ.",
+      "englishExample": "The term 5xy is a monomial because it is a single product.",
+      "kannadaExample": "5xy ಎಂಬುದು ಏಕಪದೋಕ್ತಿಯಾಗಿದೆ ಏಕೆಂದರೆ ಇದು ಕೇವಲ ಒಂದು ಪದವನ್ನು ಹೊಂದಿದೆ."
+    },
+    {
+      "englishWord": "Democracy",
+      "kannadaMeaning": "ಪ್ರಜಾಪ್ರಭುತ್ವ (ಡೆಮಾಕ್ರಸಿ)",
+      "englishExplanation": "A system of government where the power is vested in the people, who rule either directly or through freely elected representatives.",
+      "kannadaExplanation": "ಅಧಿಕಾರವು ಜನರ ಕೈಯಲ್ಲಿದ್ದು, ನೇರವಾಗಿ ಅಥವಾ ಚುನಾಯಿತ ಪ್ರತಿನಿಧಿಗಳ ಮೂಲಕ ನಡೆಯುವ ಆಡಳಿತ ವ್ಯವಸ್ಥೆ.",
+      "englishExample": "Ancient Athens is often called the birthplace of democracy.",
+      "kannadaExample": "ಪ್ರಾಚೀನ ಅಥೆನ್ಸ್ ಅನ್ನು ಪ್ರಜಾಪ್ರಭುತ್ವದ ಜನ್ಮಸ್ಥಳ ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "IP Address",
+      "kannadaMeaning": "ಐಪಿ ವಿಳಾಸ (ಇಂಟರ್ನೆಟ್ ಪ್ರೋಟೋಕಾಲ್ ಅಡ್ರೆಸ್)",
+      "englishExplanation": "A unique string of numbers separated by periods that identifies each computer using the Internet Protocol to communicate over a network.",
+      "kannadaExplanation": "ಜಾಲಬಂಧದಲ್ಲಿರುವ ಪ್ರತಿಯೊಂದು ಕಂಪ್ಯೂಟರ್ ಅನ್ನು ಗುರುತಿಸಲು ಬಳಸುವ ವಿಶಿಷ್ಟ ಸಂಖ್ಯೆಗಳ ಸರಣಿ.",
+      "englishExample": "Every device connected to the internet has its own unique IP address.",
+      "kannadaExample": "ಅಂತರಜಾಲಕ್ಕೆ ಸಂಪರ್ಕ ಹೊಂದಿರುವ ಪ್ರತಿ ಸಾಧನವು ತನ್ನದೇ ಆದ ವಿಶಿಷ್ಟ ಐಪಿ ವಿಳಾಸವನ್ನು ಹೊಂದಿರುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Compound",
+      "kannadaMeaning": "ಸಂಯುಕ್ತ ವಸ್ತು (ಕಂಪೌಂಡ್)",
+      "englishExplanation": "A substance formed when two or more chemical elements are chemically bonded together.",
+      "kannadaExplanation": "ಎರಡು ಅಥವಾ ಹೆಚ್ಚಿನ ಮೂಲವಸ್ತುಗಳು ರಾಸಾಯನಿಕವಾಗಿ ಸಂಯೋಜನೆಗೊಂಡು ಉಂಟಾಗುವ ಹೊಸ ವಸ್ತು.",
+      "englishExample": "Common salt is a compound made of sodium and chlorine.",
+      "kannadaExample": "ಸಾಮಾನ್ಯ ಉಪ್ಪು ಸೋಡಿಯಂ ಮತ್ತು ಕ್ಲೋರಿನ್‌ನಿಂದ ಮಾಡಲ್ಪಟ್ಟ ಒಂದು ಸಂಯುಕ್ತ ವಸ್ತುವಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Binomial",
+      "kannadaMeaning": "ದ್ವಿಪದೋಕ್ತಿ (ಬೈನೋಮಿಯಲ್)",
+      "englishExplanation": "An algebraic expression consisting of two terms linked by a plus or minus sign.",
+      "kannadaExplanation": "ಸಂಕಲನ (+) ಅಥವಾ ವ್ಯವಕಲನ (-) ಚಿಹ್ನೆಗಳಿಂದ ಕೂಡಿದ ಎರಡು ಪದಗಳಿರುವ ಬೀಜಗಣಿತದ ಪದಗುಚ್ಛ.",
+      "englishExample": "The expression x + y is a binomial.",
+      "kannadaExample": "x + y ಎಂಬ ಪದಗುಚ್ಛವು ಒಂದು ದ್ವಿಪದೋಕ್ತಿಯಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Dictatorship",
+      "kannadaMeaning": "ಸರ್ವಾಧಿಕಾರತ್ವ (ಡಿಕ್ಟೇಟರ್‌ಶಿಪ್)",
+      "englishExplanation": "A form of government where a single leader or group has absolute power and control.",
+      "kannadaExplanation": "ಒಬ್ಬನೇ ನಾಯಕ ಅಥವಾ ಒಂದು ಗುಂಪು ಸಂಪೂರ್ಣ ಅಧಿಕಾರ ಮತ್ತು ನಿಯಂತ್ರಣವನ್ನು ಹೊಂದಿರುವ ಆಡಳಿತ ಪದ್ಧತಿ.",
+      "englishExample": "In a dictatorship, citizens often have very limited rights and freedoms.",
+      "kannadaExample": "ಸರ್ವಾಧಿಕಾರತ್ವದಲ್ಲಿ, ನಾಗರಿಕರು ಸಾಮಾನ್ಯವಾಗಿ ಸೀಮಿತ ಹಕ್ಕುಗಳು ಮತ್ತು ಸ್ವಾತಂತ್ರ್ಯವನ್ನು ಹೊಂದಿರುತ್ತಾರೆ."
+    },
+    {
+      "englishWord": "Encryption",
+      "kannadaMeaning": "ಗೂಢಲಿಪೀಕರಣ (ಎನ್‌ಕ್ರಿಪ್ಷನ್)",
+      "englishExplanation": "The process of converting information or data into a code, especially to prevent unauthorized access.",
+      "kannadaExplanation": "ಮಾಹಿತಿಯನ್ನು ಅನಧಿಕೃತ ವ್ಯಕ್ತಿಗಳು ಓದದಂತೆ ರಹಸ್ಯ ಸಂಕೇತವಾಗಿ ಬದಲಾಯಿಸುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "Websites use encryption to keep your passwords and credit card details safe.",
+      "kannadaExample": "ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಮತ್ತು ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ ವಿವರಗಳನ್ನು ಸುರಕ್ಷಿತವಾಗಿಡಲು ವೆಬ್‌ಸೈಟ್‌ಗಳು ಗೂಢಲಿಪೀಕರಣವನ್ನು ಬಳಸುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Solution (Chemistry)",
+      "kannadaMeaning": "ದ್ರಾವಣ (ಸೊಲ್ಯೂಷನ್)",
+      "englishExplanation": "A liquid mixture in which the minor component (the solute) is uniformly distributed within the major component (the solvent).",
+      "kannadaExplanation": "ಕರಗುವ ವಸ್ತುವು (ದ್ರವ್ಯ) ದ್ರವದಲ್ಲಿ (ದ್ರಾವಕ) ಸಂಪೂರ್ಣವಾಗಿ ಬೆರೆತು ಹೋಗಿರುವ ಮಿಶ್ರಣ.",
+      "englishExample": "Sugar dissolved in water forms a sweet solution.",
+      "kannadaExample": "ನೀರಿನಲ್ಲಿ ಕರಗಿದ ಸಕ್ಕರೆಯು ಒಂದು ಸಿಹಿಯಾದ ದ್ರಾವಣವನ್ನು ರೂಪಿಸುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Symmetry",
+      "kannadaMeaning": "ಸಮ್ಮಿತಿ (ಸಿಮೆಟ್ರಿ)",
+      "englishExplanation": "The quality of being made up of exactly similar parts facing each other or around an axis.",
+      "kannadaExplanation": "ಒಂದು ವಸ್ತುವನ್ನು ಅರ್ಧಕ್ಕೆ ಭಾಗಿಸಿದಾಗ ಎರಡೂ ಕಡೆ ಒಂದೇ ರೀತಿಯಾಗಿ ಕಾಣುವ ಗುಣಲಕ್ಷಣ.",
+      "englishExample": "A butterfly shows perfect symmetry in its wing patterns.",
+      "kannadaExample": "ಚಿಟ್ಟೆಯ ರೆಕ್ಕೆಗಳ ವಿನ್ಯಾಸದಲ್ಲಿ ನಾವು ಪೂರ್ಣ ಸಮ್ಮಿತಿಯನ್ನು ಕಾಣಬಹುದು."
+    },
+    {
+      "englishWord": "Industrial Revolution",
+      "kannadaMeaning": "ಕೈಗಾರಿಕಾ ಕ್ರಾಂತಿ (ಇಂಡಸ್ಟ್ರಿಯಲ್ ರೆವಲ್ಯೂಷನ್)",
+      "englishExplanation": "The transition to new manufacturing processes in Great Britain, continental Europe, and the United States, in the period from about 1760 to 1840.",
+      "kannadaExplanation": "ಹೊಸ ಯಂತ್ರಗಳ ಆವಿಷ್ಕಾರದಿಂದ ಉತ್ಪಾದನಾ ಕ್ಷೇತ್ರದಲ್ಲಿ ಉಂಟಾದ ಭಾರಿ ಬದಲಾವಣೆಗಳ ಕಾಲ.",
+      "englishExample": "The Industrial Revolution led to the growth of cities and factories.",
+      "kannadaExample": "ಕೈಗಾರಿಕಾ ಕ್ರಾಂತಿಯು ನಗರಗಳು ಮತ್ತು ಕಾರ್ಖಾನೆಗಳ ಬೆಳವಣಿಗೆಗೆ ಕಾರಣವಾಯಿತು."
+    },
+    {
+      "englishWord": "Cache",
+      "kannadaMeaning": "ಸಂಗ್ರಹ ನೆನಪು (ಕ್ಯಾಶ್ ಮೆಮೊರಿ)",
+      "englishExplanation": "An auxiliary memory from which high-speed retrieval is possible.",
+      "kannadaExplanation": "ವೇಗವಾಗಿ ಮಾಹಿತಿಯನ್ನು ಪಡೆಯಲು ಸಹಾಯ ಮಾಡುವ ಒಂದು ತಾತ್ಕಾಲಿಕ ಅತಿಸಣ್ಣ ಮೆಮೊರಿ.",
+      "englishExample": "Clearing your browser cache can sometimes fix website loading issues.",
+      "kannadaExample": "ನಿಮ್ಮ ಬ್ರೌಸರ್ ಕ್ಯಾಶ್ ಅನ್ನು ಅಳಿಸುವುದರಿಂದ ಕೆಲವೊಮ್ಮೆ ವೆಬ್‌ಸೈಟ್ ಲೋಡಿಂಗ್ ಸಮಸ್ಯೆಗಳು ಸರಿಯಾಗುತ್ತವೆ."
+    },
+    {
+      "englishWord": "pH Scale",
+      "kannadaMeaning": "ಪಿಎಚ್ ಅಳತೆಗೋಲು (ಪಿಎಚ್ ಸ್ಕೇಲ್)",
+      "englishExplanation": "A numeric scale used to specify the acidity or basicity of an aqueous solution.",
+      "kannadaExplanation": "ಒಂದು ದ್ರಾವಣವು ಆಮ್ಲೀಯವೇ ಅಥವಾ ಪ್ರತ್ಯಾಮ್ಲೀಯವೇ ಎಂದು ಅಳೆಯಲು ಬಳಸುವ ಸಂಖ್ಯಾತ್ಮಕ ಅಳತೆಗೋಲು.",
+      "englishExample": "Pure water has a neutral pH of 7 on the scale.",
+      "kannadaExample": "ಶುದ್ಧ ನೀರು ಪಿಎಚ್ ಅಳತೆಗೋಲಿನಲ್ಲಿ 7 ರಷ್ಟು ತಟಸ್ಥ ಮೌಲ್ಯವನ್ನು ಹೊಂದಿರುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Coordinate Plane",
+      "kannadaMeaning": "ನಿರ್ದೇಶಾಂಕ ಸಮತಲ (ಕೋಆರ್ಡಿನೇಟ್ ಪ್ಲೇನ್)",
+      "englishExplanation": "A two-dimensional surface formed by two intersecting number lines (x-axis and y-axis).",
+      "kannadaExplanation": "x-ಅಕ್ಷ ಮತ್ತು y-ಅಕ್ಷಗಳು ಒಂದಕ್ಕೊಂದು ಛೇದಿಸುವ ಮೂಲಕ ರೂಪುಗೊಂಡ ದ್ವಿಪರಿಮಾಣ ಸಮತಲ.",
+      "englishExample": "We use the coordinate plane to plot points in geometry.",
+      "kannadaExample": "ಜ್ಯಾಮಿತಿಯಲ್ಲಿ ಬಿಂದುಗಳನ್ನು ಗುರುತಿಸಲು ನಾವು ನಿರ್ದೇಶಾಂಕ ಸಮತಲವನ್ನು ಬಳಸುತ್ತೇವೆ."
+    },
+    {
+      "englishWord": "Nationalism",
+      "kannadaMeaning": "ರಾಷ್ಟ್ರೀಯತೆ (ನ್ಯಾಷನಲಿಸಂ)",
+      "englishExplanation": "Identification with one's own nation and support for its interests, especially to the exclusion or detriment of the interests of other nations.",
+      "kannadaExplanation": "ತನ್ನ ರಾಷ್ಟ್ರದ ಬಗ್ಗೆ ಇರುವ ಅಭಿಮಾನ ಮತ್ತು ದೇಶದ ಹಿತಾಸಕ್ತಿಯನ್ನು ರಕ್ಷಿಸುವ ಭಾವನೆ.",
+      "englishExample": "Nationalism played a huge role in India's struggle for independence.",
+      "kannadaExample": "ಭಾರತದ ಸ್ವಾತಂತ್ರ್ಯ ಹೋರಾಟದಲ್ಲಿ ರಾಷ್ಟ್ರೀಯತೆ ಪ್ರಮುಖ ಪಾತ್ರ ವಹಿಸಿದೆ."
+    },
+    {
+      "englishWord": "Hyperlink",
+      "kannadaMeaning": "ಕೊಂಡಿ (ಹೈಪರ್‌ಲಿಂಕ್)",
+      "englishExplanation": "A link from a hypertext file or document to another location or file, typically activated by clicking on a highlighted word or image.",
+      "kannadaExplanation": "ಒಂದು ವೆಬ್ ಪುಟದಿಂದ ಮತ್ತೊಂದು ಪುಟಕ್ಕೆ ಸಂಪರ್ಕ ಕಲ್ಪಿಸುವ ನೀಲಿ ಬಣ್ಣದ ಅಕ್ಷರ ಅಥವಾ ಚಿತ್ರ.",
+      "englishExample": "Click on the hyperlink to read more about this topic.",
+      "kannadaExample": "ಈ ವಿಷಯದ ಬಗ್ಗೆ ಹೆಚ್ಚು ತಿಳಿಯಲು ಹೈಪರ್‌ಲಿಂಕ್ ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ."
+    },
+    {
+      "englishWord": "Solidification",
+      "kannadaMeaning": "ಘನೀಕರಣ (ಸೋಲಿಡಿಫಿಕೇಶನ್)",
+      "englishExplanation": "The phase change in which a liquid turns into a solid when its temperature is lowered below its freezing point.",
+      "kannadaExplanation": "ದ್ರವ ಪದಾರ್ಥವು ತಂಪಾದಾಗ ಘನ ರೂಪಕ್ಕೆ ಬದಲಾಗುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "The solidification of molten lava creates new rock surfaces.",
+      "kannadaExample": "ಕರಗಿದ ಲಾವಾ ಘನೀಕರಣಗೊಳ್ಳುವುದರಿಂದ ಹೊಸ ಬಂಡೆಗಳು ಸೃಷ್ಟಿಯಾಗುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Square Root",
+      "kannadaMeaning": "ವರ್ಗಮೂಲ (ಸ್ಕ್ವೇರ್ ರೂಟ್)",
+      "englishExplanation": "A number that, when multiplied by itself, gives the original number.",
+      "kannadaExplanation": "ಯಾವ ಸಂಖ್ಯೆಯನ್ನು ತನ್ನಿಂದಲೇ ಗುಣಿಸಿದರೆ ಮೂಲ ಸಂಖ್ಯೆ ಬರುತ್ತದೆಯೋ ಆ ಸಂಖ್ಯೆ.",
+      "englishExample": "The square root of 25 is 5 because 5 times 5 equals 25.",
+      "kannadaExample": "25 ರ ವರ್ಗಮೂಲ 5 ಆಗಿದೆ ಏಕೆಂದರೆ 5 ಗುಣಿಸು 5 ಅಂದರೆ 25."
+    },
+    {
+      "englishWord": "Suffrage",
+      "kannadaMeaning": "ಮತದಾನದ ಹಕ್ಕು (ಸಫ್ರೇಜ್)",
+      "englishExplanation": "The right to vote in political elections.",
+      "kannadaExplanation": "ಚುನಾವಣೆಗಳಲ್ಲಿ ಮತ ಚಲಾಯಿಸಲು ಸಂವಿಧಾನಬದ್ಧವಾಗಿ ಸಿಗುವ ಹಕ್ಕು.",
+      "englishExample": "Universal adult suffrage means every adult citizen has the right to vote.",
+      "kannadaExample": "ಸಾರ್ವತ್ರಿಕ ವಯಸ್ಕ ಮತದಾನದ ಹಕ್ಕು ಎಂದರೆ ಪ್ರತಿಯೊಬ್ಬ ವಯಸ್ಕ ನಾಗರಿಕನೂ ಮತ ಚಲಾಯಿಸಬಹುದು ಎಂದರ್ಥ."
+    },
+
+
+    {
+      "englishWord": "Computer",
+      "kannadaMeaning": "ಗಣಕಯಂತ್ರ (ಕಂಪ್ಯೂಟರ್)",
+      "englishExplanation": "An electronic device for storing and processing data, typically in binary form, according to instructions given to it in a variable program.",
+      "kannadaExplanation": "ದತ್ತಾಂಶವನ್ನು ಶೇಖರಿಸುವ ಮತ್ತು ಸಂಸ್ಕರಿಸುವ ಒಂದು ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಸಾಧನ.",
+      "englishExample": "A computer can perform complex calculations in a fraction of a second.",
+      "kannadaExample": "ಗಣಕಯಂತ್ರವು ಒಂದು ಕ್ಷಣದಲ್ಲಿ ಸಂಕೀರ್ಣವಾದ ಲೆಕ್ಕಾಚಾರಗಳನ್ನು ಮಾಡಬಲ್ಲದು."
+    },
+    {
+      "englishWord": "Oxygen",
+      "kannadaMeaning": "ಆಮ್ಲಜನಕ (ಆಕ್ಸಿಜನ್)",
+      "englishExplanation": "A colorless, odorless reactive gas, the chemical element of atomic number 8 and the life-supporting component of the air.",
+      "kannadaExplanation": "ಬಣ್ಣ ಮತ್ತು ವಾಸನೆ ಇಲ್ಲದ, ಜೀವಿಗಳ ಉಸಿರಾಟಕ್ಕೆ ಅಗತ್ಯವಾದ ಒಂದು ಅನಿಲ ಮೂಲವಸ್ತು.",
+      "englishExample": "Humans need oxygen to breathe and survive.",
+      "kannadaExample": "ಮನುಷ್ಯರು ಉಸಿರಾಡಲು ಮತ್ತು ಬದುಕಲು ಆಮ್ಲಜನಕದ ಅಗತ್ಯವಿದೆ."
+    },
+    {
+      "englishWord": "Perimeter",
+      "kannadaMeaning": "ಸುತ್ತಳತೆ (ಪೆರಿಮೀಟರ್)",
+      "englishExplanation": "The continuous line forming the boundary of a closed geometric figure.",
+      "kannadaExplanation": "ಒಂದು ಆಕೃತಿಯನ್ನು ಸುತ್ತುವರೆದಿರುವ ಒಟ್ಟು ಉದ್ದ ಅಥವಾ ಗಡಿರೇಖೆ.",
+      "englishExample": "To fence the garden, we need to calculate its perimeter.",
+      "kannadaExample": "ತೋಟಕ್ಕೆ ಬೇಲಿ ಹಾಕಲು, ನಾವು ಅದರ ಸುತ್ತಳತೆಯನ್ನು ಲೆಕ್ಕ ಹಾಕಬೇಕು."
+    },
+    {
+      "englishWord": "Civics",
+      "kannadaMeaning": "ಪೌರನೀತಿ (ಸಿವಿಕ್ಸ್)",
+      "englishExplanation": "The study of the rights and duties of citizenship.",
+      "kannadaExplanation": "ನಾಗರಿಕರ ಹಕ್ಕುಗಳು ಮತ್ತು ಕರ್ತವ್ಯಗಳ ಬಗ್ಗೆ ಅಧ್ಯಯನ ಮಾಡುವ ಶಾಸ್ತ್ರ.",
+      "englishExample": "Civics helps students understand how the government works.",
+      "kannadaExample": "ಪೌರನೀತಿಯು ಸರ್ಕಾರ ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ ಎಂಬುದನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Bit",
+      "kannadaMeaning": "ಬಿಟ್ / ಅತ್ಯಲ್ಪ ಮಾಹಿತಿ ಘಟಕ",
+      "englishExplanation": "The smallest unit of information in a computer, represented as either a 0 or a 1.",
+      "kannadaExplanation": "ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಮಾಹಿತಿಯ ಅತ್ಯಂತ ಚಿಕ್ಕ ಘಟಕ, ಇದನ್ನು 0 ಅಥವಾ 1 ಎಂದು ಗುರುತಿಸಲಾಗುತ್ತದೆ.",
+      "englishExample": "Eight bits make up one byte.",
+      "kannadaExample": "ಎಂಟು ಬಿಟ್‌ಗಳು ಸೇರಿ ಒಂದು ಬೈಟ್ ಆಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Hydrogen",
+      "kannadaMeaning": "ಜಲಜನಕ (ಹೈಡ್ರೋಜನ್)",
+      "englishExplanation": "The lightest and most abundant chemical element in the universe.",
+      "kannadaExplanation": "ವಿಶ್ವದಲ್ಲಿ ಅತಿ ಹಗುರವಾದ ಮತ್ತು ಅತಿ ಹೆಚ್ಚು ಪ್ರಮಾಣದಲ್ಲಿ ಕಂಡುಬರುವ ಮೂಲವಸ್ತು.",
+      "englishExample": "Hydrogen and oxygen combine to form water.",
+      "kannadaExample": "ಜಲಜನಕ ಮತ್ತು ಆಮ್ಲಜನಕ ಸೇರಿ ನೀರನ್ನು ಉಂಟುಮಾಡುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Probability",
+      "kannadaMeaning": "ಸಂಭವನೀಯತೆ (ಪ್ರಾಬಬಿಲಿಟಿ)",
+      "englishExplanation": "The extent to which an event is likely to occur, measured by the ratio of the favorable cases to the whole number of cases possible.",
+      "kannadaExplanation": "ಒಂದು ಘಟನೆ ಸಂಭವಿಸುವ ಸಾಧ್ಯತೆಯನ್ನು ಅಳೆಯುವ ಗಣಿತದ ವಿಧಾನ.",
+      "englishExample": "The probability of getting heads when tossing a coin is 1/2.",
+      "kannadaExample": "ನಾಣ್ಯವನ್ನು ಚಿಮ್ಮಿದಾಗ 'ಹೆಡ್' ಬೀಳುವ ಸಂಭವನೀಯತೆ 1/2 ಆಗಿದೆ."
+    },
+    {
+      "englishWord": "Empire",
+      "kannadaMeaning": "ಸಾಮ್ರಾಜ್ಯ (ಎಂಪೈರ್)",
+      "englishExplanation": "An extensive group of states or countries under a single supreme authority.",
+      "kannadaExplanation": "ಒಬ್ಬನೇ ದೊರೆಯ ಆಳ್ವಿಕೆಯ ಕೆಳಗಿರುವ ವಿಶಾಲವಾದ ಪ್ರದೇಶ ಅಥವಾ ಅನೇಕ ದೇಶಗಳ ಗುಂಪು.",
+      "englishExample": "The Mauryan Empire was one of the largest in ancient India.",
+      "kannadaExample": "ಮೌರ್ಯ ಸಾಮ್ರಾಜ್ಯವು ಪ್ರಾಚೀನ ಭಾರತದ ಅತಿದೊಡ್ಡ ಸಾಮ್ರಾಜ್ಯಗಳಲ್ಲಿ ಒಂದಾಗಿತ್ತು."
+    },
+    {
+      "englishWord": "Firewall",
+      "kannadaMeaning": "ಅಗ್ನಿಗೋಡೆ / ಫೈರ್‌ವಾಲ್",
+      "englishExplanation": "A part of a computer system or network that is designed to block unauthorized access while permitting outward communication.",
+      "kannadaExplanation": "ಅನಧಿಕೃತ ವ್ಯಕ್ತಿಗಳು ಕಂಪ್ಯೂಟರ್ ಜಾಲವನ್ನು ಪ್ರವೇಶಿಸದಂತೆ ತಡೆಯುವ ಭದ್ರತಾ ವ್ಯವಸ್ಥೆ.",
+      "englishExample": "Always keep your firewall turned on to stay safe online.",
+      "kannadaExample": "ಅಂತರಜಾಲದಲ್ಲಿ ಸುರಕ್ಷಿತವಾಗಿರಲು ಯಾವಾಗಲೂ ಫೈರ್‌ವಾಲ್ ಅನ್ನು ಆನ್ ಮಾಡಿರಬೇಕು."
+    },
+    {
+      "englishWord": "Catalyst",
+      "kannadaMeaning": "ಉತ್ಪ್ರೇರಕ (ಕ್ಯಾಟಲಿಸ್ಟ್)",
+      "englishExplanation": "A substance that increases the rate of a chemical reaction without itself undergoing any permanent chemical change.",
+      "kannadaExplanation": "ತನ್ನಲ್ಲಿ ಯಾವುದೇ ಬದಲಾವಣೆ ಮಾಡಿಕೊಳ್ಳದೆ ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಯ ವೇಗವನ್ನು ಹೆಚ್ಚಿಸುವ ವಸ್ತು.",
+      "englishExample": "The teacher acted as a catalyst in motivating the students.",
+      "kannadaExample": "ಶಿಕ್ಷಕರು ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಪ್ರೇರೇಪಿಸುವಲ್ಲಿ ಉತ್ಪ್ರೇರಕರಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸಿದರು."
+    },
+    {
+      "englishWord": "Area",
+      "kannadaMeaning": "ವಿಸ್ತೀರ್ಣ (ಏರಿಯಾ)",
+      "englishExplanation": "The extent or measurement of a surface or piece of land.",
+      "kannadaExplanation": "ಒಂದು ಸಮತಟ್ಟಾದ ಆಕೃತಿ ಆಕ್ರಮಿಸಿಕೊಂಡಿರುವ ಜಾಗದ ಅಳತೆ.",
+      "englishExample": "The area of a square is calculated by multiplying its side by itself.",
+      "kannadaExample": "ಚೌಕದ ವಿಸ್ತೀರ್ಣವನ್ನು ಅದರ ಬಾಹುವನ್ನು ಅದರೊಂದಿಗೆ ಗುಣಿಸುವ ಮೂಲಕ ಲೆಕ್ಕ ಹಾಕಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Constitution",
+      "kannadaMeaning": "ಸಂವಿಧಾನ (ಕಾನ್ಸ್ಟಿಟ್ಯೂಷನ್)",
+      "englishExplanation": "A body of fundamental principles or established precedents according to which a state is acknowledged to be governed.",
+      "kannadaExplanation": "ದೇಶದ ಆಡಳಿತಕ್ಕೆ ಮಾರ್ಗದರ್ಶನ ನೀಡುವ ಮೂಲಭೂತ ಕಾನೂನುಗಳ ಚೌಕಟ್ಟು.",
+      "englishExample": "Dr. B.R. Ambedkar is known as the father of the Indian Constitution.",
+      "kannadaExample": "ಡಾ. ಬಿ.ಆರ್. ಅಂಬೇಡ್ಕರ್ ಅವರನ್ನು ಭಾರತದ ಸಂವಿಧಾನದ ಪಿತಾಮಹ ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Peripheral",
+      "kannadaMeaning": "ಪರಿಧಿಯ ಸಾಧನ (ಪೆರಿಫೆರಲ್)",
+      "englishExplanation": "Any auxiliary device such as a computer mouse or keyboard that connects to and works with the computer.",
+      "kannadaExplanation": "ಕಂಪ್ಯೂಟರ್‌ಗೆ ಹೊರಗಿನಿಂದ ಸಂಪರ್ಕಿಸುವ ಹೆಚ್ಚುವರಿ ಸಾಧನಗಳು (ಉದಾ: ಮೌಸ್, ಕೀಬೋರ್ಡ್, ಪ್ರಿಂಟರ್).",
+      "englishExample": "A printer is a commonly used computer peripheral.",
+      "kannadaExample": "ಪ್ರಿಂಟರ್ ಕಂಪ್ಯೂಟರ್‌ನ ಒಂದು ಸಾಮಾನ್ಯ ಪರಿಧಿಯ ಸಾಧನವಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Acid",
+      "kannadaMeaning": "ಆಮ್ಲ (ಆಸಿಡ್)",
+      "englishExplanation": "A chemical substance that neutralizes alkalis, dissolves some metals, and turns blue litmus paper red.",
+      "kannadaExplanation": "ರುಚಿಯಲ್ಲಿ ಹುಳಿಯಾಗಿರುವ ಮತ್ತು ನೀಲಿ ಲಿಟ್ಮಸ್ ಕಾಗದವನ್ನು ಕೆಂಪು ಬಣ್ಣಕ್ಕೆ ಬದಲಿಸುವ ರಾಸಾಯನಿಕ ವಸ್ತು.",
+      "englishExample": "Lemons contain citric acid.",
+      "kannadaExample": "ಲಿಂಬೆ ಹಣ್ಣುಗಳು ಸಿಟ್ರಿಕ್ ಆಮ್ಲವನ್ನು ಹೊಂದಿರುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Constant",
+      "kannadaMeaning": "ಸ್ಥಿರಾಂಕ (ಕಾನ್ಸ್ಟೆಂಟ್)",
+      "englishExplanation": "A quantity or number that does not change its value.",
+      "kannadaExplanation": "ಯಾವಾಗಲೂ ಒಂದೇ ಬೆಲೆಯನ್ನು ಹೊಂದಿರುವ ಮತ್ತು ಬದಲಾಗದ ಸಂಖ್ಯೆ.",
+      "englishExample": "In the expression 2x + 5, the number 5 is a constant.",
+      "kannadaExample": "2x + 5 ಎಂಬ ಪದಗುಚ್ಛದಲ್ಲಿ, 5 ಎಂಬ ಸಂಖ್ಯೆ ಸ್ಥಿರಾಂಕವಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Archaeology",
+      "kannadaMeaning": "ಪುರಾತತ್ವ ಶಾಸ್ತ್ರ (ಆರ್ಕಿಯಾಲಜಿ)",
+      "englishExplanation": "The study of human history and prehistory through the excavation of sites and the analysis of artifacts.",
+      "kannadaExplanation": "ಭೂಮಿಯನ್ನು ಅಗೆದು ತೆಗೆದ ಅವಶೇಷಗಳ ಮೂಲಕ ಇತಿಹಾಸವನ್ನು ಅಧ್ಯಯನ ಮಾಡುವ ಶಾಸ್ತ್ರ.",
+      "englishExample": "Archaeology helps us discover how people lived thousands of years ago.",
+      "kannadaExample": "ಸಾವಿರಾರು ವರ್ಷಗಳ ಹಿಂದೆ ಜನರು ಹೇಗೆ ಬದುಕುತ್ತಿದ್ದರು ಎಂಬುದನ್ನು ಪತ್ತೆಹಚ್ಚಲು ಪುರಾತತ್ವ ಶಾಸ್ತ್ರ ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+    },
+    {
+      "englishWord": "RAM",
+      "kannadaMeaning": "ತಾತ್ಕಾಲಿಕ ನೆನಪಿನ ಶಕ್ತಿ (ರಾಮ್)",
+      "englishExplanation": "Random Access Memory; the fast-access memory that a computer uses to store data that it is currently using.",
+      "kannadaExplanation": "ಕಂಪ್ಯೂಟರ್ ಪ್ರಸ್ತುತ ಕೆಲಸ ಮಾಡುತ್ತಿರುವ ಮಾಹಿತಿಗಳನ್ನು ಸಂಗ್ರಹಿಸುವ ವೇಗದ ಮೆಮೊರಿ.",
+      "englishExample": "If your computer is slow, you might need more RAM.",
+      "kannadaExample": "ನಿಮ್ಮ ಕಂಪ್ಯೂಟರ್ ನಿಧಾನವಾಗಿದ್ದರೆ, ನಿಮಗೆ ಹೆಚ್ಚಿನ ರಾಮ್ ಅಗತ್ಯವಿರಬಹುದು."
+    },
+    {
+      "englishWord": "Base",
+      "kannadaMeaning": "ಪ್ರತ್ಯಾಮ್ಲ (ಬೇಸ್)",
+      "englishExplanation": "A substance that can neutralize acid and turns red litmus paper blue.",
+      "kannadaExplanation": "ಆಮ್ಲವನ್ನು ತಟಸ್ಥಗೊಳಿಸುವ ಮತ್ತು ಕೆಂಪು ಲಿಟ್ಮಸ್ ಕಾಗದವನ್ನು ನೀಲಿ ಬಣ್ಣಕ್ಕೆ ಬದಲಿಸುವ ವಸ್ತು.",
+      "englishExample": "Soap is a common example of a base.",
+      "kannadaExample": "ಸೋಪು ಪ್ರತ್ಯಾಮ್ಲಕ್ಕೆ ಒಂದು ಸಾಮಾನ್ಯ ಉದಾಹರಣೆಯಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Ratio",
+      "kannadaMeaning": "ಅನುಪಾತ (ರೇಶಿಯೋ)",
+      "englishExplanation": "The quantitative relation between two amounts showing the number of times one value contains or is contained within the other.",
+      "kannadaExplanation": "ಎರಡು ಸಂಖ್ಯೆಗಳ ನಡುವಿನ ಹೋಲಿಕೆ ಅಥವಾ ಪ್ರಮಾಣ.",
+      "englishExample": "The ratio of boys to girls in the class is 2:3.",
+      "kannadaExample": "ತರಗತಿಯಲ್ಲಿ ಹುಡುಗರು ಮತ್ತು ಹುಡುಗಿಯರ ಅನುಪಾತ 2:3 ಆಗಿದೆ."
+    },
+    {
+      "englishWord": "Dynasty",
+      "kannadaMeaning": "ರಾಜವಂಶ (ಡೈನಾಸ್ಟಿ)",
+      "englishExplanation": "A line of hereditary rulers of a country.",
+      "kannadaExplanation": "ಒಂದೇ ಕುಟುಂಬಕ್ಕೆ ಸೇರಿದ ರಾಜರ ಸರಣಿ.",
+      "englishExample": "The Mughal dynasty ruled India for several centuries.",
+      "kannadaExample": "ಮೊಘಲ್ ರಾಜವಂಶವು ಭಾರತವನ್ನು ಹಲವು ಶತಮಾನಗಳ ಕಾಲ ಆಳಿತು."
+    },
+
+    {
+      "englishWord": "Microprocessor",
+      "kannadaMeaning": "ಸೂಕ್ಷ್ಮ ಸಂಸ್ಕಾರಕ (ಮೈಕ್ರೋಪ್ರೊಸೆಸರ್)",
+      "englishExplanation": "An integrated circuit that contains all the functions of a central processing unit of a computer.",
+      "kannadaExplanation": "ಕಂಪ್ಯೂಟರ್‌ನ ಸಿಪಿಯುನ ಎಲ್ಲಾ ಕಾರ್ಯಗಳನ್ನು ನಿರ್ವಹಿಸುವ ಒಂದು ಸಣ್ಣ ಇಂಟಿಗ್ರೇಟೆಡ್ ಸರ್ಕ್ಯೂಟ್ ಚಿಪ್.",
+      "englishExample": "The microprocessor is the heart of every modern laptop.",
+      "kannadaExample": "ಮೈಕ್ರೋಪ್ರೊಸೆಸರ್ ಪ್ರತಿ ಆಧುನಿಕ ಲ್ಯಾಪ್‌ಟಾಪ್‌ನ ಹೃದಯವಿದ್ದಂತೆ."
+    },
+    {
+      "englishWord": "Carbon Dioxide",
+      "kannadaMeaning": "ಇಂಗಾಲದ ಡೈಆಕ್ಸೈಡ್",
+      "englishExplanation": "A colorless gas produced by burning carbon and organic compounds and by respiration.",
+      "kannadaExplanation": "ಇಂಗಾಲದ ವಸ್ತುಗಳನ್ನು ಸುಡುವುದರಿಂದ ಮತ್ತು ಉಸಿರಾಟದಿಂದ ಉತ್ಪತ್ತಿಯಾಗುವ ಬಣ್ಣರಹಿತ ಅನಿಲ.",
+      "englishExample": "Plants absorb carbon dioxide and release oxygen during photosynthesis.",
+      "kannadaExample": "ಸಸ್ಯಗಳು ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆಯ ಸಮಯದಲ್ಲಿ ಇಂಗಾಲದ ಡೈಆಕ್ಸೈಡ್ ಅನ್ನು ಹೀರಿಕೊಂಡು ಆಮ್ಲಜನಕವನ್ನು ಬಿಡುಗಡೆ ಮಾಡುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Algebraic Expression",
+      "kannadaMeaning": "ಬೀಜಗಣಿತದ ಪದಗುಚ್ಛ (ಆಲ್ಜಿಬ್ರಾಯಿಕ್ ಎಕ್ಸ್‌ಪ್ರೆಶನ್)",
+      "englishExplanation": "A mathematical phrase that can contain ordinary numbers, variables, and operators.",
+      "kannadaExplanation": "ಸಂಖ್ಯೆಗಳು, ಚರಾಂಶಗಳು ಮತ್ತು ಗಣಿತದ ಚಿಹ್ನೆಗಳನ್ನು ಒಳಗೊಂಡಿರುವ ಒಂದು ಗಣಿತದ ಹೇಳಿಕೆ.",
+      "englishExample": "3x + 7 is an algebraic expression where x is the variable.",
+      "kannadaExample": "3x + 7 ಎಂಬುದು ಒಂದು ಬೀಜಗಣಿತದ ಪದಗುಚ್ಛವಾಗಿದ್ದು, ಇಲ್ಲಿ x ಚರಾಂಶವಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Inscriptions",
+      "kannadaMeaning": "ಶಾಸನಗಳು (ಇನ್-ಸ್ಕ್ರಿಪ್ಷನ್ಸ್)",
+      "englishExplanation": "Words inscribed, as on a monument or in a book; historical records carved on stones or copper plates.",
+      "kannadaExplanation": "ಕಲ್ಲುಗಳು ಅಥವಾ ತಾಮ್ರದ ಫಲಕಗಳ ಮೇಲೆ ಕೆತ್ತಲಾದ ಐತಿಹಾಸಿಕ ದಾಖಲೆಗಳು.",
+      "englishExample": "Asoka's inscriptions give us valuable information about his empire.",
+      "kannadaExample": "ಅಶೋಕನ ಶಾಸನಗಳು ಅವನ ಸಾಮ್ರಾಜ್ಯದ ಬಗ್ಗೆ ಅಮೂಲ್ಯವಾದ ಮಾಹಿತಿಯನ್ನು ನೀಡುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Pixel",
+      "kannadaMeaning": "ಚಿತ್ರಬಿಂದು (ಪಿಕ್ಸೆಲ್)",
+      "englishExplanation": "A minute area of illumination on a display screen, one of many from which an image is composed.",
+      "kannadaExplanation": "ಕಂಪ್ಯೂಟರ್ ಪರದೆಯ ಮೇಲೆ ಚಿತ್ರವನ್ನು ರೂಪಿಸುವ ಅತ್ಯಂತ ಚಿಕ್ಕ ಬಿಂದು.",
+      "englishExample": "A high-resolution screen has millions of pixels.",
+      "kannadaExample": "ಉನ್ನತ ರೆಸಲ್ಯೂಶನ್ ಪರದೆಯು ಲಕ್ಷಾಂತರ ಪಿಕ್ಸೆಲ್‌ಗಳನ್ನು ಹೊಂದಿರುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Nitrogen",
+      "kannadaMeaning": "ಸಾರಜನಕ (ನೈಟ್ರೋಜನ್)",
+      "englishExplanation": "The chemical element that makes up about 78% of the Earth's atmosphere.",
+      "kannadaExplanation": "ಭೂಮಿಯ ವಾತಾವರಣದ ಶೇಕಡಾ 78 ರಷ್ಟು ಭಾಗವನ್ನು ಹೊಂದಿರುವ ಅನಿಲ ಮೂಲವಸ್ತು.",
+      "englishExample": "Nitrogen is essential for the growth of plants.",
+      "kannadaExample": "ಸಸ್ಯಗಳ ಬೆಳವಣಿಗೆಗೆ ಸಾರಜನಕ ಅತ್ಯಗತ್ಯ."
+    },
+    {
+      "englishWord": "Factorization",
+      "kannadaMeaning": "ಅಪವರ್ತಿಸುವಿಕೆ (ಫ್ಯಾಕ್ಟರೈಸೇಶನ್)",
+      "englishExplanation": "The process of breaking down a number or expression into a product of simpler factors.",
+      "kannadaExplanation": "ಒಂದು ಸಂಖ್ಯೆ ಅಥವಾ ಪದಗುಚ್ಛವನ್ನು ಅದರ ಗುಣಲಬ್ಧಗಳಾಗಿ ವಿಂಗಡಿಸುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "Factorization of 12 gives factors like 2, 3, 4, and 6.",
+      "kannadaExample": "12 ರ ಅಪವರ್ತಿಸುವಿಕೆಯು 2, 3, 4 ಮತ್ತು 6 ರಂತಹ ಅಪವರ್ತನಗಳನ್ನು ನೀಡುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Civics",
+      "kannadaMeaning": "ಪೌರನೀತಿ (ಸಿವಿಕ್ಸ್)",
+      "englishExplanation": "The study of the rights and duties of citizenship.",
+      "kannadaExplanation": "ನಾಗರಿಕರ ಹಕ್ಕುಗಳು ಮತ್ತು ಕರ್ತವ್ಯಗಳ ಬಗ್ಗೆ ಅಧ್ಯಯನ ಮಾಡುವ ಶಾಸ್ತ್ರ.",
+      "englishExample": "Civics teaches us how to be responsible citizens.",
+      "kannadaExample": "ಪೌರನೀತಿಯು ನಮಗೆ ಜವಾಬ್ದಾರಿಯುತ ನಾಗರಿಕರಾಗುವುದು ಹೇಗೆ ಎಂದು ಕಲಿಸುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Storage Device",
+      "kannadaMeaning": "ಸಂಗ್ರಹಣಾ ಸಾಧನ (ಸ್ಟೋರೇಜ್ ಡಿವೈಸ್)",
+      "englishExplanation": "A piece of hardware used for recording and storing data (e.g., Hard Disk, Pen Drive).",
+      "kannadaExplanation": "ಮಾಹಿತಿಯನ್ನು ಉಳಿಸಲು ಮತ್ತು ಸಂಗ್ರಹಿಸಲು ಬಳಸುವ ಸಾಧನ (ಉದಾಹರಣೆಗೆ ಹಾರ್ಡ್ ಡಿಸ್ಕ್, ಪೆನ್ ಡ್ರೈವ್).",
+      "englishExample": "A pen drive is a portable storage device.",
+      "kannadaExample": "ಪೆನ್ ಡ್ರೈವ್ ಒಂದು ಸುಲಭವಾಗಿ ಸಾಗಿಸಬಹುದಾದ ಸಂಗ್ರಹಣಾ ಸಾಧನವಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Metals",
+      "kannadaMeaning": "ಲೋಹಗಳು (ಮೆಟಲ್ಸ್)",
+      "englishExplanation": "Elements that are typically hard, shiny, and good conductors of heat and electricity.",
+      "kannadaExplanation": "ಸಾಮಾನ್ಯವಾಗಿ ಗಟ್ಟಿಯಾದ, ಹೊಳೆಯುವ ಮತ್ತು ಶಾಖ ಹಾಗೂ ವಿದ್ಯುತ್ ಅನ್ನು ಹರಿಯಬಿಡುವ ಮೂಲವಸ್ತುಗಳು.",
+      "englishExample": "Iron and copper are widely used metals in construction.",
+      "kannadaExample": "ಕಟ್ಟಡ ನಿರ್ಮಾಣದಲ್ಲಿ ಕಬ್ಬಿಣ ಮತ್ತು ತಾಮ್ರವನ್ನು ವ್ಯಾಪಕವಾಗಿ ಬಳಸುವ ಲೋಹಗಳಾಗಿವೆ."
+    },
+    {
+      "englishWord": "Equation",
+      "kannadaMeaning": "ಸಮೀಕರಣ (ಇಕ್ವೇಷನ್)",
+      "englishExplanation": "A mathematical statement showing that two expressions are equal using the '=' sign.",
+      "kannadaExplanation": "'=' ಚಿಹ್ನೆಯನ್ನು ಬಳಸಿ ಎರಡು ಪದಗುಚ್ಛಗಳು ಸಮಾನವಾಗಿವೆ ಎಂದು ತೋರಿಸುವ ಗಣಿತದ ಹೇಳಿಕೆ.",
+      "englishExample": "The equation 2x = 10 means that x equals 5.",
+      "kannadaExample": "2x = 10 ಎಂಬ ಸಮೀಕರಣವು x ಐದಕ್ಕೆ ಸಮ ಎಂದು ತಿಳಿಸುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Imperialism",
+      "kannadaMeaning": "ಸಾಮ್ರಾಜ್ಯಶಾಹಿ (ಇಂಪೀರಿಯಲಿಸಂ)",
+      "englishExplanation": "A policy of extending a country's power and influence through diplomacy or military force.",
+      "kannadaExplanation": "ರಾಜತಾಂತ್ರಿಕತೆ ಅಥವಾ ಸೈನಿಕ ಬಲದ ಮೂಲಕ ಒಂದು ದೇಶದ ಪ್ರಭಾವವನ್ನು ವಿಸ್ತರಿಸುವ ನೀತಿ.",
+      "englishExample": "The 19th century was marked by the rise of European imperialism.",
+      "kannadaExample": "19 ನೇ ಶತಮಾನವು ಯುರೋಪಿಯನ್ ಸಾಮ್ರಾಜ್ಯಶಾಹಿಯ ಬೆಳವಣಿಗೆಗೆ ಸಾಕ್ಷಿಯಾಯಿತು."
+    },
+    {
+      "englishWord": "Programming Language",
+      "kannadaMeaning": "ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆ",
+      "englishExplanation": "A formal language comprising a set of instructions that produce various kinds of output (e.g., Python, Java).",
+      "kannadaExplanation": "ಕಂಪ್ಯೂಟರ್‌ಗೆ ಸೂಚನೆಗಳನ್ನು ನೀಡಲು ಬಳಸುವ ಒಂದು ಔಪಚಾರಿಕ ಭಾಷೆ (ಉದಾಹರಣೆಗೆ ಪೈಥಾನ್, ಜಾವಾ).",
+      "englishExample": "Python is a very popular programming language for beginners.",
+      "kannadaExample": "ಪೈಥಾನ್ ಆರಂಭಿಕರಿಗಾಗಿ ಅತ್ಯಂತ ಜನಪ್ರಿಯ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Non-metals",
+      "kannadaMeaning": "ಅಲೋಹಗಳು (ನಾನ್-ಮೆಟಲ್ಸ್)",
+      "englishExplanation": "Elements that lack the characteristics of metals, often poor conductors of heat and electricity.",
+      "kannadaExplanation": "ಲೋಹದ ಗುಣಲಕ್ಷಣಗಳಿಲ್ಲದ ಮತ್ತು ಶಾಖ ಹಾಗೂ ವಿದ್ಯುತ್ ಅನ್ನು ಸರಿಯಾಗಿ ಹರಿಯಬಿಡದ ಮೂಲವಸ್ತುಗಳು.",
+      "englishExample": "Sulfur and carbon are examples of non-metals.",
+      "kannadaExample": "ಗಂಧಕ ಮತ್ತು ಇಂಗಾಲ ಅಲೋಹಗಳಿಗೆ ಉದಾಹರಣೆಗಳಾಗಿವೆ."
+    },
+    {
+      "englishWord": "Inequality",
+      "kannadaMeaning": "ಅಸಮಾನತೆ (ಇನ್-ಇಕ್ವಾಲಿಟಿ)",
+      "englishExplanation": "A mathematical sentence that uses symbols like < or > to compare two quantities.",
+      "kannadaExplanation": "ಎರಡು ಪ್ರಮಾಣಗಳನ್ನು ಹೋಲಿಸಲು < ಅಥವಾ > ನಂತಹ ಚಿಹ್ನೆಗಳನ್ನು ಬಳಸುವ ಗಣಿತದ ವಾಕ್ಯ.",
+      "englishExample": "Solving an inequality helps find a range of possible values.",
+      "kannadaExample": "ಅಸಮಾನತೆಯನ್ನು ಬಿಡಿಸುವುದರಿಂದ ಸಾಧ್ಯವಿರುವ ಬೆಲೆಗಳ ವ್ಯಾಪ್ತಿಯನ್ನು ಕಂಡುಹಿಡಿಯಬಹುದು."
+    },
+    {
+      "englishWord": "Manuscripts",
+      "kannadaMeaning": "ಹಸ್ತಪ್ರತಿಗಳು (ಮ್ಯಾನ್ಯುಸ್ಕ್ರಿಪ್ಟ್ಸ್)",
+      "englishExplanation": "A book, document, or piece of music written by hand rather than typed or printed.",
+      "kannadaExplanation": "ಮುದ್ರಿಸುವ ಬದಲು ಕೈಯಿಂದ ಬರೆಯಲಾದ ಹಳೆಯ ಪುಸ್ತಕ ಅಥವಾ ದಾಖಲೆಗಳು.",
+      "englishExample": "Historians study ancient manuscripts to understand the past.",
+      "kannadaExample": "ಇತಿಹಾಸಕಾರರು ಭೂತಕಾಲವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಪ್ರಾಚೀನ ಹಸ್ತಪ್ರತಿಗಳನ್ನು ಅಧ್ಯಯನ ಮಾಡುತ್ತಾರೆ."
+    },
+    {
+      "englishWord": "Data",
+      "kannadaMeaning": "ದತ್ತಾಂಶ / ಮಾಹಿತಿ (ಡೇಟಾ)",
+      "englishExplanation": "Facts and statistics collected together for reference or analysis.",
+      "kannadaExplanation": "ವಿಶ್ಲೇಷಣೆಗಾಗಿ ಸಂಗ್ರಹಿಸಲಾದ ಸತ್ಯಗಳು ಮತ್ತು ಅಂಕಿಅಂಶಗಳ ಮಾಹಿತಿ.",
+      "englishExample": "We enter data into a spreadsheet to create charts.",
+      "kannadaExample": "ನಾವು ಚಾರ್ಟ್‌ಗಳನ್ನು ರಚಿಸಲು ಸ್ಪ್ರೆಡ್‌ಶೀಟ್‌ನಲ್ಲಿ ದತ್ತಾಂಶವನ್ನು ನಮೂದಿಸುತ್ತೇವೆ."
+    },
+    {
+      "englishWord": "Noble Gases",
+      "kannadaMeaning": "ಶ್ರೇಷ್ಠ ಅನಿಲಗಳು / ನಿಷ್ಕ್ರಿಯ ಅನಿಲಗಳು",
+      "englishExplanation": "A group of chemical elements that are very stable and do not easily react with other elements (e.g., Helium, Neon).",
+      "kannadaExplanation": "ಬೇರೆ ಯಾವುದೇ ಮೂಲವಸ್ತುಗಳೊಂದಿಗೆ ಸುಲಭವಾಗಿ ವರ್ತಿಸದ ಸ್ಥಿರವಾದ ಅನಿಲಗಳ ಗುಂಪು.",
+      "englishExample": "Helium is a noble gas used in balloons because it is very light.",
+      "kannadaExample": "ಹೀಲಿಯಂ ಒಂದು ಶ್ರೇಷ್ಠ ಅನಿಲವಾಗಿದ್ದು, ಇದು ಹಗುರವಾಗಿರುವುದರಿಂದ ಬಲೂನ್‌ಗಳಲ್ಲಿ ಬಳಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Simplification",
+      "kannadaMeaning": "ಸರಳೀಕರಣ (ಸಿಂಪ್ಲಿಫಿಕೇಶನ್)",
+      "englishExplanation": "The process of making a mathematical expression easier to understand or work with.",
+      "kannadaExplanation": "ಗಣಿತದ ಪದಗುಚ್ಛವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಸುಲಭವಾಗುವಂತೆ ಮಾಡುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "Simplification reduces a long algebraic problem into a smaller one.",
+      "kannadaExample": "ಸರಳೀಕರಣವು ದೊಡ್ಡ ಬೀಜಗಣಿತದ ಸಮಸ್ಯೆಯನ್ನು ಚಿಕ್ಕದಾಗಿ ಮಾಡುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Colonialism",
+      "kannadaMeaning": "ವಸಾಹತುಶಾಹಿ (ಕೊಲೊನಿಯಲಿಸಂ)",
+      "englishExplanation": "The practice of acquiring full or partial political control over another country.",
+      "kannadaExplanation": "ಮತ್ತೊಂದು ದೇಶದ ಮೇಲೆ ಸಂಪೂರ್ಣ ಅಥವಾ ಭಾಗಶಃ ರಾಜಕೀಯ ನಿಯಂತ್ರಣ ಸಾಧಿಸುವ ಪದ್ಧತಿ.",
+      "englishExample": "Colonialism led to the exploitation of many resources in Asia and Africa.",
+      "kannadaExample": "ವಸಾಹತುಶಾಹಿಯು ಏಷ್ಯಾ ಮತ್ತು ಆಫ್ರಿಕಾದ ಅನೇಕ ಸಂಪನ್ಮೂಲಗಳ ದುರ್ಬಳಕೆಗೆ ಕಾರಣವಾಯಿತು."
+    },
+
+    {
+      "englishWord": "Object-Oriented Programming (OOP)",
+      "kannadaMeaning": "ವಸ್ತು-ಆಧಾರಿತ ಪ್ರೋಗ್ರಾಮಿಂಗ್ (ಒಒಪಿ)",
+      "englishExplanation": "A programming paradigm based on the concept of 'objects', which can contain data and code.",
+      "kannadaExplanation": "ದತ್ತಾಂಶ ಮತ್ತು ಕೋಡ್ ಅನ್ನು ಒಳಗೊಂಡಿರುವ 'ವಸ್ತುಗಳ' (objects) ಪರಿಕಲ್ಪನೆಯ ಮೇಲೆ ಆಧಾರಿತವಾದ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ವಿಧಾನ.",
+      "englishExample": "Java and C++ are popular languages that use Object-Oriented Programming.",
+      "kannadaExample": "ಜಾವಾ ಮತ್ತು ಸಿ++ ವಸ್ತು-ಆಧಾರಿತ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಬಳಸುವ ಜನಪ್ರಿಯ ಭಾಷೆಗಳು."
+    },
+    {
+      "englishWord": "Covalent Bond",
+      "kannadaMeaning": "ಸಹವಲೆನ್ಸಿ ಬಂಧ (ಕೋವಲೆಂಟ್ ಬಾಂಡ್)",
+      "englishExplanation": "A chemical bond that involves the sharing of electron pairs between atoms.",
+      "kannadaExplanation": "ಪರಮಾಣುಗಳ ನಡುವೆ ಎಲೆಕ್ಟ್ರಾನ್ ಜೋಡಿಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳುವ ಮೂಲಕ ಉಂಟಾಗುವ ರಾಸಾಯನಿಕ ಬಂಧ.",
+      "englishExample": "A water molecule is formed by covalent bonds between hydrogen and oxygen.",
+      "kannadaExample": "ನೀರಿನ ಅಣುವು ಹೈಡ್ರೋಜನ್ ಮತ್ತು ಆಮ್ಲಜನಕದ ನಡುವಿನ ಸಹವಲೆನ್ಸಿ ಬಂಧಗಳಿಂದ ಉಂಟಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Quadratic Equation",
+      "kannadaMeaning": "ವರ್ಗ ಸಮೀಕರಣ (ಕ್ವಾಡ್ರಾಟಿಕ್ ಇಕ್ವೇಷನ್)",
+      "englishExplanation": "An equation of the second degree, meaning it contains at least one term that is squared (e.g., ax² + bx + c = 0).",
+      "kannadaExplanation": "ಕನಿಷ್ಠ ಒಂದು ವರ್ಗ ಪದವನ್ನು (squared term) ಹೊಂದಿರುವ ಎರಡನೇ ಘಾತದ ಸಮೀಕರಣ.",
+      "englishExample": "The formula x = [-b ± sqrt(b² - 4ac)] / 2a is used to solve quadratic equations.",
+      "kannadaExample": "ವರ್ಗ ಸಮೀಕರಣಗಳನ್ನು ಬಿಡಿಸಲು x = [-b ± sqrt(b² - 4ac)] / 2a ಸೂತ್ರವನ್ನು ಬಳಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Nazism",
+      "kannadaMeaning": "ನಾಜಿಸಂ / ನಾಜಿವಾದ",
+      "englishExplanation": "The political principles of the National Socialist German Workers' Party, associated with Adolf Hitler.",
+      "kannadaExplanation": "ಅಡಾಲ್ಫ್ ಹಿಟ್ಲರ್ ನೇತೃತ್ವದ ಜರ್ಮನ್ ವರ್ಕರ್ಸ್ ಪಾರ್ಟಿಯ ರಾಜಕೀಯ ತತ್ವಗಳು.",
+      "englishExample": "The rise of Nazism in Germany eventually led to the Second World War.",
+      "kannadaExample": "ಜರ್ಮನಿಯಲ್ಲಿ ನಾಜಿವಾದದ ಉದಯವು ಅಂತಿಮವಾಗಿ ಎರಡನೇ ಮಹಾಯುದ್ಧಕ್ಕೆ ಕಾರಣವಾಯಿತು."
+    },
+    {
+      "englishWord": "Operating System (OS)",
+      "kannadaMeaning": "ಕಾರ್ಯನಿರ್ವಹಣಾ ವ್ಯವಸ್ಥೆ (ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್)",
+      "englishExplanation": "Software that manages computer hardware and software resources and provides common services for computer programs.",
+      "kannadaExplanation": "ಕಂಪ್ಯೂಟರ್ ಹಾರ್ಡ್‌ವೇರ್ ಮತ್ತು ತಂತ್ರಾಂಶಗಳನ್ನು ನಿರ್ವಹಿಸುವ ಹಾಗೂ ಇತರ ಪ್ರೋಗ್ರಾಂಗಳಿಗೆ ವೇದಿಕೆ ಒದಗಿಸುವ ಮುಖ್ಯ ತಂತ್ರಾಂಶ.",
+      "englishExample": "Windows, macOS, and Linux are examples of desktop operating systems.",
+      "kannadaExample": "ವಿಂಡೋಸ್, ಮ್ಯಾಕ್ ಓಎಸ್ ಮತ್ತು ಲಿನಕ್ಸ್ ಕಂಪ್ಯೂಟರ್ ಕಾರ್ಯನಿರ್ವಹಣಾ ವ್ಯವಸ್ಥೆಗಳಿಗೆ ಉದಾಹರಣೆಗಳಾಗಿವೆ."
+    },
+    {
+      "englishWord": "Hydrocarbon",
+      "kannadaMeaning": "ಹೈಡ್ರೋಕಾರ್ಬನ್",
+      "englishExplanation": "An organic compound consisting entirely of hydrogen and carbon.",
+      "kannadaExplanation": "ಕೇವಲ ಹೈಡ್ರೋಜನ್ ಮತ್ತು ಕಾರ್ಬನ್ ಪರಮಾಣುಗಳಿಂದ ಮಾಡಲ್ಪಟ್ಟ ಸಾವಯವ ಸಂಯುಕ್ತ ವಸ್ತು.",
+      "englishExample": "Methane and propane are common examples of hydrocarbons used as fuel.",
+      "kannadaExample": "ಇಂಧನವಾಗಿ ಬಳಸಲಾಗುವ ಮಿಥೇನ್ ಮತ್ತು ಪ್ರೋಪೇನ್ ಹೈಡ್ರೋಕಾರ್ಬನ್‌ಗಳಿಗೆ ಸಾಮಾನ್ಯ ಉದಾಹರಣೆಗಳಾಗಿವೆ."
+    },
+    {
+      "englishWord": "Discriminant",
+      "kannadaMeaning": "ಶೋಧಕ (ಡಿಸ್ಕ್ರಿಮಿನೆಂಟ್)",
+      "englishExplanation": "The part of the quadratic formula (b² - 4ac) that reveals the nature of the roots of the equation.",
+      "kannadaExplanation": "ವರ್ಗ ಸಮೀಕರಣದ ಮೂಲಗಳ ಸ್ವಭಾವವನ್ನು ತಿಳಿಸುವ ವರ್ಗ ಸೂತ್ರದ ಭಾಗ (b² - 4ac).",
+      "englishExample": "If the discriminant is zero, the quadratic equation has two equal real roots.",
+      "kannadaExample": "ಶೋಧಕವು ಶೂನ್ಯವಾಗಿದ್ದರೆ, ವರ್ಗ ಸಮೀಕರಣವು ಎರಡು ಸಮನಾದ ನೈಜ ಮೂಲಗಳನ್ನು ಹೊಂದಿರುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Cold War",
+      "kannadaMeaning": "ಶೀತಲ ಸಮರ (ಕೋಲ್ಡ್ ವಾರ್)",
+      "englishExplanation": "A period of geopolitical tension between the United States and the Soviet Union and their respective allies after World War II.",
+      "kannadaExplanation": "ಎರಡನೇ ಮಹಾಯುದ್ಧದ ನಂತರ ಅಮೇರಿಕಾ ಮತ್ತು ಸೋವಿಯತ್ ಒಕ್ಕೂಟದ ನಡುವೆ ಉಂಟಾದ ರಾಜಕೀಯ ಉದ್ವಿಗ್ನತೆಯ ಕಾಲ.",
+      "englishExample": "The Cold War lasted for several decades without direct large-scale fighting.",
+      "kannadaExample": "ಶೀತಲ ಸಮರವು ನೇರ ಯುದ್ಧವಿಲ್ಲದೆ ದಶಕಗಳ ಕಾಲ ಮುಂದುವರಿಯಿತು."
+    },
+    {
+      "englishWord": "Compiler",
+      "kannadaMeaning": "ಕಂಪೈಲರ್ / ಸಂಕಲಕ",
+      "englishExplanation": "A program that converts instructions written in a high-level programming language into machine code.",
+      "kannadaExplanation": "ಉನ್ನತ ಮಟ್ಟದ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯಲ್ಲಿ ಬರೆದ ಸೂಚನೆಗಳನ್ನು ಕಂಪ್ಯೂಟರ್‌ಗೆ ಅರ್ಥವಾಗುವ ಮೆಷಿನ್ ಕೋಡ್ ಆಗಿ ಬದಲಾಯಿಸುವ ಪ್ರೋಗ್ರಾಂ.",
+      "englishExample": "The compiler checks for syntax errors before running the code.",
+      "kannadaExample": "ಕೋಡ್ ಚಲಾಯಿಸುವ ಮೊದಲು ಕಂಪೈಲರ್ ವ್ಯಾಕರಣ ದೋಷಗಳನ್ನು ಪರಿಶೀಲಿಸುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Isotope",
+      "kannadaMeaning": "ಸಮಸ್ಥಾನಿ (ಐಸೋಟೋಪ್)",
+      "englishExplanation": "Atoms of the same element that have the same number of protons but different numbers of neutrons.",
+      "kannadaExplanation": "ಒಂದೇ ಸಂಖ್ಯೆಯ ಪ್ರೋಟಾನ್‌ಗಳನ್ನು ಹೊಂದಿದ್ದು, ಬೇರೆ ಬೇರೆ ಸಂಖ್ಯೆಯ ನ್ಯೂಟ್ರಾನ್‌ಗಳನ್ನು ಹೊಂದಿರುವ ಒಂದೇ ಮೂಲವಸ್ತುವಿನ ಪರಮಾಣುಗಳು.",
+      "englishExample": "Carbon-14 is an isotope of carbon used in dating ancient artifacts.",
+      "kannadaExample": "ಕಾರ್ಬನ್-14 ಎಂಬುದು ಕಾರ್ಬನ್‌ನ ಒಂದು ಸಮಸ್ಥಾನಿಯಾಗಿದ್ದು, ಪ್ರಾಚೀನ ವಸ್ತುಗಳ ವಯಸ್ಸನ್ನು ಕಂಡುಹಿಡಿಯಲು ಬಳಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Arithmetic Progression (AP)",
+      "kannadaMeaning": "ಸಮಾಂತರ ಶ್ರೇಢಿ (ಅರಿತ್ಮೆಟಿಕ್ ಪ್ರೋಗ್ರೆಶನ್)",
+      "englishExplanation": "A sequence of numbers in which the difference between consecutive terms is constant.",
+      "kannadaExplanation": "ಪಕ್ಕದ ಎರಡು ಪದಗಳ ನಡುವಿನ ವ್ಯತ್ಯಾಸವು ಯಾವಾಗಲೂ ಸ್ಥಿರವಾಗಿರುವ ಸಂಖ್ಯಾ ಸರಣಿ.",
+      "englishExample": "2, 4, 6, 8... is an arithmetic progression with a common difference of 2.",
+      "kannadaExample": "2, 4, 6, 8... ಎಂಬುದು 2 ರ ಸಾಮಾನ್ಯ ವ್ಯತ್ಯಾಸವನ್ನು ಹೊಂದಿರುವ ಸಮಾಂತರ ಶ್ರೇಢಿಯಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Facism",
+      "kannadaMeaning": "ಫ್ಯಾಸಿಸಂ / ಫ್ಯಾಸಿವಾದ",
+      "englishExplanation": "A far-right, authoritarian ultranationalist political ideology characterized by dictatorial power.",
+      "kannadaExplanation": "ಸರ್ವಾಧಿಕಾರತ್ವ ಮತ್ತು ತೀವ್ರ ರಾಷ್ಟ್ರೀಯತೆಯನ್ನು ಹೊಂದಿರುವ ರಾಜಕೀಯ ಸಿದ್ಧಾಂತ.",
+      "englishExample": "Mussolini was the leader who brought fascism to Italy.",
+      "kannadaExample": "ಮುಸ್ಸೋಲಿನಿ ಇಟಲಿಗೆ ಫ್ಯಾಸಿವಾದವನ್ನು ತಂದ ನಾಯಕ."
+    },
+    {
+      "englishWord": "Binary System",
+      "kannadaMeaning": "ದ್ವಿಮಾನ ಪದ್ಧತಿ (ಬೈನರಿ ಸಿಸ್ಟಮ್)",
+      "englishExplanation": "A number system that uses only two digits, 0 and 1, which is the basis for all modern computing.",
+      "kannadaExplanation": "ಕೇವಲ 0 ಮತ್ತು 1 ಎಂಬ ಎರಡು ಅಂಕಿಗಳನ್ನು ಬಳಸುವ ಸಂಖ್ಯಾ ಪದ್ಧತಿ, ಇದು ಆಧುನಿಕ ಕಂಪ್ಯೂಟಿಂಗ್‌ನ ಆಧಾರವಾಗಿದೆ.",
+      "englishExample": "Computers process all data using the binary system.",
+      "kannadaExample": "ಕಂಪ್ಯೂಟರ್‌ಗಳು ಎಲ್ಲಾ ದತ್ತಾಂಶವನ್ನು ದ್ವಿಮಾನ ಪದ್ಧತಿಯನ್ನು ಬಳಸಿ ಸಂಸ್ಕರಿಸುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Periodic Table",
+      "kannadaMeaning": "ಆವರ್ತಕ ಕೋಷ್ಟಕ (ಪೀರಿಯಾಡಿಕ್ ಟೇಬಲ್)",
+      "englishExplanation": "A tabular display of the chemical elements, organized by atomic number, electron configuration, and chemical properties.",
+      "kannadaExplanation": "ಮೂಲವಸ್ತುಗಳನ್ನು ಅವುಗಳ ಪರಮಾಣು ಸಂಖ್ಯೆ ಮತ್ತು ಗುಣಲಕ್ಷಣಗಳ ಆಧಾರದ ಮೇಲೆ ಜೋಡಿಸಿರುವ ಪಟ್ಟಿ.",
+      "englishExample": "Dmitri Mendeleev is credited with creating the first periodic table.",
+      "kannadaExample": "ಡಿಮಿಟ್ರಿ ಮೆಂಡಲೀವ್ ಮೊದಲ ಆವರ್ತಕ ಕೋಷ್ಟಕವನ್ನು ತಯಾರಿಸಿದ ಕೀರ್ತಿಗೆ ಪಾತ್ರರಾಗಿದ್ದಾರೆ."
+    },
+    {
+      "englishWord": "Simultaneous Equations",
+      "kannadaMeaning": "ಏಕಕಾಲಿಕ ಸಮೀಕರಣಗಳು",
+      "englishExplanation": "A set of equations that are all satisfied by the same set of values for their variables.",
+      "kannadaExplanation": "ಒಂದೇ ರೀತಿಯ ಚರಾಂಶಗಳ ಬೆಲೆಗಳಿಂದ ಪರಿಹರಿಸಬಹುದಾದ ಸಮೀಕರಣಗಳ ಗುಂಪು.",
+      "englishExample": "We can use the elimination method to solve simultaneous equations.",
+      "kannadaExample": "ಏಕಕಾಲಿಕ ಸಮೀಕರಣಗಳನ್ನು ಬಿಡಿಸಲು ನಾವು ಲೋಪ ವಿಧಾನವನ್ನು ಬಳಸಬಹುದು."
+    },
+    {
+      "englishWord": "Russian Revolution",
+      "kannadaMeaning": "ರಷ್ಯನ್ ಕ್ರಾಂತಿ",
+      "englishExplanation": "A period of political and social revolution across the territory of the Russian Empire which led to the rise of the Soviet Union.",
+      "kannadaExplanation": "ರಷ್ಯಾದಲ್ಲಿ ರಾಜಪ್ರಭುತ್ವವನ್ನು ಕೊನೆಗೊಳಿಸಿ ಸೋವಿಯತ್ ಒಕ್ಕೂಟದ ಉದಯಕ್ಕೆ ಕಾರಣವಾದ ಕ್ರಾಂತಿ.",
+      "englishExample": "The Russian Revolution of 1917 changed the course of world history.",
+      "kannadaExample": "1917 ರ ರಷ್ಯನ್ ಕ್ರಾಂತಿಯು ವಿಶ್ವ ಇತಿಹಾಸದ ಹಾದಿಯನ್ನೇ ಬದಲಿಸಿತು."
+    },
+    {
+      "englishWord": "Database Management System (DBMS)",
+      "kannadaMeaning": "ದತ್ತಸಂಚಯ ನಿರ್ವಹಣಾ ವ್ಯವಸ್ಥೆ (ಡಿಬಿಎಂಎಸ್)",
+      "englishExplanation": "Software that handles the storage, retrieval, and updating of data in a computer system.",
+      "kannadaExplanation": "ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ದತ್ತಾಂಶವನ್ನು ಸಂಗ್ರಹಿಸಲು, ಪಡೆಯಲು ಮತ್ತು ನವೀಕರಿಸಲು ಬಳಸುವ ತಂತ್ರಾಂಶ.",
+      "englishExample": "SQL is a language used to interact with a Database Management System.",
+      "kannadaExample": "ದತ್ತಸಂಚಯ ನಿರ್ವಹಣಾ ವ್ಯವಸ್ಥೆಯೊಂದಿಗೆ ವ್ಯವಹರಿಸಲು SQL ಭಾಷೆಯನ್ನು ಬಳಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Valency",
+      "kannadaMeaning": "ವಲೆನ್ಸಿ / ಸಂಯೋಜನಾ ಸಾಮರ್ಥ್ಯ",
+      "englishExplanation": "The combining power of an element, especially as measured by the number of hydrogen atoms it can displace or combine with.",
+      "kannadaExplanation": "ಒಂದು ಮೂಲವಸ್ತುವು ಇತರ ಪರಮಾಣುಗಳೊಂದಿಗೆ ಸೇರುವ ಅಥವಾ ಸಂಯೋಜನೆಗೊಳ್ಳುವ ಸಾಮರ್ಥ್ಯ.",
+      "englishExample": "Carbon has a valency of four, allowing it to form many compounds.",
+      "kannadaExample": "ಕಾರ್ಬನ್ ನಾಲ್ಕು ವಲೆನ್ಸಿಯನ್ನು ಹೊಂದಿದ್ದು, ಅನೇಕ ಸಂಯುಕ್ತಗಳನ್ನು ರೂಪಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Trigonometry",
+      "kannadaMeaning": "ತ್ರಿಕೋನಮಿತಿ (ಟ್ರಿಗನಾಮೆಟ್ರಿ)",
+      "englishExplanation": "A branch of mathematics that studies relationships between side lengths and angles of triangles.",
+      "kannadaExplanation": "ತ್ರಿಕೋನಗಳ ಬಾಹುಗಳು ಮತ್ತು ಕೋನಗಳ ನಡುವಿನ ಸಂಬಂಧವನ್ನು ಅಧ್ಯಯನ ಮಾಡುವ ಗಣಿತದ ಶಾಖೆ.",
+      "englishExample": "Trigonometry is used in navigation and engineering.",
+      "kannadaExample": "ತ್ರಿಕೋನಮಿತಿಯನ್ನು ನೌಕಾಯಾನ ಮತ್ತು ಎಂಜಿನಿಯರಿಂಗ್‌ನಲ್ಲಿ ಬಳಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Apartheid",
+      "kannadaMeaning": "ವರ್ಣಭೇದ ನೀತಿ (ಅಪಾರ್ಟ್-ಹೈಡ್)",
+      "englishExplanation": "A system of institutionalized racial segregation and discrimination that existed in South Africa.",
+      "kannadaExplanation": "ದಕ್ಷಿಣ ಆಫ್ರಿಕಾದಲ್ಲಿದ್ದ ಜನಾಂಗೀಯ ತಾರತಮ್ಯ ಮತ್ತು ಪ್ರತ್ಯೇಕತೆಯ ವ್ಯವಸ್ಥೆ.",
+      "englishExample": "Nelson Mandela fought against apartheid for most of his life.",
+      "kannadaExample": "ನೆಲ್ಸನ್ ಮಂಡೇಲಾ ತಮ್ಮ ಜೀವನದ ಬಹುಭಾಗವನ್ನು ವರ್ಣಭೇದ ನೀತಿಯ ವಿರುದ್ಧ ಹೋರಾಡಲು ಕಳೆದರು."
+    },
+
+    {
+      "englishWord": "Exothermic Reaction",
+      "kannadaMeaning": "ಬಹಿರೋಷ್ಣಕ ಕ್ರಿಯೆ (ಎಕ್ಸೋಥರ್ಮಿಕ್ ರಿಯಾಕ್ಷನ್)",
+      "englishExplanation": "A chemical reaction that releases energy by light or heat to its surroundings.",
+      "kannadaExplanation": "ಬೆಳಕು ಅಥವಾ ಶಾಖದ ರೂಪದಲ್ಲಿ ಪರಿಸರಕ್ಕೆ ಶಕ್ತಿಯನ್ನು ಬಿಡುಗಡೆ ಮಾಡುವ ರಾಸಾಯನಿಕ ಕ್ರಿಯೆ.",
+      "englishExample": "The combustion of fuels is a common exothermic reaction.",
+      "kannadaExample": "ಇಂಧನಗಳ ದಹನವು ಒಂದು ಸಾಮಾನ್ಯ ಬಹಿರೋಷ್ಣಕ ಕ್ರಿಯೆಯಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Endothermic Reaction",
+      "kannadaMeaning": "ಅಂತರ್-ಉಷ್ಣಕ ಕ್ರಿಯೆ (ಎಂಡೋಥರ್ಮಿಕ್ ರಿಯಾಕ್ಷನ್)",
+      "englishExplanation": "A chemical reaction that absorbs energy from its surroundings, usually in the form of heat.",
+      "kannadaExplanation": "ತನ್ನ ಪರಿಸರದಿಂದ ಶಾಖದ ರೂಪದಲ್ಲಿ ಶಕ್ತಿಯನ್ನು ಹೀರಿಕೊಳ್ಳುವ ರಾಸಾಯನಿಕ ಕ್ರಿಯೆ.",
+      "englishExample": "Photosynthesis is an endothermic reaction because it absorbs sunlight.",
+      "kannadaExample": "ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆಯು ಸೂರ್ಯನ ಬೆಳಕನ್ನು ಹೀರಿಕೊಳ್ಳುವುದರಿಂದ ಇದು ಒಂದು ಅಂತರ್-ಉಷ್ಣಕ ಕ್ರಿಯೆಯಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Pythagoras Theorem",
+      "kannadaMeaning": "ಪೈಥಾಗೋರಸ್ ಪ್ರಮೇಯ",
+      "englishExplanation": "In a right-angled triangle, the square of the hypotenuse is equal to the sum of the squares of the other two sides.",
+      "kannadaExplanation": "ಲಂಬಕೋನ ತ್ರಿಕೋನದಲ್ಲಿ, ವಿಕರ್ಣದ ಮೇಲಿನ ವರ್ಗವು ಉಳಿದೆರಡು ಬಾಹುಗಳ ಮೇಲಿನ ವರ್ಗಗಳ ಮೊತ್ತಕ್ಕೆ ಸಮನಾಗಿರುತ್ತದೆ.",
+      "englishExample": "We use the Pythagoras theorem to find the missing side of a right triangle.",
+      "kannadaExample": "ಲಂಬಕೋನ ತ್ರಿಕೋನದ ಒಂದು ಬಾಹುವನ್ನು ಕಂಡುಹಿಡಿಯಲು ನಾವು ಪೈಥಾಗೋರಸ್ ಪ್ರಮೇಯವನ್ನು ಬಳಸುತ್ತೇವೆ."
+    },
+    {
+      "englishWord": "Globalization",
+      "kannadaMeaning": "ಜಾಗತೀಕರಣ (ಗ್ಲೋಬಲೈಸೇಶನ್)",
+      "englishExplanation": "The process by which businesses or other organizations develop international influence or start operating on an international scale.",
+      "kannadaExplanation": "ವ್ಯಾಪಾರ ಅಥವಾ ಸಂಸ್ಥೆಗಳು ಅಂತರರಾಷ್ಟ್ರೀಯ ಮಟ್ಟದಲ್ಲಿ ಪ್ರಭಾವ ಬೀರುವ ಅಥವಾ ಕಾರ್ಯನಿರ್ವಹಿಸುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "Globalization has made products from all over the world available in local markets.",
+      "kannadaExample": "ಜಾಗತೀಕರಣದಿಂದಾಗಿ ಪ್ರಪಂಚದಾದ್ಯಂತದ ಉತ್ಪನ್ನಗಳು ಸ್ಥಳೀಯ ಮಾರುಕಟ್ಟೆಗಳಲ್ಲಿ ಲಭ್ಯವಿವೆ."
+    },
+    {
+      "englishWord": "Molecule",
+      "kannadaMeaning": "ಅಣು (ಮಾಲಿಕ್ಯೂಲ್)",
+      "englishExplanation": "A group of atoms bonded together, representing the smallest fundamental unit of a chemical compound.",
+      "kannadaExplanation": "ಒಂದಕ್ಕೊಂದು ಬಂಧಿಸಲ್ಪಟ್ಟ ಪರಮಾಣುಗಳ ಗುಂಪು, ಇದು ರಾಸಾಯನಿಕ ಸಂಯುಕ್ತದ ಅತ್ಯಂತ ಚಿಕ್ಕ ಘಟಕವಾಗಿದೆ.",
+      "englishExample": "A water molecule consists of two hydrogen atoms and one oxygen atom.",
+      "kannadaExample": "ನೀರಿನ ಒಂದು ಅಣುವು ಎರಡು ಹೈಡ್ರೋಜನ್ ಮತ್ತು ಒಂದು ಆಮ್ಲಜನಕದ ಪರಮಾಣುವನ್ನು ಹೊಂದಿರುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Coordinate Geometry",
+      "kannadaMeaning": "ನಿರ್ದೇಶಾಂಕ ರೇಖಾಗಣಿತ",
+      "englishExplanation": "The study of geometry using a coordinate system, where the position of points is defined by numerical coordinates.",
+      "kannadaExplanation": "ಸಂಖ್ಯಾತ್ಮಕ ನಿರ್ದೇಶಾಂಕಗಳನ್ನು ಬಳಸಿಕೊಂಡು ಬಿಂದುಗಳ ಸ್ಥಾನವನ್ನು ಗುರುತಿಸುವ ರೇಖಾಗಣಿತದ ಅಧ್ಯಯನ.",
+      "englishExample": "Coordinate geometry is essential for creating maps and graphs.",
+      "kannadaExample": "ನಕ್ಷೆಗಳು ಮತ್ತು ಗ್ರಾಫ್‌ಗಳನ್ನು ತಯಾರಿಸಲು ನಿರ್ದೇಶಾಂಕ ರೇಖಾಗಣಿತ ಅತ್ಯಗತ್ಯ."
+    },
+    {
+      "englishWord": "Disarmament",
+      "kannadaMeaning": "ನಿಶಸ್ತ್ರೀಕರಣ (ಡಿಸ್-ಆರ್ಮಮೆಂಟ್)",
+      "englishExplanation": "The reduction or withdrawal of military forces and weapons.",
+      "kannadaExplanation": "ಸೇನಾ ಪಡೆಗಳು ಮತ್ತು ಶಸ್ತ್ರಾಸ್ತ್ರಗಳ ಪ್ರಮಾಣವನ್ನು ಕಡಿಮೆ ಮಾಡುವ ಅಥವಾ ಹಿಂತೆಗೆದುಕೊಳ್ಳುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "The United Nations promotes disarmament to ensure global peace.",
+      "kannadaExample": "ಜಾಗತಿಕ ಶಾಂತಿಯನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಲು ವಿಶ್ವಸಂಸ್ಥೆಯು ನಿಶಸ್ತ್ರೀಕರಣವನ್ನು ಉತ್ತೇಜಿಸುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Electrolysis",
+      "kannadaMeaning": "ವಿದ್ಯುದ್ವಿಭಜನೆ (ಎಲೆಕ್ಟ್ರೋಲಿಸಿಸ್)",
+      "englishExplanation": "A chemical decomposition produced by passing an electric current through a liquid or solution containing ions.",
+      "kannadaExplanation": "ಅಯಾನುಗಳನ್ನು ಹೊಂದಿರುವ ದ್ರಾವಣದ ಮೂಲಕ ವಿದ್ಯುತ್ ಹರಿಸುವ ಮೂಲಕ ನಡೆಸುವ ರಾಸಾಯನಿಕ ವಿಭಜನೆ.",
+      "englishExample": "Electrolysis is used to extract aluminum from its ore.",
+      "kannadaExample": "ಅಲ್ಯೂಮಿನಿಯಂ ಅನ್ನು ಅದರ ಅದಿರಿನಿಂದ ಬೇರ್ಪಡಿಸಲು ವಿದ್ಯುದ್ವಿಭಜನೆಯನ್ನು ಬಳಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Probability Distribution",
+      "kannadaMeaning": "ಸಂಭವನೀಯತೆ ಹಂಚಿಕೆ",
+      "englishExplanation": "A mathematical function that provides the probabilities of occurrence of different possible outcomes in an experiment.",
+      "kannadaExplanation": "ಒಂದು ಪ್ರಯೋಗದಲ್ಲಿ ಸಂಭವಿಸಬಹುದಾದ ವಿವಿಧ ಫಲಿತಾಂಶಗಳ ಸಾಧ್ಯತೆಗಳನ್ನು ತಿಳಿಸುವ ಗಣಿತದ ಕಾರ್ಯ.",
+      "englishExample": "The bell curve is a common type of probability distribution.",
+      "kannadaExample": "ಬೆಲ್ ಕರ್ವ್ ಸಂಭವನೀಯತೆ ಹಂಚಿಕೆಯ ಒಂದು ಸಾಮಾನ್ಯ ವಿಧವಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Human Rights",
+      "kannadaMeaning": "ಮಾನವ ಹಕ್ಕುಗಳು",
+      "englishExplanation": "The basic rights and freedoms to which all human beings are entitled, often held to include the right to life and liberty.",
+      "kannadaExplanation": "ಜೀವಿಸುವ ಮತ್ತು ಸ್ವತಂತ್ರವಾಗಿರುವ ಹಕ್ಕು ಸೇರಿದಂತೆ ಪ್ರತಿಯೊಬ್ಬ ಮನುಷ್ಯನಿಗೂ ಇರಬೇಕಾದ ಮೂಲಭೂತ ಹಕ್ಕುಗಳು.",
+      "englishExample": "December 10th is celebrated as International Human Rights Day.",
+      "kannadaExample": "ಡಿಸೆಂಬರ್ 10 ರಂದು ಅಂತರರಾಷ್ಟ್ರೀಯ ಮಾನವ ಹಕ್ಕುಗಳ ದಿನವನ್ನಾಗಿ ಆಚರಿಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Corrosion",
+      "kannadaMeaning": "ಕ್ಷಯಿಸುವಿಕೆ / ತುಕ್ಕು ಹಿಡಿಯುವುದು (ಕರೋಷನ್)",
+      "englishExplanation": "The process of wearing away or damage caused by chemical reactions with the environment, such as rusting of iron.",
+      "kannadaExplanation": "ಪರಿಸರದೊಂದಿಗೆ ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಯಿಂದಾಗಿ ಲೋಹಗಳು ಹಾಳಾಗುವ ಪ್ರಕ್ರಿಯೆ (ಉದಾಹರಣೆಗೆ ಕಬ್ಬಿಣ ತುಕ್ಕು ಹಿಡಿಯುವುದು).",
+      "englishExample": "Painting iron gates helps prevent corrosion.",
+      "kannadaExample": "ಕಬ್ಬಿಣದ ಗೇಟ್‌ಗಳಿಗೆ ಬಣ್ಣ ಹಚ್ಚುವುದರಿಂದ ಅವು ತುಕ್ಕು ಹಿಡಿಯುವುದನ್ನು ತಡೆಯಬಹುದು."
+    },
+    {
+      "englishWord": "Similarity of Triangles",
+      "kannadaMeaning": "ತ್ರಿಕೋನಗಳ ಸಮರೂಪತೆ",
+      "englishExplanation": "The property of triangles having the same shape but not necessarily the same size, with proportional sides and equal angles.",
+      "kannadaExplanation": "ತ್ರಿಕೋನಗಳು ಒಂದೇ ಆಕಾರವನ್ನು ಹೊಂದಿದ್ದು, ಬಾಹುಗಳು ಅನುಪಾತದಲ್ಲೂ ಮತ್ತು ಕೋನಗಳು ಸಮನಾಗಿಯೂ ಇರುವ ಗುಣ.",
+      "englishExample": "We use the similarity of triangles to calculate the height of tall buildings using shadows.",
+      "kannadaExample": "ನೆರಳನ್ನು ಬಳಸಿ ಎತ್ತರದ ಕಟ್ಟಡಗಳ ಎತ್ತರವನ್ನು ಲೆಕ್ಕ ಹಾಕಲು ನಾವು ತ್ರಿಕೋನಗಳ ಸಮರೂಪತೆಯನ್ನು ಬಳಸುತ್ತೇವೆ."
+    },
+    {
+      "englishWord": "Sovereignty",
+      "kannadaMeaning": "ಸಾರ್ವಭೌಮತ್ವ (ಸೊವರೇನ್ಟಿ)",
+      "englishExplanation": "The supreme power or authority of a state to govern itself or another state.",
+      "kannadaExplanation": "ಒಂದು ರಾಷ್ಟ್ರವು ತನ್ನ ಆಡಳಿತವನ್ನು ತಾನೇ ನಿರ್ವಹಿಸುವ ಸರ್ವೋಚ್ಚ ಅಧಿಕಾರ.",
+      "englishExample": "India became a sovereign country after gaining independence from British rule.",
+      "kannadaExample": "ಬ್ರಿಟಿಷ್ ಆಳ್ವಿಕೆಯಿಂದ ಸ್ವಾತಂತ್ರ್ಯ ಪಡೆದ ನಂತರ ಭಾರತವು ಸಾರ್ವಭೌಮ ರಾಷ್ಟ್ರವಾಯಿತು."
+    },
+    {
+      "englishWord": "Valence Electrons",
+      "kannadaMeaning": "ವಲೆನ್ಸಿ ಎಲೆಕ್ಟ್ರಾನ್‌ಗಳು",
+      "englishExplanation": "The electrons in the outermost shell of an atom that participate in forming chemical bonds.",
+      "kannadaExplanation": "ರಾಸಾಯನಿಕ ಬಂಧಗಳನ್ನು ರೂಪಿಸುವಲ್ಲಿ ಪಾಲ್ಗೊಳ್ಳುವ ಪರಮಾಣುವಿನ ಹೊರಕವಚದ ಎಲೆಕ್ಟ್ರಾನ್‌ಗಳು.",
+      "englishExample": "Carbon has four valence electrons in its outer shell.",
+      "kannadaExample": "ಕಾರ್ಬನ್ ತನ್ನ ಹೊರಕವಚದಲ್ಲಿ ನಾಲ್ಕು ವಲೆನ್ಸಿ ಎಲೆಕ್ಟ್ರಾನ್‌ಗಳನ್ನು ಹೊಂದಿದೆ."
+    },
+    {
+      "englishWord": "Arithmetic Mean",
+      "kannadaMeaning": "ಸಮಾಂತರ ಮಾಧ್ಯ (ಅರಿತ್ಮೆಟಿಕ್ ಮೀನ್)",
+      "englishExplanation": "The average of a set of numbers, calculated by dividing the sum of the values by the number of values.",
+      "kannadaExplanation": "ಸಂಖ್ಯೆಗಳ ಒಟ್ಟು ಮೊತ್ತವನ್ನು ಅವುಗಳ ಸಂಖ್ಯೆಯಿಂದ ಭಾಗಿಸಿದಾಗ ಬರುವ ಸರಾಸರಿ ಮೌಲ್ಯ.",
+      "englishExample": "To find the arithmetic mean of 10, 20, and 30, add them and divide by 3.",
+      "kannadaExample": "10, 20, ಮತ್ತು 30 ರ ಸಮಾಂತರ ಮಾಧ್ಯವನ್ನು ಕಂಡುಹಿಡಿಯಲು ಅವುಗಳನ್ನು ಕೂಡಿಸಿ 3 ರಿಂದ ಭಾಗಿಸಿ."
+    },
+    {
+      "englishWord": "United Nations (UN)",
+      "kannadaMeaning": "ವಿಶ್ವಸಂಸ್ಥೆ",
+      "englishExplanation": "An international organization founded in 1945 to promote international cooperation and maintain world peace.",
+      "kannadaExplanation": "ಅಂತರರಾಷ್ಟ್ರೀಯ ಸಹಕಾರ ಮತ್ತು ವಿಶ್ವ ಶಾಂತಿಯನ್ನು ಕಾಪಾಡಲು 1945 ರಲ್ಲಿ ಸ್ಥಾಪನೆಯಾದ ಸಂಸ್ಥೆ.",
+      "englishExample": "The United Nations plays a key role in providing humanitarian aid during disasters.",
+      "kannadaExample": "ವಿಪತ್ತುಗಳ ಸಮಯದಲ್ಲಿ ಮಾನವೀಯ ನೆರವು ನೀಡುವಲ್ಲಿ ವಿಶ್ವಸಂಸ್ಥೆ ಪ್ರಮುಖ ಪಾತ್ರ ವಹಿಸುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Displacement Reaction",
+      "kannadaMeaning": "ಸ್ಥಾನಪಲ್ಲಟ ಕ್ರಿಯೆ (ಡಿಸ್‌ಪ್ಲೇಸ್‌ಮೆಂಟ್ ರಿಯಾಕ್ಷನ್)",
+      "englishExplanation": "A chemical reaction in which a more reactive element displaces a less reactive element from its compound.",
+      "kannadaExplanation": "ಹೆಚ್ಚು ಕ್ರಿಯಾಶೀಲವಾಗಿರುವ ಮೂಲವಸ್ತುವು ಕಡಿಮೆ ಕ್ರಿಯಾಶೀಲವಾಗಿರುವ ಮೂಲವಸ್ತುವನ್ನು ಅದರ ಸಂಯುಕ್ತದಿಂದ ಹೊರಹಾಕುವ ಕ್ರಿಯೆ.",
+      "englishExample": "Zinc displacing copper from copper sulfate solution is a displacement reaction.",
+      "kannadaExample": "ಜಿಂಕ್ ತಾಮ್ರದ ಸಲ್ಫೇಟ್ ದ್ರಾವಣದಿಂದ ತಾಮ್ರವನ್ನು ಸ್ಥಾನಪಲ್ಲಟಗೊಳಿಸುವುದು ಒಂದು ಸ್ಥಾನಪಲ್ಲಟ ಕ್ರಿಯೆಯಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Tangent",
+      "kannadaMeaning": "ಸ್ಪರ್ಶಕ (ಟ್ಯಾಂಜೆಂಟ್)",
+      "englishExplanation": "A straight line that touches a curve or circle at only one point.",
+      "kannadaExplanation": "ವೃತ್ತ ಅಥವಾ ವಕ್ರರೇಖೆಯನ್ನು ಕೇವಲ ಒಂದು ಬಿಂದುವಿನಲ್ಲಿ ಮುಟ್ಟುವ ಸರಳರೇಖೆ.",
+      "englishExample": "The radius of a circle is always perpendicular to the tangent at the point of contact.",
+      "kannadaExample": "ವೃತ್ತದ ತ್ರಿಜ್ಯವು ಸ್ಪರ್ಶ ಬಿಂದುವಿನಲ್ಲಿ ಯಾವಾಗಲೂ ಸ್ಪರ್ಶಕಕ್ಕೆ ಲಂಬವಾಗಿರುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Totalitarianism",
+      "kannadaMeaning": "ಸರ್ವಾಧಿಕಾರತ್ವದ ಪರಮಾವಧಿ / ಸರ್ವಾಧಿಕಾರವಾದ",
+      "englishExplanation": "A system of government that is centralized and dictatorial and requires complete subservience to the state.",
+      "kannadaExplanation": "ರಾಜ್ಯಕ್ಕೆ ಸಂಪೂರ್ಣ ಅಧೀನತೆಯನ್ನು ಬಯಸುವ ಮತ್ತು ಸರ್ವಾಧಿಕಾರಿಯ ಕೈಯಲ್ಲಿ ಕೇಂದ್ರೀಕೃತವಾಗಿರುವ ಆಡಳಿತ ವ್ಯವಸ್ಥೆ.",
+      "englishExample": "Totalitarianism allows no individual freedom or opposition to the state.",
+      "kannadaExample": "ಸರ್ವಾಧಿಕಾರವಾದವು ಯಾವುದೇ ವೈಯಕ್ತಿಕ ಸ್ವಾತಂತ್ರ್ಯ ಅಥವಾ ಸರ್ಕಾರದ ವಿರುದ್ಧದ ವಿರೋಧವನ್ನು ಅನುಮತಿಸುವುದಿಲ್ಲ."
+    },
+    {
+      "englishWord": "Polymer",
+      "kannadaMeaning": "ಪಾಲಿಮರ್ / ಬಹುಅಣು",
+      "englishExplanation": "A large molecule composed of many repeated subunits (monomers) joined together.",
+      "kannadaExplanation": "ಅನೇಕ ಸಣ್ಣ ಘಟಕಗಳು (ಮೋನೋಮರ್‌ಗಳು) ಸೇರಿ ಉಂಟಾಗುವ ಒಂದು ದೊಡ್ಡ ಅಣು.",
+      "englishExample": "Plastic is a synthetic polymer used in various products.",
+      "kannadaExample": "ಪ್ಲಾಸ್ಟಿಕ್ ವಿವಿಧ ಉತ್ಪನ್ನಗಳಲ್ಲಿ ಬಳಸಲಾಗುವ ಒಂದು ಕೃತಕ ಪಾಲಿಮರ್ ಆಗಿದೆ."
+    },
+
+    {
+      "englishWord": "Refraction",
+      "kannadaMeaning": "ವಕ್ರೀಭವನ (ರಿಫ್ರಾಕ್ಷನ್)",
+      "englishExplanation": "The bending of light as it passes from one transparent substance into another.",
+      "kannadaExplanation": "ಬೆಳಕು ಒಂದು ಪಾರದರ್ಶಕ ಮಾಧ್ಯಮದಿಂದ ಮತ್ತೊಂದಕ್ಕೆ ಚಲಿಸುವಾಗ ತನ್ನ ದಿಕ್ಕನ್ನು ಬದಲಿಸುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "A straw in a glass of water looks bent due to refraction.",
+      "kannadaExample": "ವಕ್ರೀಭವನದಿಂದಾಗಿ ನೀರಿನ ಲೋಟದಲ್ಲಿರುವ ಸ್ಟ್ರಾ ಬಾಗಿದಂತೆ ಕಾಣುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Photosynthesis",
+      "kannadaMeaning": "ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ (ಫೋಟೋಸಿಂಥೆಸಿಸ್)",
+      "englishExplanation": "The process by which green plants use sunlight to synthesize nutrients from carbon dioxide and water.",
+      "kannadaExplanation": "ಹಸಿರು ಸಸ್ಯಗಳು ಸೂರ್ಯನ ಬೆಳಕನ್ನು ಬಳಸಿ ಇಂಗಾಲದ ಡೈಆಕ್ಸೈಡ್ ಮತ್ತು ನೀರಿನಿಂದ ಆಹಾರವನ್ನು ತಯಾರಿಸುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "Photosynthesis is the primary source of food for almost all life on Earth.",
+      "kannadaExample": "ಭೂಮಿಯ ಮೇಲಿನ ಬಹುತೇಕ ಎಲ್ಲಾ ಜೀವಿಗಳಿಗೆ ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆಯು ಆಹಾರದ ಪ್ರಾಥಮಿಕ ಮೂಲವಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Inertia",
+      "kannadaMeaning": "ಜಡತ್ವ (ಇನರ್ಶಿಯಾ)",
+      "englishExplanation": "The tendency of an object to resist any change in its state of rest or motion.",
+      "kannadaExplanation": "ವಸ್ತುವೊಂದು ತನ್ನ ವಿಶ್ರಾಂತಿ ಸ್ಥಿತಿ ಅಥವಾ ಚಲನೆಯ ಸ್ಥಿತಿಯಲ್ಲಿನ ಬದಲಾವಣೆಯನ್ನು ವಿರೋಧಿಸುವ ಗುಣ.",
+      "englishExample": "We lean forward when a bus stops suddenly because of inertia.",
+      "kannadaExample": "ಬಸ್ ಹಠಾತ್ತನೆ ನಿಂತಾಗ ಜಡತ್ವದಿಂದಾಗಿ ನಾವು ಮುಂದಕ್ಕೆ ವಾಲುತ್ತೇವೆ."
+    },
+    {
+      "englishWord": "Chromosome",
+      "kannadaMeaning": "ವರ್ಣತಂತು (ಕ್ರೋಮೋಸೋಮ್)",
+      "englishExplanation": "A threadlike structure of nucleic acids and protein found in the nucleus, carrying genetic information in the form of genes.",
+      "kannadaExplanation": "ಜೀವಕೋಶದ ನ್ಯೂಕ್ಲಿಯಸ್‌ನಲ್ಲಿರುವ, ವಂಶವಾಹಿ ಮಾಹಿತಿಯನ್ನು ಹೊತ್ತಿರುವ ದಾರದಂತಹ ರಚನೆ.",
+      "englishExample": "Humans typically have 23 pairs of chromosomes.",
+      "kannadaExample": "ಮನುಷ್ಯರು ಸಾಮಾನ್ಯವಾಗಿ 23 ಜೋಡಿ ವರ್ಣತಂತುಗಳನ್ನು ಹೊಂದಿರುತ್ತಾರೆ."
+    },
+    {
+      "englishWord": "Momentum",
+      "kannadaMeaning": "ಸಂವೇಗ (ಮೊಮೆಂಟಮ್)",
+      "englishExplanation": "The quantity of motion of a moving body, measured as a product of its mass and velocity.",
+      "kannadaExplanation": "ಚಲಿಸುತ್ತಿರುವ ವಸ್ತುವಿನ ದ್ರವ್ಯರಾಶಿ ಮತ್ತು ವೇಗದ ಗುಣಲಬ್ಧದಿಂದ ಅಳೆಯಲಾಗುವ ಚಲನೆಯ ಪ್ರಮಾಣ.",
+      "englishExample": "A heavy truck moving fast has a lot of momentum.",
+      "kannadaExample": "ವೇಗವಾಗಿ ಚಲಿಸುವ ಭಾರೀ ಟ್ರಕ್ ಹೆಚ್ಚಿನ ಸಂವೇಗವನ್ನು ಹೊಂದಿರುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Mitochondria",
+      "kannadaMeaning": "ಮೈಟೋಕಾಂಡ್ರಿಯ / ಜೀವಕೋಶದ ಶಕ್ತಿ ಕೇಂದ್ರ",
+      "englishExplanation": "Organelles that act like a digestive system which takes in nutrients, breaks them down, and creates energy-rich molecules for the cell.",
+      "kannadaExplanation": "ಪೋಷಕಾಂಶಗಳನ್ನು ಶಕ್ತಿಯನ್ನಾಗಿ ಪರಿವರ್ತಿಸುವ ಜೀವಕೋಶದ ಪ್ರಮುಖ ಅಂಗಾಂಗ.",
+      "englishExample": "Mitochondria are known as the powerhouse of the cell.",
+      "kannadaExample": "ಮೈಟೋಕಾಂಡ್ರಿಯಗಳನ್ನು ಜೀವಕೋಶದ ಶಕ್ತಿ ಕೇಂದ್ರ ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Resistance",
+      "kannadaMeaning": "ರೋಧ (ರೆಸಿಸ್ಟೆನ್ಸ್)",
+      "englishExplanation": "A measure of the opposition to current flow in an electrical circuit.",
+      "kannadaExplanation": "ವಿದ್ಯುತ್ ಮಂಡಲದಲ್ಲಿ ವಿದ್ಯುತ್ ಪ್ರವಾಹಕ್ಕೆ ಉಂಟಾಗುವ ಅಡಚಣೆಯ ಅಳತೆ.",
+      "englishExample": "Copper wire has low electrical resistance.",
+      "kannadaExample": "ತಾಮ್ರದ ತಂತಿಯು ಕಡಿಮೆ ವಿದ್ಯುತ್ ರೋಧವನ್ನು ಹೊಂದಿರುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Enzyme",
+      "kannadaMeaning": "ಕಿಣ್ವ (ಎಂಜೈಮ್)",
+      "englishExplanation": "A substance produced by a living organism which acts as a catalyst to bring about a specific biochemical reaction.",
+      "kannadaExplanation": "ಜೀವಿಗಳಲ್ಲಿ ನಿರ್ದಿಷ್ಟ ಜೈವಿಕ ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಯ ವೇಗವನ್ನು ಹೆಚ್ಚಿಸುವ ಪ್ರೋಟೀನ್ ಯುಕ್ತ ವಸ್ತು.",
+      "englishExample": "Saliva contains enzymes that start the process of digestion.",
+      "kannadaExample": "ಲಾಲಾರಸವು ಜೀರ್ಣಕ್ರಿಯೆಯನ್ನು ಪ್ರಾರಂಭಿಸುವ ಕಿಣ್ವಗಳನ್ನು ಹೊಂದಿರುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Acceleration",
+      "kannadaMeaning": "ವೇಗೋತ್ಕರ್ಷ (ಆಕ್ಸಿಲರೇಶನ್)",
+      "englishExplanation": "The rate of change of velocity per unit of time.",
+      "kannadaExplanation": "ಕಾಲಕ್ಕೆ ಅನುಗುಣವಾಗಿ ವಸ್ತುವಿನ ವೇಗದಲ್ಲಿ ಆಗುವ ಬದಲಾವಣೆಯ ದರ.",
+      "englishExample": "Gravity causes an object to fall with constant acceleration.",
+      "kannadaExample": "ಗುರುತ್ವಾಕರ್ಷಣೆಯು ವಸ್ತುವು ಸ್ಥಿರ ವೇಗೋತ್ಕರ್ಷದೊಂದಿಗೆ ಕೆಳಗೆ ಬೀಳುವಂತೆ ಮಾಡುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Osmosis",
+      "kannadaMeaning": "ಅಭಿಸರಣೆ (ಆಸ್ಮೋಸಿಸ್)",
+      "englishExplanation": "The movement of water molecules from a region of higher concentration to lower concentration through a semi-permeable membrane.",
+      "kannadaExplanation": "ನೀರಿನ ಅಣುಗಳು ಅರೆಪಾರದರ್ಶಕ ಪೊರೆಯ ಮೂಲಕ ಹೆಚ್ಚಿನ ಸಾಂದ್ರತೆಯಿಂದ ಕಡಿಮೆ ಸಾಂದ್ರತೆಯ ಕಡೆಗೆ ಚಲಿಸುವುದು.",
+      "englishExample": "Roots absorb water from the soil through osmosis.",
+      "kannadaExample": "ಬೇರುಗಳು ಮಣ್ಣಿನಿಂದ ಅಭಿಸರಣೆಯ ಮೂಲಕ ನೀರನ್ನು ಹೀರಿಕೊಳ್ಳುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Reflection",
+      "kannadaMeaning": "ಪ್ರತಿಫಲನ (ರಿಫ್ಲೆಕ್ಷನ್)",
+      "englishExplanation": "The throwing back by a body or surface of light, heat, or sound without absorbing it.",
+      "kannadaExplanation": "ಬೆಳಕು, ಶಾಖ ಅಥವಾ ಶಬ್ದವು ಒಂದು ಮೇಲ್ಮೈಗೆ ತಗುಲಿ ಮರಳಿ ಬರುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "We see our image in a mirror because of the reflection of light.",
+      "kannadaExample": "ಬೆಳಕಿನ ಪ್ರತಿಫಲನದಿಂದಾಗಿ ನಾವು ಕನ್ನಡಿಯಲ್ಲಿ ನಮ್ಮ ಚಿತ್ರವನ್ನು ನೋಡುತ್ತೇವೆ."
+    },
+    {
+      "englishWord": "Antibodies",
+      "kannadaMeaning": "ಪ್ರತಿಕಾಯಗಳು (ಆಂಟಿಬಾಡೀಸ್)",
+      "englishExplanation": "Proteins produced by the immune system to identify and neutralize harmful substances like bacteria and viruses.",
+      "kannadaExplanation": "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಮತ್ತು ವೈರಸ್‌ಗಳಂತಹ ಹಾನಿಕಾರಕ ವಸ್ತುಗಳನ್ನು ನಾಶಮಾಡಲು ದೇಹದ ರೋಗನಿರೋಧಕ ಶಕ್ತಿ ಉತ್ಪಾದಿಸುವ ಪ್ರೋಟೀನ್‌ಗಳು.",
+      "englishExample": "Vaccines help our bodies produce antibodies against specific diseases.",
+      "kannadaExample": "ಲಸಿಕೆಗಳು ನಮ್ಮ ದೇಹವು ನಿರ್ದಿಷ್ಟ ಕಾಯಿಲೆಗಳ ವಿರುದ್ಧ ಪ್ರತಿಕಾಯಗಳನ್ನು ತಯಾರಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Friction",
+      "kannadaMeaning": "ಘರ್ಷಣೆ (ಫ್ರಿಕ್ಷನ್)",
+      "englishExplanation": "The resistance that one surface or object encounters when moving over another.",
+      "kannadaExplanation": "ಒಂದು ವಸ್ತುವು ಮತ್ತೊಂದು ವಸ್ತುವಿನ ಮೇಲ್ಮೈ ಮೇಲೆ ಚಲಿಸುವಾಗ ಉಂಟಾಗುವ ರೋಧ ಅಥವಾ ಅಡೆತಡೆ.",
+      "englishExample": "Friction between the tires and the road helps the car to stop.",
+      "kannadaExample": "ಟೈರ್ ಮತ್ತು ರಸ್ತೆಯ ನಡುವಿನ ಘರ್ಷಣೆಯು ಕಾರನ್ನು ನಿಲ್ಲಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Hormone",
+      "kannadaMeaning": "ಹಾರ್ಮೋನ್ / ರಸದೂತ",
+      "englishExplanation": "Chemical messengers produced by glands that travel through the bloodstream to regulate body functions.",
+      "kannadaExplanation": "ದೇಹದ ವಿವಿಧ ಕಾರ್ಯಗಳನ್ನು ನಿಯಂತ್ರಿಸಲು ಗ್ರಂಥಿಗಳು ಉತ್ಪಾದಿಸುವ ರಾಸಾಯನಿಕ ಸಂದೇಶವಾಹಕಗಳು.",
+      "englishExample": "Insulin is a hormone that regulates blood sugar levels.",
+      "kannadaExample": "ಇನ್ಸುಲಿನ್ ರಕ್ತದಲ್ಲಿನ ಸಕ್ಕರೆ ಮಟ್ಟವನ್ನು ನಿಯಂತ್ರಿಸುವ ಒಂದು ಹಾರ್ಮೋನ್ ಆಗಿದೆ."
+    },
+    {
+      "englishWord": "Conductor",
+      "kannadaMeaning": "ವಾಹಕ (ಕಂಡಕ್ಟರ್)",
+      "englishExplanation": "A material or device that conducts or transmits heat or electricity.",
+      "kannadaExplanation": "ತನ್ನ ಮೂಲಕ ಶಾಖ ಅಥವಾ ವಿದ್ಯುತ್ ಅನ್ನು ಹರಿಯಬಿಡುವ ವಸ್ತು.",
+      "englishExample": "Metals are generally good conductors of electricity.",
+      "kannadaExample": "ಲೋಹಗಳು ಸಾಮಾನ್ಯವಾಗಿ ವಿದ್ಯುತ್‌ನ ಉತ್ತಮ ವಾಹಕಗಳಾಗಿವೆ."
+    },
+    {
+      "englishWord": "Genetics",
+      "kannadaMeaning": "ತಳಿಶಾಸ್ತ್ರ (ಜೆನೆಟಿಕ್ಸ್)",
+      "englishExplanation": "The study of genes, genetic variation, and heredity in organisms.",
+      "kannadaExplanation": "ವಂಶವಾಹಿಗಳು, ತಳಿ ವೈವಿಧ್ಯತೆ ಮತ್ತು ಅನುವಂಶೀಯತೆಯ ಬಗ್ಗೆ ಅಧ್ಯಯನ ಮಾಡುವ ಜೀವಶಾಸ್ತ್ರದ ಶಾಖೆ.",
+      "englishExample": "Genetics explains why children look like their parents.",
+      "kannadaExample": "ಮಕ್ಕಳು ತಮ್ಮ ಪೋಷಕರಂತೆ ಏಕೆ ಕಾಣುತ್ತಾರೆ ಎಂಬುದನ್ನು ತಳಿಶಾಸ್ತ್ರ ವಿವರಿಸುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Isotope",
+      "kannadaMeaning": "ಸಮಸ್ಥಾನಿ (ಐಸೋಟೋಪ್)",
+      "englishExplanation": "Atoms of the same element that have different numbers of neutrons but the same number of protons.",
+      "kannadaExplanation": "ಒಂದೇ ಸಂಖ್ಯೆಯ ಪ್ರೋಟಾನ್‌ಗಳನ್ನು ಹೊಂದಿದ್ದು, ಬೇರೆ ಬೇರೆ ಸಂಖ್ಯೆಯ ನ್ಯೂಟ್ರಾನ್‌ಗಳನ್ನು ಹೊಂದಿರುವ ಒಂದೇ ಮೂಲವಸ್ತುವಿನ ಪರಮಾಣುಗಳು.",
+      "englishExample": "Uranium isotopes are used as fuel in nuclear reactors.",
+      "kannadaExample": "ಯುರೇನಿಯಂ ಸಮಸ್ಥಾನಿಗಳನ್ನು ಪರಮಾಣು ರಿಯಾಕ್ಟರ್‌ಗಳಲ್ಲಿ ಇಂಧನವಾಗಿ ಬಳಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Evaporation",
+      "kannadaMeaning": "ಬಾಷ್ಪೀಕರಣ (ಎವಾಪರೇಶನ್)",
+      "englishExplanation": "The process of a substance in a liquid state changing to a gaseous state due to an increase in temperature.",
+      "kannadaExplanation": "ಶಾಖದ ಹೆಚ್ಚಳದಿಂದಾಗಿ ದ್ರವ ರೂಪದ ವಸ್ತುವು ಅನಿಲ ರೂಪಕ್ಕೆ ಬದಲಾಗುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "Evaporation of water from oceans leads to cloud formation.",
+      "kannadaExample": "ಸಾಗರಗಳಿಂದ ನೀರು ಬಾಷ್ಪೀಕರಣಗೊಳ್ಳುವುದು ಮೋಡಗಳ ರಚನೆಗೆ ಕಾರಣವಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Frequency",
+      "kannadaMeaning": "ಆವರ್ತನ (ಫ್ರೀಕ್ವೆನ್ಸಿ)",
+      "englishExplanation": "The number of occurrences of a repeating event per unit of time, such as sound waves or light waves.",
+      "kannadaExplanation": "ಒಂದು ಸೆಕೆಂಡ್‌ನಲ್ಲಿ ಉಂಟಾಗುವ ಕಂಪನಗಳ ಅಥವಾ ಅಲೆಗಳ ಸಂಖ್ಯೆ.",
+      "englishExample": "Humans can hear sound frequencies between 20 Hz and 20,000 Hz.",
+      "kannadaExample": "ಮನುಷ್ಯರು 20 Hz ನಿಂದ 20,000 Hz ನಡುವಿನ ಶಬ್ದದ ಆವರ್ತನಗಳನ್ನು ಕೇಳಬಲ್ಲರು."
+    },
+    {
+      "englishWord": "Evolution",
+      "kannadaMeaning": "ವಿಕಾಸ (ಎವಲ್ಯೂಷನ್)",
+      "englishExplanation": "The process by which different kinds of living organisms are thought to have developed and diversified from earlier forms during the history of the earth.",
+      "kannadaExplanation": "ಜೀವಿಗಳು ತಲೆಮಾರುಗಳಿಂದ ಬದಲಾಗುತ್ತಾ ಹೊಸ ರೂಪಗಳನ್ನು ಪಡೆಯುವ ನೈಸರ್ಗಿಕ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "Charles Darwin proposed the theory of evolution by natural selection.",
+      "kannadaExample": "ಚಾರ್ಲ್ಸ್ ಡಾರ್ವಿನ್ ನೈಸರ್ಗಿಕ ಆಯ್ಕೆಯ ಮೂಲಕ ವಿಕಾಸದ ಸಿದ್ಧಾಂತವನ್ನು ಮಂಡಿಸಿದರು."
+    },
+
+    {
+      "englishWord": "Centripetal Force",
+      "kannadaMeaning": "ಅಭಿಕೇಂದ್ರ ಬಲ (ಸೆಂಟ್ರಿಪಿಟಲ್ ಫೋರ್ಸ್)",
+      "englishExplanation": "A force that acts on a body moving in a circular path and is directed toward the center around which the body is moving.",
+      "kannadaExplanation": "ವೃತ್ತಾಕಾರದ ಪಥದಲ್ಲಿ ಚಲಿಸುವ ವಸ್ತುವಿನ ಮೇಲೆ ಕೇಂದ್ರದ ಕಡೆಗೆ ಕಾರ್ಯನಿರ್ವಹಿಸುವ ಬಲ.",
+      "englishExample": "Gravity provides the centripetal force that keeps the Moon in orbit around the Earth.",
+      "kannadaExample": "ಗುರುತ್ವಾಕರ್ಷಣೆಯು ಚಂದ್ರನು ಭೂಮಿಯ ಸುತ್ತ ಸುತ್ತಲು ಅಗತ್ಯವಿರುವ ಅಭಿಕೇಂದ್ರ ಬಲವನ್ನು ನೀಡುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Neuron",
+      "kannadaMeaning": "ನರಕೋಶ (ನ್ಯೂರಾನ್)",
+      "englishExplanation": "A specialized cell transmitting nerve impulses; a nerve cell.",
+      "kannadaExplanation": "ನರಗಳ ಪ್ರಚೋದನೆಯನ್ನು ರವಾನಿಸುವ ನರಮಂಡಲದ ವಿಶೇಷ ಜೀವಕೋಶ.",
+      "englishExample": "Neurons carry signals from our brain to the rest of our body.",
+      "kannadaExample": "ನರಕೋಶಗಳು ನಮ್ಮ ಮೆದುಳಿನಿಂದ ದೇಹದ ಉಳಿದ ಭಾಗಗಳಿಗೆ ಸಂಕೇತಗಳನ್ನು ಕೊಂಡೊಯ್ಯುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Neutralization",
+      "kannadaMeaning": "ತಟಸ್ಥೀಕರಣ (ನ್ಯೂಟ್ರಲೈಸೇಶನ್)",
+      "englishExplanation": "A chemical reaction in which an acid and a base react quantitatively with each other to form water and salt.",
+      "kannadaExplanation": "ಆಮ್ಲ ಮತ್ತು ಪ್ರತ್ಯಾಮ್ಲಗಳು ಪರಸ್ಪರ ವರ್ತಿಸಿ ಲವಣ ಮತ್ತು ನೀರನ್ನು ಉಂಟುಮಾಡುವ ರಾಸಾಯನಿಕ ಕ್ರಿಯೆ.",
+      "englishExample": "Using an antacid to treat acidity is an example of neutralization.",
+      "kannadaExample": "ಆಮ್ಲೀಯತೆಯನ್ನು ಗುಣಪಡಿಸಲು ಆಂಟಾಸಿಡ್ ಬಳಸುವುದು ತಟಸ್ಥೀಕರಣಕ್ಕೆ ಒಂದು ಉದಾಹರಣೆ."
+    },
+    {
+      "englishWord": "Fundamental Rights",
+      "kannadaMeaning": "ಮೂಲಭೂತ ಹಕ್ಕುಗಳು",
+      "englishExplanation": "A group of rights that have been recognized by the Supreme Court as requiring a high degree of protection from government encroachment.",
+      "kannadaExplanation": "ಸಂವಿಧಾನವು ಪ್ರಜೆಗಳಿಗೆ ನೀಡಿರುವ ಮತ್ತು ಸರ್ಕಾರದಿಂದ ರಕ್ಷಿಸಲ್ಪಟ್ಟಿರುವ ಅತ್ಯಗತ್ಯ ಹಕ್ಕುಗಳು.",
+      "englishExample": "Right to Equality is one of the important fundamental rights in India.",
+      "kannadaExample": "ಸಮಾನತೆಯ ಹಕ್ಕು ಭಾರತದ ಪ್ರಮುಖ ಮೂಲಭೂತ ಹಕ್ಕುಗಳಲ್ಲಿ ಒಂದಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Diffraction",
+      "kannadaMeaning": "ವಿವರ್ತನೆ (ಡಿಫ್ರಾಕ್ಷನ್)",
+      "englishExplanation": "The spreading of waves around obstacles or through small openings.",
+      "kannadaExplanation": "ಅಲೆಗಳು ಅಡೆತಡೆಗಳ ಸುತ್ತ ಅಥವಾ ಸಣ್ಣ ರಂಧ್ರಗಳ ಮೂಲಕ ಹಾದುಹೋಗುವಾಗ ಹರಡುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "The blurring of shadows is often caused by the diffraction of light.",
+      "kannadaExample": "ನೆರಳುಗಳು ಮಸುಕಾಗುವುದು ಸಾಮಾನ್ಯವಾಗಿ ಬೆಳಕಿನ ವಿವರ್ತನೆಯಿಂದ ಉಂಟಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Hemoglobin",
+      "kannadaMeaning": "ಹಿಮೋಗ್ಲೋಬಿನ್",
+      "englishExplanation": "A red protein responsible for transporting oxygen in the blood of vertebrates.",
+      "kannadaExplanation": "ರಕ್ತದಲ್ಲಿ ಆಮ್ಲಜನಕವನ್ನು ಸಾಗಿಸಲು ಕಾರಣವಾಗಿರುವ ಕೆಂಪು ಬಣ್ಣದ ಪ್ರೋಟೀನ್.",
+      "englishExample": "Iron deficiency can lead to low levels of hemoglobin in the blood.",
+      "kannadaExample": "ಕಬ್ಬಿಣದ ಅಂಶದ ಕೊರತೆಯು ರಕ್ತದಲ್ಲಿ ಹಿಮೋಗ್ಲೋಬಿನ್ ಮಟ್ಟ ಕಡಿಮೆಯಾಗಲು ಕಾರಣವಾಗಬಹುದು."
+    },
+    {
+      "englishWord": "Allotropy",
+      "kannadaMeaning": "ಬಹುರೂಪತೆ (ಅಲೋಟ್ರೋಪಿ)",
+      "englishExplanation": "The property of some chemical elements to exist in two or more different forms, in the same physical state.",
+      "kannadaExplanation": "ಒಂದೇ ಭೌತಿಕ ಸ್ಥಿತಿಯಲ್ಲಿ ಮೂಲವಸ್ತುವೊಂದು ಎರಡು ಅಥವಾ ಹೆಚ್ಚಿನ ರೂಪಗಳಲ್ಲಿ ಕಂಡುಬರುವ ಗುಣ.",
+      "englishExample": "Diamond and graphite are allotropes of carbon.",
+      "kannadaExample": "ವಜ್ರ ಮತ್ತು ಗ್ರಾಫೈಟ್ ಇಂಗಾಲದ ಬಹುರೂಪಗಳಾಗಿವೆ."
+    },
+    {
+      "englishWord": "Universal Adult Franchise",
+      "kannadaMeaning": "ಸಾರ್ವತ್ರಿಕ ವಯಸ್ಕ ಮತದಾನ ಪದ್ಧತಿ",
+      "englishExplanation": "The right of all adult citizens to vote regardless of their wealth, income, gender, social status, race, or ethnicity.",
+      "kannadaExplanation": "ಜಾತಿ, ಧರ್ಮ ಅಥವಾ ಲಿಂಗದ ಭೇದವಿಲ್ಲದೆ ಎಲ್ಲಾ ವಯಸ್ಕ ನಾಗರಿಕರಿಗೆ ಇರುವ ಮತದಾನದ ಹಕ್ಕು.",
+      "englishExample": "Universal adult franchise is the foundation of a true democracy.",
+      "kannadaExample": "ಸಾರ್ವತ್ರಿಕ ವಯಸ್ಕ ಮತದಾನ ಪದ್ಧತಿಯು ನೈಜ ಪ್ರಜಾಪ್ರಭುತ್ವದ ಅಡಿಪಾಯವಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Power of Lens",
+      "kannadaMeaning": "ಮಸೂರದ ಸಾಮರ್ಥ್ಯ (ಪವರ್ ಆಫ್ ಲೆನ್ಸ್)",
+      "englishExplanation": "A measure of the degree of convergence or divergence of light rays falling on a lens.",
+      "kannadaExplanation": "ಮಸೂರದ ಮೇಲೆ ಬೀಳುವ ಬೆಳಕಿನ ಕಿರಣಗಳನ್ನು ಕೇಂದ್ರೀಕರಿಸುವ ಅಥವಾ ವಿಕೇಂದ್ರೀಕರಿಸುವ ಸಾಮರ್ಥ್ಯದ ಅಳತೆ.",
+      "englishExample": "The power of a lens is measured in diopters.",
+      "kannadaExample": "ಮಸೂರದ ಸಾಮರ್ಥ್ಯವನ್ನು ಡಯೋಪ್ಟರ್‌ಗಳಲ್ಲಿ ಅಳೆಯಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Cytoplasm",
+      "kannadaMeaning": "ಕೋಶದ್ರವ್ಯ (ಸೈಟೋಪ್ಲಾಸಂ)",
+      "englishExplanation": "The jelly-like substance that fills the inside of a cell and surrounds the nucleus.",
+      "kannadaExplanation": "ಜೀವಕೋಶದ ಒಳಭಾಗವನ್ನು ತುಂಬಿರುವ ಮತ್ತು ನ್ಯೂಕ್ಲಿಯಸ್ ಅನ್ನು ಸುತ್ತುವರೆದಿರುವ ಲೋಳೆಯಂತಹ ದ್ರವ್ಯ.",
+      "englishExample": "Most chemical reactions within the cell take place in the cytoplasm.",
+      "kannadaExample": "ಜೀವಕೋಶದೊಳಗಿನ ಹೆಚ್ಚಿನ ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಗಳು ಕೋಶದ್ರವ್ಯದಲ್ಲಿ ನಡೆಯುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Catalyst",
+      "kannadaMeaning": "ವೇಗವರ್ಧಕ (ಕ್ಯಾಟಲಿಸ್ಟ್)",
+      "englishExplanation": "A substance that increases the rate of a chemical reaction without itself undergoing any permanent chemical change.",
+      "kannadaExplanation": "ತಾನು ಯಾವುದೇ ಬದಲಾವಣೆಗೆ ಒಳಗಾಗದೆ ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಯ ವೇಗವನ್ನು ಹೆಚ್ಚಿಸುವ ವಸ್ತು.",
+      "englishExample": "Enzymes act as biological catalysts in the human body.",
+      "kannadaExample": "ಕಿಣ್ವಗಳು ಮಾನವ ದೇಹದಲ್ಲಿ ಜೈವಿಕ ವೇಗವರ್ಧಕಗಳಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Constituent Assembly",
+      "kannadaMeaning": "ಸಂವಿಧಾನ ರಚನಾ ಸಭೆ",
+      "englishExplanation": "A body or assembly of popularly elected representatives which is assembled for the purpose of drafting or adopting a constitution.",
+      "kannadaExplanation": "ಸಂವಿಧಾನವನ್ನು ರಚಿಸಲು ಅಥವಾ ಅಳವಡಿಸಿಕೊಳ್ಳಲು ಚುನಾಯಿತ ಪ್ರತಿನಿಧಿಗಳನ್ನೊಳಗೊಂಡ ಸಭೆ.",
+      "englishExample": "Dr. B.R. Ambedkar was the chairman of the drafting committee of the Constituent Assembly.",
+      "kannadaExample": "ಡಾ. ಬಿ.ಆರ್. ಅಂಬೇಡ್ಕರ್ ಅವರು ಸಂವಿಧಾನ ರಚನಾ ಸಭೆಯ ಕರಡು ಸಮಿತಿಯ ಅಧ್ಯಕ್ಷರಾಗಿದ್ದರು."
+    },
+    {
+      "englishWord": "Work",
+      "kannadaMeaning": "ಕೆಲಸ / ಕಾರ್ಯ (ವರ್ಕ್)",
+      "englishExplanation": "The product of force and displacement in the direction of the force.",
+      "kannadaExplanation": "ಬಲ ಮತ್ತು ಆ ಬಲದ ದಿಕ್ಕಿನಲ್ಲಿ ಉಂಟಾದ ಸ್ಥಾನಪಲ್ಲಟದ ಗುಣಲಬ್ಧ.",
+      "englishExample": "In physics, work is done only when there is a displacement of the object.",
+      "kannadaExample": "ಭೌತಶಾಸ್ತ್ರದಲ್ಲಿ, ವಸ್ತುವಿನ ಸ್ಥಾನಪಲ್ಲಟವಾದಾಗ ಮಾತ್ರ ಕೆಲಸ ನಡೆದಿದೆ ಎಂದು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Reflex Action",
+      "kannadaMeaning": "ಪ್ರತಿಕ್ರಿಯೆ ಕ್ರಿಯೆ / ಪ್ರತಿವರ್ತಿತ ಕ್ರಿಯೆ (ರಿಫ್ಲೆಕ್ಸ್ ಆಕ್ಷನ್)",
+      "englishExplanation": "An involuntary and nearly instantaneous movement in response to a stimulus.",
+      "kannadaExplanation": "ಬಾಹ್ಯ ಪ್ರಚೋದನೆಗೆ ತಕ್ಷಣವೇ ಮತ್ತು ಅರಿವಿಲ್ಲದೆ ನಡೆಯುವ ದೈಹಿಕ ಪ್ರತಿಕ್ರಿಯೆ.",
+      "englishExample": "Withdrawing your hand immediately after touching a hot object is a reflex action.",
+      "kannadaExample": "ಬಿಸಿ ವಸ್ತುವನ್ನು ಮುಟ್ಟಿದ ತಕ್ಷಣ ಕೈಯನ್ನು ಹಿಂದೆ ತೆಗೆದುಕೊಳ್ಳುವುದು ಪ್ರತಿವರ್ತಿತ ಕ್ರಿಯೆಯಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Saturated Solution",
+      "kannadaMeaning": "ಸಂತೃಪ್ತ ದ್ರಾವಣ (ಸ್ಯಾಚುರೇಟೆಡ್ ಸೊಲ್ಯೂಷನ್)",
+      "englishExplanation": "A solution in which no more solute can be dissolved at a specific temperature.",
+      "kannadaExplanation": "ನಿರ್ದಿಷ್ಟ ತಾಪಮಾನದಲ್ಲಿ ಇನ್ನೂ ಹೆಚ್ಚಿನ ದ್ರವ್ಯವನ್ನು ಕರಗಿಸಲು ಸಾಧ್ಯವಾಗದ ಸ್ಥಿತಿಯಲ್ಲಿರುವ ದ್ರಾವಣ.",
+      "englishExample": "Adding more sugar to a saturated solution will result in the sugar settling at the bottom.",
+      "kannadaExample": "ಸಂತೃಪ್ತ ದ್ರಾವಣಕ್ಕೆ ಹೆಚ್ಚಿನ ಸಕ್ಕರೆ ಸೇರಿಸಿದರೆ ಅದು ತಳದಲ್ಲಿ ಶೇಖರವಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Secularism",
+      "kannadaMeaning": "ಜಾತ್ಯತೀತತೆ (ಸೆಕ್ಯುಲರಿಸಂ)",
+      "englishExplanation": "The principle of separation of the state from religious institutions.",
+      "kannadaExplanation": "ಸರ್ಕಾರವು ಯಾವುದೇ ಧರ್ಮಕ್ಕೆ ಪಕ್ಷಪಾತ ಮಾಡದೆ ಎಲ್ಲಾ ಧರ್ಮಗಳನ್ನು ಸಮಾನವಾಗಿ ಕಾಣುವ ತತ್ವ.",
+      "englishExample": "Secularism ensures that people of all faiths can live together peacefully.",
+      "kannadaExample": "ಜಾತ್ಯತೀತತೆಯು ಎಲ್ಲಾ ಧರ್ಮದ ಜನರು ಶಾಂತಿಯಿಂದ ಒಟ್ಟಿಗೆ ಬದುಕಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Pascal's Law",
+      "kannadaMeaning": "ಪಾಸ್ಕಲನ ನಿಯಮ",
+      "englishExplanation": "Pressure applied to an enclosed fluid is transmitted undiminished to every portion of the fluid.",
+      "kannadaExplanation": "ಒಂದು ಮುಚ್ಚಿದ ದ್ರವದ ಮೇಲೆ ಹಾಕಲಾದ ಒತ್ತಡವು ದ್ರವದ ಎಲ್ಲಾ ಭಾಗಗಳಿಗೂ ಸಮನಾಗಿ ಹರಡುತ್ತದೆ.",
+      "englishExample": "Hydraulic brakes in cars work based on Pascal's law.",
+      "kannadaExample": "ಕಾರುಗಳಲ್ಲಿನ ಹೈಡ್ರಾಲಿಕ್ ಬ್ರೇಕ್‌ಗಳು ಪಾಸ್ಕಲನ ನಿಯಮದ ಆಧಾರದ ಮೇಲೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Biodiversity",
+      "kannadaMeaning": "ಜೈವಿಕ ವೈವಿಧ್ಯತೆ (ಬಯೋಡೈವರ್ಸಿಟಿ)",
+      "englishExplanation": "The variety of plant and animal life in a particular habitat.",
+      "kannadaExplanation": "ಒಂದು ನಿರ್ದಿಷ್ಟ ಪ್ರದೇಶದಲ್ಲಿ ಕಂಡುಬರುವ ವಿವಿಧ ಬಗೆಯ ಸಸ್ಯ ಮತ್ತು ಪ್ರಾಣಿ ಸಂಕುಲ.",
+      "englishExample": "The Western Ghats are known for their rich biodiversity.",
+      "kannadaExample": "ಪಶ್ಚಿಮ ಘಟ್ಟಗಳು ತಮ್ಮ ಶ್ರೀಮಂತ ಜೈವಿಕ ವೈವಿಧ್ಯತೆಗೆ ಹೆಸರುವಾಸಿಯಾಗಿವೆ."
+    },
+    {
+      "englishWord": "Excretion",
+      "kannadaMeaning": "ವಿಸರ್ಜನೆ (ಎಕ್ಸ್‌ಕ್ರಿಶನ್)",
+      "englishExplanation": "The process of eliminating waste matter from a living organism.",
+      "kannadaExplanation": "ಜೀವಿಯ ದೇಹದಿಂದ ತ್ಯಾಜ್ಯ ವಸ್ತುಗಳನ್ನು ಹೊರಹಾಕುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "The kidneys play a vital role in the excretion of liquid waste from the body.",
+      "kannadaExample": "ದೇಹದಿಂದ ದ್ರವ ತ್ಯಾಜ್ಯವನ್ನು ವಿಸರ್ಜಿಸುವಲ್ಲಿ ಮೂತ್ರಪಿಂಡಗಳು ಪ್ರಮುಖ ಪಾತ್ರ ವಹಿಸುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Potential Energy",
+      "kannadaMeaning": "ಸ್ಥಿತಿಶಕ್ತಿ (ಪೊಟೆನ್ಶಿಯಲ್ ಎನರ್ಜಿ)",
+      "englishExplanation": "The energy possessed by a body by virtue of its position relative to others or stresses within itself.",
+      "kannadaExplanation": "ವಸ್ತುವೊಂದು ತನ್ನ ಸ್ಥಿತಿ ಅಥವಾ ಸ್ಥಾನದಿಂದಾಗಿ ಹೊಂದಿರುವ ಶಕ್ತಿ.",
+      "englishExample": "Water stored in a dam has high potential energy.",
+      "kannadaExample": "ಅಣೆಕಟ್ಟಿನಲ್ಲಿ ಸಂಗ್ರಹವಾಗಿರುವ ನೀರು ಹೆಚ್ಚಿನ ಸ್ಥಿತಿಶಕ್ತಿಯನ್ನು ಹೊಂದಿರುತ್ತದೆ."
+    },
+
+    {
+      "englishWord": "Thermodynamics",
+      "kannadaMeaning": "ಉಷ್ಣಗತಿಶಾಸ್ತ್ರ (ಥರ್ಮೋಡೈನಾಮಿಕ್ಸ್)",
+      "englishExplanation": "The branch of physical science that deals with the relations between heat and other forms of energy.",
+      "kannadaExplanation": "ಶಾಖ ಮತ್ತು ಇತರ ಶಕ್ತಿಯ ರೂಪಗಳ ನಡುವಿನ ಸಂಬಂಧವನ್ನು ತಿಳಿಸುವ ಭೌತವಿಜ್ಞಾನದ ಶಾಖೆ.",
+      "englishExample": "The laws of thermodynamics govern how engines convert heat into work.",
+      "kannadaExample": "ಎಂಜಿನ್‌ಗಳು ಶಾಖವನ್ನು ಕೆಲಸವನ್ನಾಗಿ ಹೇಗೆ ಪರಿವರ್ತಿಸುತ್ತವೆ ಎಂಬುದನ್ನು ಉಷ್ಣಗತಿಶಾಸ್ತ್ರದ ನಿಯಮಗಳು ನಿರ್ಧರಿಸುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Capillary Action",
+      "kannadaMeaning": "ಕೈಲಿಕ ಚಲನೆ (ಕ್ಯಾಪಿಲ್ಲರಿ ಆಕ್ಷನ್)",
+      "englishExplanation": "The ability of a liquid to flow in narrow spaces without the assistance of external forces like gravity.",
+      "kannadaExplanation": "ಗುರುತ್ವಾಕರ್ಷಣೆಯ ನೆರವಿಲ್ಲದೆ ದ್ರವವು ಕಿರಿದಾದ ಜಾಗಗಳಲ್ಲಿ ತಾನಾಗಿಯೇ ಹರಿಯುವ ಸಾಮರ್ಥ್ಯ.",
+      "englishExample": "Plants use capillary action to bring water up from the roots to the leaves.",
+      "kannadaExample": "ಸಸ್ಯಗಳು ಬೇರುಗಳಿಂದ ಎಲೆಗಳಿಗೆ ನೀರನ್ನು ತಲುಪಿಸಲು ಕೈಲಿಕ ಚಲನೆಯನ್ನು ಬಳಸುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Biodegradable",
+      "kannadaMeaning": "ಜೈವಿಕ ವಿಘಟನೀಯ (ಬಯೋಡಿಗ್ರೇಡಬಲ್)",
+      "englishExplanation": "A substance or object capable of being decomposed by bacteria or other living organisms.",
+      "kannadaExplanation": "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಅಥವಾ ಇತರ ಜೀವಿಗಳಿಂದ ಕೊಳೆತು ಮಣ್ಣಿನಲ್ಲಿ ಸೇರಬಲ್ಲ ವಸ್ತು.",
+      "englishExample": "Paper and vegetable peels are biodegradable materials.",
+      "kannadaExample": "ಕಾಗದ ಮತ್ತು ತರಕಾರಿ ಸಿಪ್ಪೆಗಳು ಜೈವಿಕ ವಿಘಟನೀಯ ವಸ್ತುಗಳಾಗಿವೆ."
+    },
+    {
+      "englishWord": "Electromagnetism",
+      "kannadaMeaning": "ವಿದ್ಯುತ್ಕಾಂತೀಯತೆ (ಎಲೆಕ್ಟ್ರೋಮ್ಯಾಗ್ನೆಟಿಸಂ)",
+      "englishExplanation": "The interaction of electric currents or fields and magnetic fields.",
+      "kannadaExplanation": "ವಿದ್ಯುತ್ ಪ್ರವಾಹ ಮತ್ತು ಕಾಂತಕ್ಷೇತ್ರಗಳ ನಡುವಿನ ಪರಸ್ಪರ ಕ್ರಿಯೆ.",
+      "englishExample": "Electromagnetism is the principle behind the working of electric motors.",
+      "kannadaExample": "ಎಲೆಕ್ಟ್ರಿಕ್ ಮೋಟಾರ್‌ಗಳ ಕೆಲಸದ ಹಿಂದೆ ವಿದ್ಯುತ್ಕಾಂತೀಯತೆಯ ತತ್ವವಿದೆ."
+    },
+    {
+      "englishWord": "Meiosis",
+      "kannadaMeaning": "ಅರ್ಧವಿದಳನ (ಮಿಯೋಸಿಸ್)",
+      "englishExplanation": "A type of cell division that results in four daughter cells each with half the number of chromosomes of the parent cell.",
+      "kannadaExplanation": "ಪೋಷಕ ಜೀವಕೋಶದ ಅರ್ಧದಷ್ಟು ವರ್ಣತಂತುಗಳನ್ನು ಹೊಂದಿರುವ ನಾಲ್ಕು ಮರಿ ಜೀವಕೋಶಗಳನ್ನು ಉಂಟುಮಾಡುವ ಜೀವಕೋಶ ವಿಭಜನೆ.",
+      "englishExample": "Meiosis is essential for sexual reproduction in organisms.",
+      "kannadaExample": "ಜೀವಿಗಳಲ್ಲಿ ಲೈಂಗಿಕ ಸಂತಾನೋತ್ಪತ್ತಿಗೆ ಅರ್ಧವಿದಳನ ಅತ್ಯಗತ್ಯ."
+    },
+    {
+      "englishWord": "Mitosis",
+      "kannadaMeaning": "ಸಮವಿದಳನ (ಮೈಟೋಸಿಸ್)",
+      "englishExplanation": "A type of cell division that results in two daughter cells each having the same number and kind of chromosomes as the parent nucleus.",
+      "kannadaExplanation": "ಪೋಷಕ ಜೀವಕೋಶದಷ್ಟೇ ಸಂಖ್ಯೆಯ ವರ್ಣತಂತುಗಳನ್ನು ಹೊಂದಿರುವ ಎರಡು ಮರಿ ಜೀವಕೋಶಗಳನ್ನು ಉಂಟುಮಾಡುವ ಜೀವಕೋಶ ವಿಭಜನೆ.",
+      "englishExample": "Mitosis is responsible for growth and tissue repair in the body.",
+      "kannadaExample": "ದೇಹದ ಬೆಳವಣಿಗೆ ಮತ್ತು ಅಂಗಾಂಶಗಳ ದುರಸ್ತಿಗೆ ಸಮವಿದಳನ ಕಾರಣವಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Resonance",
+      "kannadaMeaning": "ಅನುರಣನ (ರೆಸೋನೆನ್ಸ್)",
+      "englishExplanation": "The reinforcement or prolongation of sound by reflection from a surface or by the synchronous vibration of a neighboring object.",
+      "kannadaExplanation": "ವಸ್ತುವೊಂದರ ಕಂಪನವು ಮತ್ತೊಂದು ವಸ್ತುವಿನ ಕಂಪನದೊಂದಿಗೆ ಹೊಂದಿಕೆಯಾಗಿ ಶಬ್ದವು ಹೆಚ್ಚಾಗುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "Musical instruments use resonance to amplify sound.",
+      "kannadaExample": "ಸಂಗೀತ ಉಪಕರಣಗಳು ಶಬ್ದವನ್ನು ಹೆಚ್ಚಿಸಲು ಅನುರಣನವನ್ನು ಬಳಸುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Combustion",
+      "kannadaMeaning": "ದಹನ ಕ್ರಿಯೆ (ಕಂಬಶ್ಚನ್)",
+      "englishExplanation": "A chemical process in which a substance reacts rapidly with oxygen and gives off heat.",
+      "kannadaExplanation": "ವಸ್ತುವೊಂದು ಆಮ್ಲಜನಕದೊಂದಿಗೆ ವೇಗವಾಗಿ ವರ್ತಿಸಿ ಶಾಖವನ್ನು ಬಿಡುಗಡೆ ಮಾಡುವ ರಾಸಾಯನಿಕ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "Burning of wood is a common example of combustion.",
+      "kannadaExample": "ಕಟ್ಟಿಗೆಯನ್ನು ಸುಡುವುದು ದಹನ ಕ್ರಿಯೆಗೆ ಒಂದು ಸಾಮಾನ್ಯ ಉದಾಹರಣೆ."
+    },
+    {
+      "englishWord": "Semiconductor",
+      "kannadaMeaning": "ಅರ್ಧವಾಹಕ (ಸೆಮಿಕಂಡಕ್ಟರ್)",
+      "englishExplanation": "A solid substance that has a conductivity between that of an insulator and that of most metals.",
+      "kannadaExplanation": "ವಾಹಕ ಮತ್ತು ಅವಾಹಕಗಳ ನಡುವಿನ ವಿದ್ಯುತ್ ಪ್ರವಹಿಸುವ ಗುಣವನ್ನು ಹೊಂದಿರುವ ವಸ್ತು.",
+      "englishExample": "Silicon is the most widely used semiconductor in electronics.",
+      "kannadaExample": "ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್‌ನಲ್ಲಿ ಸಿಲಿಕಾನ್ ಅತ್ಯಂತ ವ್ಯಾಪಕವಾಗಿ ಬಳಸಲಾಗುವ ಅರ್ಧವಾಹಕವಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Pathogen",
+      "kannadaMeaning": "ರೋಗಕಾರಕ (ಪ್ಯಾಥೋಜೆನ್)",
+      "englishExplanation": "A bacterium, virus, or other microorganism that can cause disease.",
+      "kannadaExplanation": "ಕಾಯಿಲೆಗಳನ್ನು ಉಂಟುಮಾಡುವ ಬ್ಯಾಕ್ಟೀರಿಯಾ, ವೈರಸ್ ಅಥವಾ ಇತರ ಸೂಕ್ಷ್ಮಜೀವಿ.",
+      "englishExample": "Proper hygiene helps protect the body from harmful pathogens.",
+      "kannadaExample": "ಸರಿಯಾದ ನೈರ್ಮಲ್ಯವು ದೇಹವನ್ನು ಹಾನಿಕಾರಕ ರೋಗಕಾರಕಗಳಿಂದ ರಕ್ಷಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Centrifugal Force",
+      "kannadaMeaning": "ಅಪಕೇಂದ್ರ ಬಲ (ಸೆಂಟ್ರಿಫ್ಯುಗಲ್ ಫೋರ್ಸ್)",
+      "englishExplanation": "An apparent force that acts outward on a body moving around a center.",
+      "kannadaExplanation": "ವೃತ್ತಾಕಾರದ ಪಥದಲ್ಲಿ ಚಲಿಸುವ ವಸ್ತುವಿನ ಮೇಲೆ ಕೇಂದ್ರದಿಂದ ಹೊರಕ್ಕೆ ತಳ್ಳುವಂತೆ ಭಾಸವಾಗುವ ಬಲ.",
+      "englishExample": "A washing machine's spin dryer uses centrifugal force to remove water from clothes.",
+      "kannadaExample": "ವಾಷಿಂಗ್ ಮೆಷಿನ್‌ನ ಸ್ಪಿನ್ ಡ್ರೈಯರ್ ಬಟ್ಟೆಗಳಿಂದ ನೀರನ್ನು ತೆಗೆಯಲು ಅಪಕೇಂದ್ರ ಬಲವನ್ನು ಬಳಸುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Ecosystem",
+      "kannadaMeaning": "ಪರಿಸರ ವ್ಯವಸ್ಥೆ (ಇಕೋಸಿಸ್ಟಮ್)",
+      "englishExplanation": "A biological community of interacting organisms and their physical environment.",
+      "kannadaExplanation": "ಜೀವಿಗಳು ಮತ್ತು ಅವುಗಳ ಭೌತಿಕ ಪರಿಸರದ ನಡುವಿನ ಪರಸ್ಪರ ಸಂಬಂಧಗಳ ವ್ಯವಸ್ಥೆ.",
+      "englishExample": "A forest is a complex ecosystem consisting of plants, animals, and soil.",
+      "kannadaExample": "ಅರಣ್ಯವು ಸಸ್ಯಗಳು, ಪ್ರಾಣಿಗಳು ಮತ್ತು ಮಣ್ಣನ್ನು ಒಳಗೊಂಡಿರುವ ಒಂದು ಸಂಕೀರ್ಣ ಪರಿಸರ ವ್ಯವಸ್ಥೆಯಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Refining",
+      "kannadaMeaning": "ಶುದ್ಧೀಕರಣ (ರಿಫೈನಿಂಗ್)",
+      "englishExplanation": "The process of removing impurities or unwanted elements from a substance.",
+      "kannadaExplanation": "ಒಂದು ವಸ್ತುವಿನಿಂದ ಕಲ್ಮಶಗಳನ್ನು ಅಥವಾ ಅನಗತ್ಯ ಅಂಶಗಳನ್ನು ತೆಗೆದುಹಾಕುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "Petroleum refining produces useful products like petrol and diesel.",
+      "kannadaExample": "ಪೆಟ್ರೋಲಿಯಂ ಶುದ್ಧೀಕರಣವು ಪೆಟ್ರೋಲ್ ಮತ್ತು ಡೀಸೆಲ್‌ನಂತಹ ಉಪಯುಕ್ತ ಉತ್ಪನ್ನಗಳನ್ನು ನೀಡುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Kinetic Energy",
+      "kannadaMeaning": "ಚಲನಶಕ್ತಿ (ಕೈನೆಟಿಕ್ ಎನರ್ಜಿ)",
+      "englishExplanation": "Energy which a body possesses by virtue of being in motion.",
+      "kannadaExplanation": "ವಸ್ತುವೊಂದು ತನ್ನ ಚಲನೆಯಿಂದಾಗಿ ಹೊಂದಿರುವ ಶಕ್ತಿ.",
+      "englishExample": "A rolling ball has kinetic energy.",
+      "kannadaExample": "ಉರುಳುವ ಚೆಂಡು ಚಲನಶಕ್ತಿಯನ್ನು ಹೊಂದಿರುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Transpiration",
+      "kannadaMeaning": "ಬಾಷ್ಪವಿಸರ್ಜನೆ (ಟ್ರಾನ್ಸ್‌ಪಿರೇಶನ್)",
+      "englishExplanation": "The exhalation of water vapor through the stomata of a plant.",
+      "kannadaExplanation": "ಸಸ್ಯಗಳು ತಮ್ಮ ಎಲೆಗಳ ರಂಧ್ರಗಳ ಮೂಲಕ ಹೆಚ್ಚುವರಿ ನೀರನ್ನು ಆವಿಯ ರೂಪದಲ್ಲಿ ಹೊರಹಾಕುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "Transpiration helps in cooling the plant during hot weather.",
+      "kannadaExample": "ಬಾಷ್ಪವಿಸರ್ಜನೆಯು ಬಿಸಿ ವಾತಾವರಣದಲ್ಲಿ ಸಸ್ಯವನ್ನು ತಂಪಾಗಿರಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Alloy",
+      "kannadaMeaning": "ಮಿಶ್ರಲೋಹ (ಅಲಾಯ್)",
+      "englishExplanation": "A metal made by combining two or more metallic elements, especially to give greater strength.",
+      "kannadaExplanation": "ಹೆಚ್ಚಿನ ಬಲವನ್ನು ಪಡೆಯಲು ಎರಡು ಅಥವಾ ಹೆಚ್ಚಿನ ಲೋಹಗಳನ್ನು ಸೇರಿಸಿ ತಯಾರಿಸಿದ ವಸ್ತು.",
+      "englishExample": "Steel is an alloy of iron and carbon.",
+      "kannadaExample": "ಉಕ್ಕು ಕಬ್ಬಿಣ ಮತ್ತು ಕಾರ್ಬನ್‌ನ ಒಂದು ಮಿಶ್ರಲೋಹವಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Hydraulic Pressure",
+      "kannadaMeaning": "ದ್ರವಚಾಲಿತ ಒತ್ತಡ (ಹೈಡ್ರಾಲಿಕ್ ಪ್ರೆಶರ್)",
+      "englishExplanation": "Pressure exerted by a liquid, typically used to transmit power in machinery.",
+      "kannadaExplanation": "ದ್ರವದಿಂದ ಉಂಟಾಗುವ ಒತ್ತಡ, ಇದನ್ನು ಸಾಮಾನ್ಯವಾಗಿ ಯಂತ್ರಗಳಲ್ಲಿ ಶಕ್ತಿಯನ್ನು ರವಾನಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ.",
+      "englishExample": "Jacks use hydraulic pressure to lift heavy vehicles.",
+      "kannadaExample": "ಭಾರೀ ವಾಹನಗಳನ್ನು ಎತ್ತಲು ಜಾಕ್‌ಗಳು ದ್ರವಚಾಲಿತ ಒತ್ತಡವನ್ನು ಬಳಸುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Symbiosis",
+      "kannadaMeaning": "ಸಹಜೀವನ (ಸಿಂಬಯೋಸಿಸ್)",
+      "englishExplanation": "Interaction between two different organisms living in close physical association, typically to the advantage of both.",
+      "kannadaExplanation": "ಎರಡು ಬೇರೆ ಬೇರೆ ಜೀವಿಗಳು ಪರಸ್ಪರ ಅವಲಂಬಿತವಾಗಿ ಬದುಕುವ ಮತ್ತು ಎರಡಕ್ಕೂ ಪ್ರಯೋಜನವಾಗುವ ಜೀವನ ಕ್ರಮ.",
+      "englishExample": "Bees and flowers exist in a state of symbiosis.",
+      "kannadaExample": "ಜೇನುನೊಣಗಳು ಮತ್ತು ಹೂವುಗಳು ಸಹಜೀವನ ನಡೆಸುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Acid Rain",
+      "kannadaMeaning": "ಆಮ್ಲ ಮಳೆ (ಆಸಿಡ್ ರೈನ್)",
+      "englishExplanation": "Rainfall made sufficiently acidic by atmospheric pollution that it causes environmental harm.",
+      "kannadaExplanation": "ವಾತಾವರಣದ ಮಾಲಿನ್ಯದಿಂದಾಗಿ ಆಮ್ಲೀಯ ಗುಣವನ್ನು ಹೊಂದಿರುವ ಮಳೆ, ಇದು ಪರಿಸರಕ್ಕೆ ಹಾನಿಕಾರಕವಾಗಿದೆ.",
+      "englishExample": "Acid rain can damage monuments and affect aquatic life.",
+      "kannadaExample": "ಆಮ್ಲ ಮಳೆಯು ಸ್ಮಾರಕಗಳನ್ನು ಹಾಳುಮಾಡಬಹುದು ಮತ್ತು ಜಲಚರಗಳ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರಬಹುದು."
+    },
+    {
+      "englishWord": "Ohm's Law",
+      "kannadaMeaning": "ಓಮನ ನಿಯಮ",
+      "englishExplanation": "A law stating that electric current is proportional to voltage and inversely proportional to resistance.",
+      "kannadaExplanation": "ವಿದ್ಯುತ್ ಪ್ರವಾಹವು ವಿಭವಂತರಕ್ಕೆ ನೇರ ಅನುಪಾತದಲ್ಲಿ ಮತ್ತು ರೋಧಕ್ಕೆ ವಿಲೋಮ ಅನುಪಾತದಲ್ಲಿರುತ್ತದೆ ಎಂಬ ನಿಯಮ.",
+      "englishExample": "We use Ohm's Law to calculate the resistance of a circuit.",
+      "kannadaExample": "ಮಂಡಲದ ರೋಧವನ್ನು ಲೆಕ್ಕಹಾಕಲು ನಾವು ಓಮನ ನಿಯಮವನ್ನು ಬಳಸುತ್ತೇವೆ."
+    },
+
+    {
+      "englishWord": "Covalent Bond",
+      "kannadaMeaning": "ಸಹವಲೆನ್ಸಿ ಬಂಧ (ಕೋವಲೆಂಟ್ ಬಾಂಡ್)",
+      "englishExplanation": "A chemical bond that involves the sharing of electron pairs between atoms.",
+      "kannadaExplanation": "ಪರಮಾಣುಗಳ ನಡುವೆ ಎಲೆಕ್ಟ್ರಾನ್ ಜೋಡಿಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳುವ ಮೂಲಕ ಉಂಟಾಗುವ ರಾಸಾಯನಿಕ ಬಂಧ.",
+      "englishExample": "A water molecule is held together by covalent bonds.",
+      "kannadaExample": "ನೀರಿನ ಅಣುವು ಸಹವಲೆನ್ಸಿ ಬಂಧಗಳಿಂದ ಒಟ್ಟಿಗೆ ಇರುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Ionic Bond",
+      "kannadaMeaning": "ಅಯಾನಿಕ್ ಬಂಧ",
+      "englishExplanation": "A type of chemical bonding that involves the electrostatic attraction between oppositely charged ions.",
+      "kannadaExplanation": "ವಿರುದ್ಧ ಆವೇಶದ ಅಯಾನುಗಳ ನಡುವಿನ ಆಕರ್ಷಣೆಯಿಂದ ಉಂಟಾಗುವ ರಾಸಾಯನಿಕ ಬಂಧ.",
+      "englishExample": "Sodium chloride is formed by an ionic bond between sodium and chlorine.",
+      "kannadaExample": "ಸೋಡಿಯಂ ಮತ್ತು ಕ್ಲೋರಿನ್ ನಡುವಿನ ಅಯಾನಿಕ್ ಬಂಧದಿಂದ ಸೋಡಿಯಂ ಕ್ಲೋರೈಡ್ ಉಂಟಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Fossil Fuel",
+      "kannadaMeaning": "ಪಳೆಯುಳಿಕೆ ಇಂಧನ (ಫಾಸಿಲ್ ಫ್ಯುಯೆಲ್)",
+      "englishExplanation": "A natural fuel such as coal or gas, formed in the geological past from the remains of living organisms.",
+      "kannadaExplanation": "ಕಲ್ಲಿದ್ದಲು ಅಥವಾ ಅನಿಲದಂತಹ ನೈಸರ್ಗಿಕ ಇಂಧನ, ಇದು ಹಿಂದಿನ ಕಾಲದ ಜೀವಿಗಳ ಪಳೆಯುಳಿಕೆಗಳಿಂದ ರೂಪುಗೊಂಡಿದೆ.",
+      "englishExample": "Burning fossil fuels contributes to global warming.",
+      "kannadaExample": "ಪಳೆಯುಳಿಕೆ ಇಂಧನಗಳನ್ನು ಸುಡುವುದು ಜಾಗತಿಕ ತಾಪಮಾನ ಏರಿಕೆಗೆ ಕಾರಣವಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Inflation",
+      "kannadaMeaning": "ಹಣದುಬ್ಬರ (ಇನ್ಫ್ಲೇಷನ್)",
+      "englishExplanation": "A general increase in prices and fall in the purchasing value of money.",
+      "kannadaExplanation": "ಬೆಲೆಗಳಲ್ಲಿನ ಸಾಮಾನ್ಯ ಹೆಚ್ಚಳ ಮತ್ತು ಹಣದ ಖರೀದಿ ಮೌಲ್ಯದಲ್ಲಿನ ಕುಸಿತ.",
+      "englishExample": "High inflation can reduce the standard of living for many people.",
+      "kannadaExample": "ಹೆಚ್ಚಿನ ಹಣದುಬ್ಬರವು ಅನೇಕ ಜನರ ಜೀವನಮಟ್ಟವನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Viscosity",
+      "kannadaMeaning": "ನಿಗ್ಧತೆ / ಜಿಗುಟುತನ (ವಿಸ್ಕಾಸಿಟಿ)",
+      "englishExplanation": "The state of being thick, sticky, and semi-fluid in consistency, due to internal friction.",
+      "kannadaExplanation": "ದ್ರವದ ಹರಿವಿಗೆ ಉಂಟಾಗುವ ಆಂತರಿಕ ಪ್ರತಿರೋಧ ಅಥವಾ ಜಿಗುಟುತನ.",
+      "englishExample": "Honey has a higher viscosity than water.",
+      "kannadaExample": "ಜೇನುತುಪ್ಪವು ನೀರಿಗಿಂತ ಹೆಚ್ಚಿನ ನಿಗ್ಧತೆಯನ್ನು ಹೊಂದಿದೆ."
+    },
+    {
+      "englishWord": "Capacitor",
+      "kannadaMeaning": "ಸಂಗ್ರಾಹಕ (ಕೆಪಾಸಿಟರ್)",
+      "englishExplanation": "A device used to store electrical energy in an electric field.",
+      "kannadaExplanation": "ವಿದ್ಯುತ್ ಕ್ಷೇತ್ರದಲ್ಲಿ ವಿದ್ಯುತ್ ಶಕ್ತಿಯನ್ನು ಸಂಗ್ರಹಿಸಲು ಬಳಸುವ ಸಾಧನ.",
+      "englishExample": "Capacitors are used in electronic circuits to smooth power supply.",
+      "kannadaExample": "ವಿದ್ಯುತ್ ಪೂರೈಕೆಯನ್ನು ಸ್ಥಿರಗೊಳಿಸಲು ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಮಂಡಲಗಳಲ್ಲಿ ಸಂಗ್ರಾಹಕಗಳನ್ನು ಬಳಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Metabolism",
+      "kannadaMeaning": "ಚಯಾಪಚಯ ಕ್ರಿಯೆ (ಮೆಟಬಾಲಿಸಂ)",
+      "englishExplanation": "The chemical processes that occur within a living organism in order to maintain life.",
+      "kannadaExplanation": "ಜೀವವನ್ನು ಉಳಿಸಿಕೊಳ್ಳಲು ಜೀವಿಯೊಳಗೆ ನಡೆಯುವ ರಾಸಾಯನಿಕ ಪ್ರಕ್ರಿಯೆಗಳ ಮೊತ್ತ.",
+      "englishExample": "Exercise can help speed up your metabolism.",
+      "kannadaExample": "ವ್ಯಾಯಾಮವು ನಿಮ್ಮ ಚಯಾಪಚಯ ಕ್ರಿಯೆಯನ್ನು ವೇಗಗೊಳಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Gross Domestic Product (GDP)",
+      "kannadaMeaning": "ಒಟ್ಟು ದೇಶೀಯ ಉತ್ಪನ್ನ (ಜಿಡಿಪಿ)",
+      "englishExplanation": "The total value of goods produced and services provided in a country during one year.",
+      "kannadaExplanation": "ಒಂದು ವರ್ಷದಲ್ಲಿ ದೇಶದಲ್ಲಿ ಉತ್ಪಾದಿಸಲಾದ ಸರಕು ಮತ್ತು ಸೇವೆಗಳ ಒಟ್ಟು ಮೌಲ್ಯ.",
+      "englishExample": "The country's GDP grew by 5% this year.",
+      "kannadaExample": "ಈ ವರ್ಷ ದೇಶದ ಜಿಡಿಪಿ ಶೇಕಡಾ 5 ರಷ್ಟು ಬೆಳೆದಿದೆ."
+    },
+    {
+      "englishWord": "Radioactivity",
+      "kannadaMeaning": "ವಿಕಿರಣಶೀಲತೆ (ರೇಡಿಯೋ ಆಕ್ಟಿವಿಟಿ)",
+      "englishExplanation": "The emission of ionizing radiation or particles caused by the spontaneous disintegration of atomic nuclei.",
+      "kannadaExplanation": "ಪರಮಾಣು ಕೇಂದ್ರಗಳು ತಾವಾಗಿಯೇ ವಿಘಟನೆಯಾಗಿ ವಿಕಿರಣಗಳನ್ನು ಹೊರಸೂಸುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "Radioactivity is used in medicine to treat certain types of cancer.",
+      "kannadaExample": "ಕೆಲವು ವಿಧದ ಕ್ಯಾನ್ಸರ್‌ಗಳಿಗೆ ಚಿಕಿತ್ಸೆ ನೀಡಲು ವೈದ್ಯಕೀಯ ಕ್ಷೇತ್ರದಲ್ಲಿ ವಿಕಿರಣಶೀಲತೆಯನ್ನು ಬಳಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Tsunami",
+      "kannadaMeaning": "ಸುನಾಮಿ (ಸಾಗರ ಅಲೆ)",
+      "englishExplanation": "A long, high sea wave caused by an earthquake, submarine landslide, or other disturbance.",
+      "kannadaExplanation": "ಭೂಕಂಪ ಅಥವಾ ಸಮುದ್ರದೊಳಗಿನ ಬದಲಾವಣೆಗಳಿಂದ ಉಂಟಾಗುವ ಬೃಹತ್ ಸಾಗರ ಅಲೆಗಳು.",
+      "englishExample": "The 2004 tsunami caused widespread destruction in many coastal areas.",
+      "kannadaExample": "2004ರ ಸುನಾಮಿ ಅನೇಕ ಕರಾವಳಿ ಪ್ರದೇಶಗಳಲ್ಲಿ ವ್ಯಾಪಕ ವಿನಾಶವನ್ನು ಉಂಟುಮಾಡಿತು."
+    },
+    {
+      "englishWord": "Precipitation",
+      "kannadaMeaning": "ಅವಕ್ಷೇಪನ / ಮಳೆ (ಪ್ರೆಸಿಪಿಟೇಶನ್)",
+      "englishExplanation": "In chemistry, the action of depositing a solid from a solution; in meteorology, rain, snow, or hail.",
+      "kannadaExplanation": "ರಸಾಯನಶಾಸ್ತ್ರದಲ್ಲಿ ದ್ರಾವಣದಿಂದ ಘನವಸ್ತು ಬೇರ್ಪಡುವುದು; ಹವಾಮಾನ ಶಾಸ್ತ್ರದಲ್ಲಿ ಮಳೆ ಅಥವಾ ಹಿಮಪಾತ.",
+      "englishExample": "Heavy precipitation led to flooding in the low-lying areas.",
+      "kannadaExample": "ಭಾರೀ ಮಳೆಯಿಂದಾಗಿ ತಗ್ಗು ಪ್ರದೇಶಗಳಲ್ಲಿ ಪ್ರವಾಹ ಉಂಟಾಯಿತು."
+    },
+    {
+      "englishWord": "Vertebrate",
+      "kannadaMeaning": "ಕಶೇರುಕ (ವರ್ಟಿಬ್ರೇಟ್)",
+      "englishExplanation": "An animal of a large group distinguished by the possession of a backbone or spinal column.",
+      "kannadaExplanation": "ಬೆನ್ನುಮೂಳೆ ಅಥವಾ ಬೆನ್ನುಗಂಬವನ್ನು ಹೊಂದಿರುವ ಪ್ರಾಣಿಗಳ ಗುಂಪು.",
+      "englishExample": "Mammals, birds, and fish are all examples of vertebrates.",
+      "kannadaExample": "ಸಸ್ತನಿಗಳು, ಪಕ್ಷಿಗಳು ಮತ್ತು ಮೀನುಗಳು ಕಶೇರುಕಗಳಿಗೆ ಉದಾಹರಣೆಗಳಾಗಿವೆ."
+    },
+    {
+      "englishWord": "Fusion",
+      "kannadaMeaning": "ಸಮ್ಮಿಲನ (ಫ್ಯೂಷನ್)",
+      "englishExplanation": "The process or result of joining two or more things together to form a single entity.",
+      "kannadaExplanation": "ಎರಡು ಅಥವಾ ಹೆಚ್ಚಿನ ವಸ್ತುಗಳು ಸೇರಿ ಒಂದು ಹೊಸ ವಸ್ತುವಾಗುವ ಪ್ರಕ್ರಿಯೆ (ಉದಾಹರಣೆಗೆ ಪರಮಾಣು ಸಮ್ಮಿಲನ).",
+      "englishExample": "The Sun produces energy through nuclear fusion.",
+      "kannadaExample": "ಸೂರ್ಯನು ಪರಮಾಣು ಸಮ್ಮಿಲನದ ಮೂಲಕ ಶಕ್ತಿಯನ್ನು ಉತ್ಪಾದಿಸುತ್ತಾನೆ."
+    },
+    {
+      "englishWord": "Consumer Price Index (CPI)",
+      "kannadaMeaning": "ಗ್ರಾಹಕ ಬೆಲೆ ಸೂಚ್ಯಂಕ",
+      "englishExplanation": "A measure that examines the weighted average of prices of a basket of consumer goods and services.",
+      "kannadaExplanation": "ಗ್ರಾಹಕರು ಬಳಸುವ ಸರಕು ಮತ್ತು ಸೇವೆಗಳ ಸರಾಸರಿ ಬೆಲೆಯನ್ನು ಅಳೆಯುವ ಸೂಚ್ಯಂಕ.",
+      "englishExample": "The CPI is used to monitor changes in the cost of living.",
+      "kannadaExample": "ಜೀವನ ವೆಚ್ಚದ ಬದಲಾವಣೆಗಳನ್ನು ಗಮನಿಸಲು ಗ್ರಾಹಕ ಬೆಲೆ ಸೂಚ್ಯಂಕವನ್ನು ಬಳಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Atmospheric Pressure",
+      "kannadaMeaning": "ವಾತಾವರಣದ ಒತ್ತಡ (ಅಟ್ಮಾಸ್ಫಿಯರಿಕ್ ಪ್ರೆಶರ್)",
+      "englishExplanation": "The pressure exerted by the weight of the atmosphere.",
+      "kannadaExplanation": "ವಾತಾವರಣದ ತೂಕದಿಂದ ಭೂಮಿಯ ಮೇಲೆ ಉಂಟಾಗುವ ಒತ್ತಡ.",
+      "englishExample": "Atmospheric pressure decreases as you go higher up a mountain.",
+      "kannadaExample": "ನೀವು ಪರ್ವತದ ಮೇಲೆ ಹೋದಂತೆ ವಾತಾವರಣದ ಒತ್ತಡವು ಕಡಿಮೆಯಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Decomposition",
+      "kannadaMeaning": "ವಿಘಟನೆ / ಕೊಳೆಯುವಿಕೆ (ಡಿಕಂಪೋಸಿಷನ್)",
+      "englishExplanation": "The process by which organic substances are broken down into much simpler matter.",
+      "kannadaExplanation": "ಸಾವಯವ ವಸ್ತುಗಳು ಸರಳ ರೂಪದ ವಸ್ತುಗಳಾಗಿ ಒಡೆಯುವ ಅಥವಾ ಕೊಳೆಯುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "Decomposition is an important part of the nutrient cycle in nature.",
+      "kannadaExample": "ನಿಸರ್ಗದಲ್ಲಿ ಪೋಷಕಾಂಶಗಳ ಚಕ್ರಕ್ಕೆ ವಿಘಟನೆಯು ಒಂದು ಪ್ರಮುಖ ಭಾಗವಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Ultraviolet Radiation",
+      "kannadaMeaning": "ಅತಿನೇರಳೆ ವಿಕಿರಣ (ಅಲ್ಟ್ರಾವೈಲೆಟ್ ರೇಡಿಯೇಶನ್)",
+      "englishExplanation": "A form of radiation which is not visible to the human eye and is found in sunlight.",
+      "kannadaExplanation": "ಸೂರ್ಯನ ಬೆಳಕಿನಲ್ಲಿ ಕಂಡುಬರುವ, ಮಾನವನ ಕಣ್ಣಿಗೆ ಕಾಣಿಸದ ಒಂದು ವಿಧದ ವಿಕಿರಣ.",
+      "englishExample": "Sunscreen protects our skin from harmful ultraviolet radiation.",
+      "kannadaExample": "ಸನ್‌ಸ್ಕ್ರೀನ್ ನಮ್ಮ ಚರ್ಮವನ್ನು ಹಾನಿಕಾರಕ ಅತಿನೇರಳೆ ವಿಕಿರಣದಿಂದ ರಕ್ಷಿಸುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Equilibrium",
+      "kannadaMeaning": "ಸಮತೋಲನ (ಇಕ್ವಿಲಿಬ್ರಿಯಮ್)",
+      "englishExplanation": "A state in which opposing forces or influences are balanced.",
+      "kannadaExplanation": "ವಿರುದ್ಧ ಬಲಗಳು ಅಥವಾ ಪ್ರಭಾವಗಳು ಸಮನಾಗಿರುವ ಸ್ಥಿತಿ.",
+      "englishExample": "In a chemical reaction, equilibrium is reached when the forward and reverse rates are equal.",
+      "kannadaExample": "ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಯಲ್ಲಿ, ಮುಮ್ಮುಖ ಮತ್ತು ಹಿಮ್ಮುಖ ವೇಗಗಳು ಸಮನಾದಾಗ ಸಮತೋಲನ ಉಂಟಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Monopoly",
+      "kannadaMeaning": "ಏಕಸ್ವಾಮ್ಯ (ಮೊನೊಪೊಲಿ)",
+      "englishExplanation": "The exclusive possession or control of the supply of or trade in a commodity or service.",
+      "kannadaExplanation": "ಒಂದು ಸರಕು ಅಥವಾ ಸೇವೆಯ ಪೂರೈಕೆಯ ಮೇಲೆ ಒಬ್ಬರೇ ಹೊಂದಿರುವ ಸಂಪೂರ್ಣ ನಿಯಂತ್ರಣ.",
+      "englishExample": "The government prevents monopolies to encourage fair competition in the market.",
+      "kannadaExample": "ಮಾರುಕಟ್ಟೆಯಲ್ಲಿ ನ್ಯಾಯಯುತ ಸ್ಪರ್ಧೆಯನ್ನು ಉತ್ತೇಜಿಸಲು ಸರ್ಕಾರವು ಏಕಸ್ವಾಮ್ಯವನ್ನು ತಡೆಯುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Transfusion",
+      "kannadaMeaning": "ರಕ್ತದಾನ / ರಕ್ತ ವರ್ಗಾವಣೆ (ಟ್ರಾನ್ಸ್‌ಫ್ಯೂಷನ್)",
+      "englishExplanation": "An act of transferring donated blood, blood products, or other fluids into the circulatory system of a person.",
+      "kannadaExplanation": "ಒಬ್ಬ ವ್ಯಕ್ತಿಯ ರಕ್ತವನ್ನು ಮತ್ತೊಬ್ಬರಿಗೆ ವರ್ಗಾಯಿಸುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "A blood transfusion can be lifesaving after a serious accident.",
+      "kannadaExample": "ಗಂಭೀರ ಅಪಘಾತದ ನಂತರ ರಕ್ತ ವರ್ಗಾವಣೆಯು ಜೀವ ಉಳಿಸಬಹುದು."
+    },
+
+    {
+      "englishWord": "Convex Lens",
+      "kannadaMeaning": "ಪೀನ ಮಸೂರ (ಕಾನ್ವೆಕ್ಸ್ ಲೆನ್ಸ್)",
+      "englishExplanation": "A lens that is thicker in the middle than at the edges and converges light rays.",
+      "kannadaExplanation": "ಅಂಚುಗಳಿಗಿಂತ ಮಧ್ಯಭಾಗದಲ್ಲಿ ದಪ್ಪವಾಗಿರುವ ಮತ್ತು ಬೆಳಕಿನ ಕಿರಣಗಳನ್ನು ಕೇಂದ್ರೀಕರಿಸುವ ಮಸೂರ.",
+      "englishExample": "A magnifying glass uses a convex lens to make objects look larger.",
+      "kannadaExample": "ಭೂತಗನ್ನಡಿಯು ವಸ್ತುಗಳನ್ನು ದೊಡ್ಡದಾಗಿ ತೋರಿಸಲು ಪೀನ ಮಸೂರವನ್ನು ಬಳಸುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Concave Lens",
+      "kannadaMeaning": "ನಿಮ್ನ ಮಸೂರ (ಕಾನ್ಕೇವ್ ಲೆನ್ಸ್)",
+      "englishExplanation": "A lens that is thinner in the middle than at the edges and diverges light rays.",
+      "kannadaExplanation": "ಮಧ್ಯಭಾಗದಲ್ಲಿ ತೆಳುವಾಗಿದ್ದು ಅಂಚುಗಳಲ್ಲಿ ದಪ್ಪವಾಗಿರುವ ಮತ್ತು ಬೆಳಕಿನ ಕಿರಣಗಳನ್ನು ಚದುರಿಸುವ ಮಸೂರ.",
+      "englishExample": "Concave lenses are used in eyeglasses to correct nearsightedness.",
+      "kannadaExample": "ಸಮೀಪದೃಷ್ಟಿ ದೋಷವನ್ನು ಸರಿಪಡಿಸಲು ಕನ್ನಡಕಗಳಲ್ಲಿ ನಿಮ್ನ ಮಸೂರಗಳನ್ನು ಬಳಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Sustainable Development",
+      "kannadaMeaning": "ಸುಸ್ಥಿರ ಅಭಿವೃದ್ಧಿ",
+      "englishExplanation": "Development that meets the needs of the present without compromising the ability of future generations to meet their own needs.",
+      "kannadaExplanation": "ಮುಂದಿನ ಪೀಳಿಗೆಯ ಅಗತ್ಯಗಳಿಗೆ ಧಕ್ಕೆಯಾಗದಂತೆ ಪ್ರಸ್ತುತ ಅಗತ್ಯಗಳನ್ನು ಪೂರೈಸುವ ಅಭಿವೃದ್ಧಿ.",
+      "englishExample": "Using solar energy is a step toward sustainable development.",
+      "kannadaExample": "ಸೌರಶಕ್ತಿಯನ್ನು ಬಳಸುವುದು ಸುಸ್ಥಿರ ಅಭಿವೃದ್ಧಿಯತ್ತ ಒಂದು ಹೆಜ್ಜೆಯಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Judiciary",
+      "kannadaMeaning": "ನ್ಯಾಯಾಂಗ (ಜುಡಿಷಿಯರಿ)",
+      "englishExplanation": "The system of courts that interprets and applies the law in a country.",
+      "kannadaExplanation": "ದೇಶದ ಕಾನೂನುಗಳನ್ನು ವ್ಯಾಖ್ಯಾನಿಸುವ ಮತ್ತು ಅನ್ವಯಿಸುವ ನ್ಯಾಯಾಲಯಗಳ ವ್ಯವಸ್ಥೆ.",
+      "englishExample": "The judiciary ensures that the government acts according to the constitution.",
+      "kannadaExample": "ಸರ್ಕಾರವು ಸಂವಿಧಾನದಂತೆ ನಡೆಯುವುದನ್ನು ನ್ಯಾಯಾಂಗವು ಖಚಿತಪಡಿಸುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Global Warming",
+      "kannadaMeaning": "ಜಾಗತಿಕ ತಾಪಮಾನ ಏರಿಕೆ",
+      "englishExplanation": "A gradual increase in the overall temperature of the earth's atmosphere generally attributed to the greenhouse effect.",
+      "kannadaExplanation": "ಹಸಿರುಮನೆ ಪರಿಣಾಮದಿಂದಾಗಿ ಭೂಮಿಯ ವಾತಾವರಣದ ಸರಾಸರಿ ತಾಪಮಾನದಲ್ಲಿನ ನಿರಂತರ ಏರಿಕೆ.",
+      "englishExample": "Global warming is causing glaciers to melt rapidly.",
+      "kannadaExample": "ಜಾಗತಿಕ ತಾಪಮಾನ ಏರಿಕೆಯಿಂದಾಗಿ ನೀರ್ಗಲ್ಲುಗಳು ವೇಗವಾಗಿ ಕರಗುತ್ತಿವೆ."
+    },
+    {
+      "englishWord": "Dispersion",
+      "kannadaMeaning": "ವರ್ಣವಿಭಜನೆ (ಡಿಸ್ಪರ್ಶನ್)",
+      "englishExplanation": "The separation of white light into its constituent colors when it passes through a prism.",
+      "kannadaExplanation": "ಬಿಳಿ ಬೆಳಕು ಪ್ರಿಸ್ಮ್ ಮೂಲಕ ಹಾದುಹೋದಾಗ ತನ್ನ ಘಟಕ ಬಣ್ಣಗಳಾಗಿ ವಿಭಜನೆಯಾಗುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "A rainbow is a natural phenomenon caused by the dispersion of sunlight.",
+      "kannadaExample": "ಮಳೆಬಿಲ್ಲು ಸೂರ್ಯನ ಬೆಳಕಿನ ವರ್ಣವಿಭಜನೆಯಿಂದ ಉಂಟಾಗುವ ಒಂದು ನೈಸರ್ಗಿಕ ವಿದ್ಯಮಾನವಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Entrepreneur",
+      "kannadaMeaning": "ಉದ್ಯಮಿ (ಅಂಟ್ರಪ್ರನರ್)",
+      "englishExplanation": "A person who organizes and operates a business, taking on greater than normal financial risks to do so.",
+      "kannadaExplanation": "ಹಣಕಾಸಿನ ಅಪಾಯವನ್ನು ಎದುರಿಸಿ ಹೊಸ ವ್ಯವಹಾರ ಅಥವಾ ಉದ್ಯಮವನ್ನು ಸ್ಥಾಪಿಸುವ ವ್ಯಕ್ತಿ.",
+      "englishExample": "A successful entrepreneur creates jobs and promotes innovation.",
+      "kannadaExample": "ಯಶಸ್ವಿ ಉದ್ಯಮಿಯು ಉದ್ಯೋಗಗಳನ್ನು ಸೃಷ್ಟಿಸುತ್ತಾನೆ ಮತ್ತು ನಾವೀನ್ಯತೆಯನ್ನು ಉತ್ತೇಜಿಸುತ್ತಾನೆ."
+    },
+    {
+      "englishWord": "Refining",
+      "kannadaMeaning": "ಶುದ್ಧೀಕರಣ (ರಿಫೈನಿಂಗ್)",
+      "englishExplanation": "The process of removing impurities or unwanted elements from a substance.",
+      "kannadaExplanation": "ವಸ್ತುವಿನಿಂದ ಕಲ್ಮಶಗಳನ್ನು ಅಥವಾ ಬೇಡದ ಅಂಶಗಳನ್ನು ತೆಗೆದುಹಾಕುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "Crude oil undergoes refining to produce petrol and aviation fuel.",
+      "kannadaExample": "ಪೆಟ್ರೋಲ್ ಮತ್ತು ವಿಮಾನ ಇಂಧನವನ್ನು ತಯಾರಿಸಲು ಕಚ್ಚಾ ತೈಲವನ್ನು ಶುದ್ಧೀಕರಣಕ್ಕೆ ಒಳಪಡಿಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Consumer Rights",
+      "kannadaMeaning": "ಗ್ರಾಹಕರ ಹಕ್ಕುಗಳು",
+      "englishExplanation": "Legal protections for people who buy goods or services from businesses.",
+      "kannadaExplanation": "ವ್ಯಾಪಾರಿಗಳಿಂದ ಸರಕು ಅಥವಾ ಸೇವೆಗಳನ್ನು ಖರೀದಿಸುವ ಜನರಿಗೆ ಇರುವ ಕಾನೂನುಬದ್ಧ ರಕ್ಷಣೆಗಳು.",
+      "englishExample": "Consumer rights protect us from unfair trade practices.",
+      "kannadaExample": "ಗ್ರಾಹಕರ ಹಕ್ಕುಗಳು ನಮ್ಮನ್ನು ಅನ್ಯಾಯದ ವ್ಯಾಪಾರ ಪದ್ಧತಿಗಳಿಂದ ರಕ್ಷಿಸುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Interference",
+      "kannadaMeaning": "ವ್ಯತೀಕರಣ (ಇಂಟರ್ಫಿಯರೆನ್ಸ್)",
+      "englishExplanation": "The combination of two or more electromagnetic waves to form a resultant wave in which the displacement is either reinforced or canceled.",
+      "kannadaExplanation": "ಎರಡು ಅಥವಾ ಹೆಚ್ಚಿನ ಅಲೆಗಳು ಒಂದರ ಮೇಲೊಂದು ಸೇರಿ ಹೊಸ ಅಲೆಯುಂಟಾಗುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "The colorful patterns on a soap bubble are due to the interference of light.",
+      "kannadaExample": "ಸೋಪಿನ ಗುಳ್ಳೆಯ ಮೇಲಿನ ಬಣ್ಣದ ವಿನ್ಯಾಸಗಳು ಬೆಳಕಿನ ವ್ಯತೀಕರಣದಿಂದ ಉಂಟಾಗುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Pesticide",
+      "kannadaMeaning": "ಕೀಟನಾಶಕ (ಪೆಸ್ಟಿಸೈಡ್)",
+      "englishExplanation": "A substance used for destroying insects or other organisms harmful to cultivated plants or to animals.",
+      "kannadaExplanation": "ಬೆಳೆಗಳಿಗೆ ಅಥವಾ ಪ್ರಾಣಿಗಳಿಗೆ ಹಾನಿ ಮಾಡುವ ಕೀಟಗಳನ್ನು ನಾಶಮಾಡಲು ಬಳಸುವ ರಾಸಾಯನಿಕ.",
+      "englishExample": "Excessive use of pesticides can harm the environment.",
+      "kannadaExample": "ಕೀಟನಾಶಕಗಳ ಅತಿಯಾದ ಬಳಕೆಯು ಪರಿಸರಕ್ಕೆ ಹಾನಿ ಮಾಡಬಹುದು."
+    },
+    {
+      "englishWord": "Fiscal Policy",
+      "kannadaMeaning": "ಹಣಕಾಸು ನೀತಿ (ಫಿಸ್ಕಲ್ ಪಾಲಿಸಿ)",
+      "englishExplanation": "The use of government spending and tax policies to influence economic conditions.",
+      "kannadaExplanation": "ದೇಶದ ಆರ್ಥಿಕತೆಯನ್ನು ನಿಯಂತ್ರಿಸಲು ಸರ್ಕಾರವು ಬಳಸುವ ತೆರಿಗೆ ಮತ್ತು ವೆಚ್ಚದ ನೀತಿ.",
+      "englishExample": "The government introduced a new fiscal policy to control the budget deficit.",
+      "kannadaExample": "ಬಜೆಟ್ ಕೊರತೆಯನ್ನು ನಿಯಂತ್ರಿಸಲು ಸರ್ಕಾರ ಹೊಸ ಹಣಕಾಸು ನೀತಿಯನ್ನು ಜಾರಿಗೆ ತಂದಿತು."
+    },
+    {
+      "englishWord": "Hybridization",
+      "kannadaMeaning": "ಸಂಕರಣ (ಹೈಬ್ರಿಡೈಸೇಶನ್)",
+      "englishExplanation": "The process of an animal or plant breeding with an individual of another species or variety.",
+      "kannadaExplanation": "ಎರಡು ವಿಭಿನ್ನ ತಳಿಗಳ ಸಸ್ಯ ಅಥವಾ ಪ್ರಾಣಿಗಳನ್ನು ಬೆರೆಸಿ ಹೊಸ ತಳಿಯನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "Hybridization is used in agriculture to produce high-yielding crops.",
+      "kannadaExample": "ಹೆಚ್ಚಿನ ಇಳುವರಿ ನೀಡುವ ಬೆಳೆಗಳನ್ನು ತಯಾರಿಸಲು ಕೃಷಿಯಲ್ಲಿ ಸಂಕರಣವನ್ನು ಬಳಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Ammeter",
+      "kannadaMeaning": "ಅಮ್ಮೀಟರ್",
+      "englishExplanation": "An instrument for measuring electric current in amperes.",
+      "kannadaExplanation": "ವಿದ್ಯುತ್ ಪ್ರವಾಹದ ಪ್ರಮಾಣವನ್ನು ಅಳೆಯಲು ಬಳಸುವ ಸಾಧನ.",
+      "englishExample": "An ammeter is always connected in series in an electric circuit.",
+      "kannadaExample": "ವಿದ್ಯುತ್ ಮಂಡಲದಲ್ಲಿ ಅಮ್ಮೀಟರ್ ಅನ್ನು ಯಾವಾಗಲೂ ಸರಣಿ ಕ್ರಮದಲ್ಲಿ ಜೋಡಿಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Voltmeter",
+      "kannadaMeaning": "ವೋಲ್ಟ್‌ಮೀಟರ್",
+      "englishExplanation": "An instrument used for measuring electric potential difference between two points.",
+      "kannadaExplanation": "ಎರಡು ಬಿಂದುಗಳ ನಡುವಿನ ವಿಭವಂತರವನ್ನು ಅಳೆಯಲು ಬಳಸುವ ಸಾಧನ.",
+      "englishExample": "A voltmeter is connected in parallel across the points where voltage is to be measured.",
+      "kannadaExample": "ವೋಲ್ಟೇಜ್ ಅಳೆಯಬೇಕಾದ ಬಿಂದುಗಳ ನಡುವೆ ವೋಲ್ಟ್‌ಮೀಟರ್ ಅನ್ನು ಸಮಾಂತರವಾಗಿ ಜೋಡಿಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Direct Tax",
+      "kannadaMeaning": "ನೇರ ತೆರಿಗೆ",
+      "englishExplanation": "A tax, such as income tax, which is levied on the income or profits of the person who pays it, rather than on goods or services.",
+      "kannadaExplanation": "ವ್ಯಕ್ತಿಯ ಆದಾಯ ಅಥವಾ ಲಾಭದ ಮೇಲೆ ನೇರವಾಗಿ ವಿಧಿಸುವ ತೆರಿಗೆ (ಉದಾಹರಣೆಗೆ ಆದಾಯ ತೆರಿಗೆ).",
+      "englishExample": "Income tax is a major form of direct tax in many countries.",
+      "kannadaExample": "ಅನೇಕ ದೇಶಗಳಲ್ಲಿ ಆದಾಯ ತೆರಿಗೆಯು ನೇರ ತೆರಿಗೆಯ ಪ್ರಮುಖ ರೂಪವಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Pollination",
+      "kannadaMeaning": "ಪರಾಗಸ್ಪರ್ಶ (ಪಾಲಿನೇಶನ್)",
+      "englishExplanation": "The transfer of pollen to a stigma, ovule, flower, or plant to allow fertilization.",
+      "kannadaExplanation": "ಸಸ್ಯಗಳಲ್ಲಿ ಗರ್ಭಧಾರಣೆ ನಡೆಯಲು ಪರಾಗವು ಹೂವಿನ ಶಲಾಕಾಗ್ರಕ್ಕೆ ವರ್ಗಾವಣೆಯಾಗುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "Bees play a crucial role in the pollination of many fruit crops.",
+      "kannadaExample": "ಹಲವು ಹಣ್ಣಿನ ಬೆಳೆಗಳ ಪರಾಗಸ್ಪರ್ಶದಲ್ಲಿ ಜೇನುನೊಣಗಳು ಪ್ರಮುಖ ಪಾತ್ರ ವಹಿಸುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Latent Heat",
+      "kannadaMeaning": "ಗುಪ್ತ ಶಾಖ (ಲೇಟೆಂಟ್ ಹೀಟ್)",
+      "englishExplanation": "The heat required to convert a solid into a liquid or vapor, or a liquid into a vapor, without change of temperature.",
+      "kannadaExplanation": "ವಸ್ತುವಿನ ತಾಪಮಾನವನ್ನು ಬದಲಾಯಿಸದೆ ಅದರ ಸ್ಥಿತಿಯನ್ನು (ಉದಾಹರಣೆಗೆ ಘನದಿಂದ ದ್ರವಕ್ಕೆ) ಬದಲಿಸಲು ಅಗತ್ಯವಿರುವ ಶಾಖ.",
+      "englishExample": "Latent heat is absorbed when ice melts into water.",
+      "kannadaExample": "ಮಂಜುಗಡ್ಡೆ ಕರಗಿ ನೀರಾಗುವಾಗ ಗುಪ್ತ ಶಾಖವು ಹೀರಲ್ಪಡುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Deforestation",
+      "kannadaMeaning": "ಅರಣ್ಯ ನಾಶ (ಡಿಫಾರೆಸ್ಟೇಶನ್)",
+      "englishExplanation": "The action of clearing a wide area of trees.",
+      "kannadaExplanation": "ವ್ಯಾಪಕ ಪ್ರಮಾಣದಲ್ಲಿ ಮರಗಳನ್ನು ಕಡಿಯುವ ಅಥವಾ ಕಾಡುಗಳನ್ನು ನಾಶಮಾಡುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "Deforestation leads to habitat loss for many wild animals.",
+      "kannadaExample": "ಅರಣ್ಯ ನಾಶವು ಅನೇಕ ಕಾಡು ಪ್ರಾಣಿಗಳ ಆವಾಸಸ್ಥಾನದ ನಷ್ಟಕ್ಕೆ ಕಾರಣವಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Balance of Trade",
+      "kannadaMeaning": "ವ್ಯಾಪಾರ ಬಾಕಿ",
+      "englishExplanation": "The difference in value between a country's imports and exports.",
+      "kannadaExplanation": "ಒಂದು ದೇಶದ ರಫ್ತು ಮತ್ತು ಆಮದುಗಳ ಒಟ್ಟು ಮೌಲ್ಯದ ನಡುವಿನ ವ್ಯತ್ಯಾಸ.",
+      "englishExample": "A positive balance of trade occurs when a country exports more than it imports.",
+      "kannadaExample": "ಒಂದು ದೇಶವು ಆಮದು ಮಾಡಿಕೊಳ್ಳುವುದಕ್ಕಿಂತ ಹೆಚ್ಚು ರಫ್ತು ಮಾಡಿದಾಗ ಸಕಾರಾತ್ಮಕ ವ್ಯಾಪಾರ ಬಾಕಿ ಉಂಟಾಗುತ್ತದೆ."
+    },
+
+    {
+      "englishWord": "Anaerobic Respiration",
+      "kannadaMeaning": "ಅನಿಲರಹಿತ ಉಸಿರಾಟ (ಅನೆರೋಬಿಕ್ ರೆಸ್ಪಿರೇಶನ್)",
+      "englishExplanation": "A type of respiration that does not use oxygen to produce energy.",
+      "kannadaExplanation": "ಆಮ್ಲಜನಕದ ಬಳಕೆಯಿಲ್ಲದೆ ಶಕ್ತಿಯನ್ನು ಉತ್ಪಾದಿಸುವ ಉಸಿರಾಟದ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "Yeast performs anaerobic respiration to produce alcohol and carbon dioxide.",
+      "kannadaExample": "ಯೀಸ್ಟ್ ಆಲ್ಕೋಹಾಲ್ ಮತ್ತು ಇಂಗಾಲದ ಡೈಆಕ್ಸೈಡ್ ಉತ್ಪಾದಿಸಲು ಅನಿಲರಹಿತ ಉಸಿರಾಟವನ್ನು ನಡೆಸುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Electromagnetic Induction",
+      "kannadaMeaning": "ವಿದ್ಯುತ್ಕಾಂತೀಯ ಪ್ರೇರಣೆ",
+      "englishExplanation": "The production of an electromotive force across an electrical conductor in a changing magnetic field.",
+      "kannadaExplanation": "ಬದಲಾಗುತ್ತಿರುವ ಕಾಂತಕ್ಷೇತ್ರದಲ್ಲಿ ವಾಹಕದ ಮೂಲಕ ವಿದ್ಯುತ್ ಪ್ರೇರೇಪಿತವಾಗುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "Electric generators work on the principle of electromagnetic induction.",
+      "kannadaExample": "ವಿದ್ಯುತ್ ಜನರೇಟರ್‌ಗಳು ವಿದ್ಯುತ್ಕಾಂತೀಯ ಪ್ರೇರಣೆಯ ತತ್ವದ ಮೇಲೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Microfinance",
+      "kannadaMeaning": "ಕಿರುಸಾಲ / ಸೂಕ್ಷ್ಮ ಹಣಕಾಸು (ಮೈಕ್ರೋಫೈನಾನ್ಸ್)",
+      "englishExplanation": "Financial services provided to low-income individuals or groups who otherwise have no access to banking services.",
+      "kannadaExplanation": "ಬ್ಯಾಂಕಿಂಗ್ ಸೌಲಭ್ಯವಿಲ್ಲದ ಕಡಿಮೆ ಆದಾಯದ ಜನರಿಗೆ ನೀಡಲಾಗುವ ಸಣ್ಣ ಮಟ್ಟದ ಹಣಕಾಸು ಸೇವೆಗಳು.",
+      "englishExample": "Microfinance helps small entrepreneurs start their own businesses.",
+      "kannadaExample": "ಕಿರುಸಾಲವು ಸಣ್ಣ ಉದ್ಯಮಿಗಳು ಸ್ವಂತ ಉದ್ಯಮ ಪ್ರಾರಂಭಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Biodiversity Hotspot",
+      "kannadaMeaning": "ಜೈವಿಕ ವೈವಿಧ್ಯತೆಯ ತಾಣ",
+      "englishExplanation": "A biogeographic region with significant levels of biodiversity that is threatened by human habitation.",
+      "kannadaExplanation": "ಹೆಚ್ಚಿನ ಪ್ರಮಾಣದ ಜೈವಿಕ ವೈವಿಧ್ಯತೆಯನ್ನು ಹೊಂದಿರುವ ಮತ್ತು ಮಾನವ ಹಸ್ತಕ್ಷೇಪದಿಂದ ಅಪಾಯದಲ್ಲಿರುವ ಪ್ರದೇಶ.",
+      "englishExample": "The Western Ghats are a recognized biodiversity hotspot in India.",
+      "kannadaExample": "ಪಶ್ಚಿಮ ಘಟ್ಟಗಳು ಭಾರತದ ಗುರುತಿಸಲ್ಪಟ್ಟ ಜೈವಿಕ ವೈವಿಧ್ಯತೆಯ ತಾಣಗಳಾಗಿವೆ."
+    },
+    {
+      "englishWord": "Isomerism",
+      "kannadaMeaning": "ಸಮಘಟಕತೆ (ಐಸೋಮೆರಿಸಂ)",
+      "englishExplanation": "The existence of molecules that have the same molecular formula but different arrangements of atoms.",
+      "kannadaExplanation": "ಒಂದೇ ಅಣುಸೂತ್ರವನ್ನು ಹೊಂದಿದ್ದರೂ, ಪರಮಾಣುಗಳ ಜೋಡಣೆಯಲ್ಲಿ ವ್ಯತ್ಯಾಸವಿರುವ ಸಂಯುಕ್ತಗಳು.",
+      "englishExample": "Butane and isobutane are examples of structural isomerism.",
+      "kannadaExample": "ಬ್ಯೂಟೇನ್ ಮತ್ತು ಐಸೋಬ್ಯೂಟೇನ್ ಸಮಘಟಕತೆಗೆ ಉದಾಹರಣೆಗಳಾಗಿವೆ."
+    },
+    {
+      "englishWord": "Buffer Solution",
+      "kannadaMeaning": "ಬಫರ್ ದ್ರಾವಣ",
+      "englishExplanation": "A solution that resists changes in pH when small quantities of an acid or an alkali are added to it.",
+      "kannadaExplanation": "ಸ್ವಲ್ಪ ಪ್ರಮಾಣದ ಆಮ್ಲ ಅಥವಾ ಪ್ರತ್ಯಾಮ್ಲವನ್ನು ಸೇರಿಸಿದರೂ ತನ್ನ pH ಮೌಲ್ಯವನ್ನು ಬದಲಿಸಿಕೊಳ್ಳದ ದ್ರಾವಣ.",
+      "englishExample": "Human blood acts as a buffer solution to maintain a stable pH.",
+      "kannadaExample": "ಮಾನವನ ರಕ್ತವು ಸ್ಥಿರವಾದ pH ಮಟ್ಟವನ್ನು ಕಾಯ್ದುಕೊಳ್ಳಲು ಬಫರ್ ದ್ರಾವಣದಂತೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Greenhouse Effect",
+      "kannadaMeaning": "ಹಸಿರುಮನೆ ಪರಿಣಾಮ (ಗ್ರೀನ್‌ಹೌಸ್ ಎಫೆಕ್ಟ್)",
+      "englishExplanation": "The trapping of the sun's warmth in a planet's lower atmosphere.",
+      "kannadaExplanation": "ಭೂಮಿಯ ವಾತಾವರಣದಲ್ಲಿ ಸೂರ್ಯನ ಶಾಖವು ಅನಿಲಗಳಿಂದ ಹೀರಲ್ಪಟ್ಟು ತಾಪಮಾನ ಏರಿಕೆಯಾಗುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "The greenhouse effect is necessary for life, but too much of it causes global warming.",
+      "kannadaExample": "ಜೀವ ಸಂಕುಲಕ್ಕೆ ಹಸಿರುಮನೆ ಪರಿಣಾಮ ಅಗತ್ಯ, ಆದರೆ ಇದು ಅತಿಯಾದಾಗ ಜಾಗತಿಕ ತಾಪಮಾನ ಏರಿಕೆಗೆ ಕಾರಣವಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Foreign Direct Investment (FDI)",
+      "kannadaMeaning": "ವಿದೇಶಿ ನೇರ ಹೂಡಿಕೆ",
+      "englishExplanation": "An investment made by a firm or individual in one country into business interests located in another country.",
+      "kannadaExplanation": "ಒಂದು ದೇಶದ ಕಂಪನಿ ಅಥವಾ ವ್ಯಕ್ತಿ ಮತ್ತೊಂದು ದೇಶದ ಉದ್ಯಮಗಳಲ್ಲಿ ಮಾಡುವ ಹೂಡಿಕೆ.",
+      "englishExample": "The government is encouraging FDI to boost the manufacturing sector.",
+      "kannadaExample": "ಉತ್ಪಾದನಾ ವಲಯವನ್ನು ಉತ್ತೇಜಿಸಲು ಸರ್ಕಾರವು ವಿದೇಶಿ ನೇರ ಹೂಡಿಕೆಯನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುತ್ತಿದೆ."
+    },
+    {
+      "englishWord": "Alveoli",
+      "kannadaMeaning": "ವಾಯುಕೋಶಗಳು (ಅಲ್ವಿಯೋಲಿ)",
+      "englishExplanation": "Tiny air sacs in the lungs where the exchange of oxygen and carbon dioxide takes place.",
+      "kannadaExplanation": "ಶ್ವಾಸಕೋಶದಲ್ಲಿ ಆಮ್ಲಜನಕ ಮತ್ತು ಇಂಗಾಲದ ಡೈಆಕ್ಸೈಡ್ ವಿನಿಮಯ ನಡೆಯುವ ಸಣ್ಣ ಚೀಲದಂತಹ ರಚನೆಗಳು.",
+      "englishExample": "Smoking damages the alveoli and reduces lung capacity.",
+      "kannadaExample": "ಧೂಮಪಾನವು ವಾಯುಕೋಶಗಳನ್ನು ಹಾನಿಗೊಳಿಸುತ್ತದೆ ಮತ್ತು ಶ್ವಾಸಕೋಶದ ಸಾಮರ್ಥ್ಯವನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Rectifier",
+      "kannadaMeaning": "ಪರಿವರ್ತಕ / ರೆಕ್ಟಿಫೈಯರ್",
+      "englishExplanation": "An electrical device that converts alternating current (AC) to direct current (DC).",
+      "kannadaExplanation": "ಪರ್ಯಾಯ ವಿದ್ಯುತ್ ಪ್ರವಾಹವನ್ನು (AC) ನೇರ ವಿದ್ಯುತ್ ಪ್ರವಾಹವಾಗಿ (DC) ಬದಲಿಸುವ ಸಾಧನ.",
+      "englishExample": "Most mobile chargers contain a rectifier circuit.",
+      "kannadaExample": "ಹೆಚ್ಚಿನ ಮೊಬೈಲ್ ಚಾರ್ಜರ್‌ಗಳು ರೆಕ್ಟಿಫೈಯರ್ ಸರ್ಕ್ಯೂಟ್ ಅನ್ನು ಹೊಂದಿರುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Capital Market",
+      "kannadaMeaning": "ಬಂಡವಾಳ ಮಾರುಕಟ್ಟೆ",
+      "englishExplanation": "A financial market in which long-term debt or equity-backed securities are bought and sold.",
+      "kannadaExplanation": "ದೀರ್ಘಾವಧಿಯ ಸಾಲಗಳು ಅಥವಾ ಷೇರುಗಳ ವಹಿವಾಟು ನಡೆಯುವ ಹಣಕಾಸು ಮಾರುಕಟ್ಟೆ.",
+      "englishExample": "Stock exchanges are a vital part of the capital market.",
+      "kannadaExample": "ಷೇರು ಮಾರುಕಟ್ಟೆಗಳು ಬಂಡವಾಳ ಮಾರುಕಟ್ಟೆಯ ಪ್ರಮುಖ ಭಾಗವಾಗಿವೆ."
+    },
+    {
+      "englishWord": "Geothermal Energy",
+      "kannadaMeaning": "ಭೂತಾಪ ಶಕ್ತಿ (ಜಿಯೋಥರ್ಮಲ್ ಎನರ್ಜಿ)",
+      "englishExplanation": "Thermal energy generated and stored in the Earth.",
+      "kannadaExplanation": "ಭೂಮಿಯ ಆಳದಲ್ಲಿ ಉತ್ಪತ್ತಿಯಾಗುವ ಮತ್ತು ಸಂಗ್ರಹವಾಗಿರುವ ಉಷ್ಣ ಶಕ್ತಿ.",
+      "englishExample": "Geothermal energy is a clean and sustainable source of power.",
+      "kannadaExample": "ಭೂತಾಪ ಶಕ್ತಿಯು ಸ್ವಚ್ಛ ಮತ್ತು ಸುಸ್ಥಿರ ಇಂಧನ ಮೂಲವಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Homeostasis",
+      "kannadaMeaning": "ಸಮಸ್ಥಿತಿ (ಹೋಮಿಯೋಸ್ಟಾಸಿಸ್)",
+      "englishExplanation": "The tendency of a biological system to maintain internal stability while adjusting to changing external conditions.",
+      "kannadaExplanation": "ಬದಲಾಗುತ್ತಿರುವ ಪರಿಸರಕ್ಕೆ ಅನುಗುಣವಾಗಿ ದೇಹದ ಆಂತರಿಕ ಸ್ಥಿತಿಯನ್ನು ಸ್ಥಿರವಾಗಿರಿಸುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "Sweating is a way our body maintains homeostasis when it gets too hot.",
+      "kannadaExample": "ದೇಹ ಅತಿಯಾಗಿ ಬಿಸಿಯಾದಾಗ ಸಮಸ್ಥಿತಿಯನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳಲು ಬೆವರುವಿಕೆ ಒಂದು ಮಾರ್ಗವಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Petrochemicals",
+      "kannadaMeaning": "ಪೆಟ್ರೋರಾಸಾಯನಿಕಗಳು",
+      "englishExplanation": "Chemical products derived from petroleum or natural gas.",
+      "kannadaExplanation": "ಪೆಟ್ರೋಲಿಯಂ ಅಥವಾ ನೈಸರ್ಗಿಕ ಅನಿಲದಿಂದ ಪಡೆಯಲಾಗುವ ರಾಸಾಯನಿಕ ಉತ್ಪನ್ನಗಳು.",
+      "englishExample": "Plastics and synthetic fibers are made from petrochemicals.",
+      "kannadaExample": "ಪ್ಲಾಸ್ಟಿಕ್ ಮತ್ತು ಕೃತಕ ನೂಲುಗಳನ್ನು ಪೆಟ್ರೋರಾಸಾಯನಿಕಗಳಿಂದ ತಯಾರಿಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Federalism",
+      "kannadaMeaning": "ಒಕ್ಕೂಟ ವ್ಯವಸ್ಥೆ (ಫೆಡರಲಿಸಂ)",
+      "englishExplanation": "A system of government in which power is divided between a central authority and constituent political units like states.",
+      "kannadaExplanation": "ಅಧಿಕಾರವನ್ನು ಕೇಂದ್ರ ಮತ್ತು ರಾಜ್ಯ ಸರ್ಕಾರಗಳ ನಡುವೆ ಹಂಚಿಕೆ ಮಾಡಲಾದ ಆಡಳಿತ ವ್ಯವಸ್ಥೆ.",
+      "englishExample": "India follows a federalism model with a strong central government.",
+      "kannadaExample": "ಭಾರತವು ಬಲಿಷ್ಠ ಕೇಂದ್ರ ಸರ್ಕಾರವನ್ನು ಹೊಂದಿರುವ ಒಕ್ಕೂಟ ವ್ಯವಸ್ಥೆಯನ್ನು ಅನುಸರಿಸುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Transformer",
+      "kannadaMeaning": "ಪರಿವರ್ತಕ (ಟ್ರಾನ್ಸ್‌ಫಾರ್ಮರ್)",
+      "englishExplanation": "An electrical device that transfers electrical energy between two or more circuits through electromagnetic induction, usually to change voltage.",
+      "kannadaExplanation": "ವೋಲ್ಟೇಜ್ ಅನ್ನು ಹೆಚ್ಚಿಸಲು ಅಥವಾ ಕಡಿಮೆ ಮಾಡಲು ಬಳಸುವ ವಿದ್ಯುತ್ ಸಾಧನ.",
+      "englishExample": "Transformers are used to step down the voltage for household use.",
+      "kannadaExample": "ಮನೆಗಳ ಬಳಕೆಗೆ ವೋಲ್ಟೇಜ್ ಅನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಟ್ರಾನ್ಸ್‌ಫಾರ್ಮರ್‌ಗಳನ್ನು ಬಳಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Emulsion",
+      "kannadaMeaning": "ಎಮಲ್ಷನ್ / ಮಿಶ್ರಣ",
+      "englishExplanation": "A fine dispersion of minute droplets of one liquid in another in which it is not soluble.",
+      "kannadaExplanation": "ಒಂದಕ್ಕೊಂದು ಕರಗದ ಎರಡು ದ್ರವಗಳ ಮಿಶ್ರಣ (ಉದಾಹರಣೆಗೆ ನೀರಿನಲ್ಲಿ ಎಣ್ಣೆ).",
+      "englishExample": "Milk is a natural emulsion of fat droplets in water.",
+      "kannadaExample": "ಹಾಲು ನೀರಿನಲ್ಲಿ ಕೊಬ್ಬಿನಂಶವಿರುವ ಒಂದು ನೈಸರ್ಗಿಕ ಎಮಲ್ಷನ್ ಆಗಿದೆ."
+    },
+    {
+      "englishWord": "Nephron",
+      "kannadaMeaning": "ನೆಫ್ರಾನ್ / ಮೂತ್ರಪಿಂಡದ ಘಟಕ",
+      "englishExplanation": "The functional unit of the kidney that filters blood and forms urine.",
+      "kannadaExplanation": "ರಕ್ತವನ್ನು ಶೋಧಿಸಿ ಮೂತ್ರವನ್ನು ರೂಪಿಸುವ ಮೂತ್ರಪಿಂಡದ ಕ್ರಿಯಾತ್ಮಕ ಘಟಕ.",
+      "englishExample": "Each kidney contains millions of tiny nephrons.",
+      "kannadaExample": "ಪ್ರತಿ ಮೂತ್ರಪಿಂಡವು ಲಕ್ಷಾಂತರ ಸಣ್ಣ ನೆಫ್ರಾನ್‌ಗಳನ್ನು ಹೊಂದಿರುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Quota",
+      "kannadaMeaning": "ಕೋಟಾ / ನಿಗದಿತ ಪ್ರಮಾಣ",
+      "englishExplanation": "A fixed share of something that a person or group is entitled to receive or is bound to contribute.",
+      "kannadaExplanation": "ಒಬ್ಬ ವ್ಯಕ್ತಿ ಅಥವಾ ಗುಂಪಿಗೆ ನೀಡಲಾಗುವ ಅಥವಾ ನಿಗದಿಪಡಿಸಲಾದ ನಿರ್ದಿಷ್ಟ ಪಾಲು ಅಥವಾ ಪ್ರಮಾಣ.",
+      "englishExample": "The government set a quota for sugar exports this year.",
+      "kannadaExample": "ಈ ವರ್ಷ ಸಕ್ಕರೆ ರಫ್ತಿಗಾಗಿ ಸರ್ಕಾರವು ನಿಗದಿತ ಪ್ರಮಾಣವನ್ನು (ಕೋಟಾ) ನಿಗದಿಪಡಿಸಿದೆ."
+    },
+    {
+      "englishWord": "Half-life",
+      "kannadaMeaning": "ಅರ್ಧಾಯುಷ್ಯ (ಹಾಫ್-ಲೈಫ್)",
+      "englishExplanation": "The time taken for the radioactivity of a specified isotope to fall to half its original value.",
+      "kannadaExplanation": "ವಿಕಿರಣಶೀಲ ವಸ್ತುವಿನ ಪ್ರಮಾಣವು ಅದರ ಅರ್ಧದಷ್ಟು ಆಗಲು ತೆಗೆದುಕೊಳ್ಳುವ ಕಾಲ.",
+      "englishExample": "The half-life of Carbon-14 is about 5,730 years.",
+      "kannadaExample": "ಕಾರ್ಬನ್-14 ರ ಅರ್ಧಾಯುಷ್ಯ ಸುಮಾರು 5,730 ವರ್ಷಗಳು."
+    },
+
+    {
+      "englishWord": "Renewable Energy",
+      "kannadaMeaning": "ನವೀಕರಿಸಬಹುದಾದ ಇಂಧನ",
+      "englishExplanation": "Energy from a source that is not depleted when used, such as wind or solar power.",
+      "kannadaExplanation": "ಬಳಸಿದರೂ ಮುಗಿದುಹೋಗದ ಅಕ್ಷಯ ಇಂಧನ ಮೂಲಗಳು (ಉದಾಹರಣೆಗೆ ಸೌರ ಅಥವಾ ಪವನ ಶಕ್ತಿ).",
+      "englishExample": "Investing in renewable energy is vital for a greener future.",
+      "kannadaExample": "ಹಸಿರು ಭವಿಷ್ಯಕ್ಕಾಗಿ ನವೀಕರಿಸಬಹುದಾದ ಇಂಧನದಲ್ಲಿ ಹೂಡಿಕೆ ಮಾಡುವುದು ಅತ್ಯಗತ್ಯ."
+    },
+    {
+      "englishWord": "Fundamental Rights",
+      "kannadaMeaning": "ಮೂಲಭೂತ ಹಕ್ಕುಗಳು",
+      "englishExplanation": "A group of rights that have been recognized by the Supreme Court as requiring a high degree of protection from government encroachment.",
+      "kannadaExplanation": "ದೇಶದ ಪ್ರತಿಯೊಬ್ಬ ಪ್ರಜೆಗೆ ಸಂವಿಧಾನವು ನೀಡಿರುವ ಅತ್ಯಗತ್ಯ ಕಾನೂನುಬದ್ಧ ರಕ್ಷಣೆಗಳು.",
+      "englishExample": "Right to education is one of the fundamental rights in India.",
+      "kannadaExample": "ಶಿಕ್ಷಣದ ಹಕ್ಕು ಭಾರತದ ಮೂಲಭೂತ ಹಕ್ಕುಗಳಲ್ಲಿ ಒಂದಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Oxidation",
+      "kannadaMeaning": "ಉತ್ಕರ್ಷಣ (ಆಕ್ಸಿಡೇಶನ್)",
+      "englishExplanation": "The process of a substance reacting with oxygen or losing electrons.",
+      "kannadaExplanation": "ವಸ್ತುವೊಂದು ಆಮ್ಲಜನಕದೊಂದಿಗೆ ಸೇರುವ ಅಥವಾ ಎಲೆಕ್ಟ್ರಾನ್‌ಗಳನ್ನು ಕಳೆದುಕೊಳ್ಳುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "The rusting of iron is a common example of oxidation.",
+      "kannadaExample": "ಕಬ್ಬಿಣ ತುಕ್ಕು ಹಿಡಿಯುವುದು ಉತ್ಕರ್ಷಣಕ್ಕೆ ಒಂದು ಸಾಮಾನ್ಯ ಉದಾಹರಣೆ."
+    },
+    {
+      "englishWord": "Reduction",
+      "kannadaMeaning": "ಅಪಕರ್ಷಣ (ರಿಡಕ್ಷನ್)",
+      "englishExplanation": "The gain of electrons or the loss of oxygen by a substance during a chemical reaction.",
+      "kannadaExplanation": "ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಯಲ್ಲಿ ವಸ್ತುವೊಂದು ಎಲೆಕ್ಟ್ರಾನ್‌ಗಳನ್ನು ಪಡೆಯುವ ಅಥವಾ ಆಮ್ಲಜನಕವನ್ನು ಕಳೆದುಕೊಳ್ಳುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "In many chemical processes, oxidation and reduction occur together.",
+      "kannadaExample": "ಅನೇಕ ರಾಸಾಯನಿಕ ಪ್ರಕ್ರಿಯೆಗಳಲ್ಲಿ ಉತ್ಕರ್ಷಣ ಮತ್ತು ಅಪಕರ್ಷಣ ಒಟ್ಟಿಗೆ ನಡೆಯುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Tributary",
+      "kannadaMeaning": "ಉಪನದಿ (ಟ್ರಿಬ್ಯುಟರಿ)",
+      "englishExplanation": "A river or stream flowing into a larger river or lake.",
+      "kannadaExplanation": "ದೊಡ್ಡ ನದಿ ಅಥವಾ ಸರೋವರವನ್ನು ಸೇರುವ ಸಣ್ಣ ನದಿ ಅಥವಾ ಹಳ್ಳ.",
+      "englishExample": "The River Tungabhadra is a major tributary of the Krishna River.",
+      "kannadaExample": "ತುಂಗಭದ್ರಾ ನದಿಯು ಕೃಷ್ಣಾ ನದಿಯ ಪ್ರಮುಖ ಉಪನದಿಯಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Monetary Policy",
+      "kannadaMeaning": "ಹಣಕಾಸು ನೀತಿ (ಮಾನೆಟರಿ ಪಾಲಿಸಿ)",
+      "englishExplanation": "The process by which the central bank of a country controls the supply of money.",
+      "kannadaExplanation": "ದೇಶದ ಕೇಂದ್ರ ಬ್ಯಾಂಕ್ ಹಣದ ಪೂರೈಕೆಯನ್ನು ನಿಯಂತ್ರಿಸಲು ಬಳಸುವ ಕ್ರಮಗಳು.",
+      "englishExample": "The RBI uses monetary policy to control inflation in India.",
+      "kannadaExample": "ಭಾರತದಲ್ಲಿ ಹಣದುಬ್ಬರವನ್ನು ನಿಯಂತ್ರಿಸಲು ಆರ್‌ಬಿಐ ಹಣಕಾಸು ನೀತಿಯನ್ನು ಬಳಸುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Endangered Species",
+      "kannadaMeaning": "ಅಳಿವಿನಂಚಿನಲ್ಲಿರುವ ಪ್ರಭೇದಗಳು",
+      "englishExplanation": "A species of animal or plant that is at risk of extinction.",
+      "kannadaExplanation": "ಸಂಪೂರ್ಣವಾಗಿ ನಶಿಸಿಹೋಗುವ ಅಪಾಯದಲ್ಲಿರುವ ಪ್ರಾಣಿ ಅಥವಾ ಸಸ್ಯಗಳ ವರ್ಗ.",
+      "englishExample": "The Bengal Tiger is an endangered species that needs protection.",
+      "kannadaExample": "ಬೆಂಗಾಲ್ ಟೈಗರ್ ರಕ್ಷಣೆ ಅಗತ್ಯವಿರುವ ಅಳಿವಿನಂಚಿನಲ್ಲಿರುವ ಪ್ರಭೇದವಾಗಿದೆ."
+    },
+    {
+      "englishWord": "Thermostat",
+      "kannadaMeaning": "ತಾಪನಿಯಂತ್ರಕ (ಥರ್ಮೋಸ್ಟಾಟ್)",
+      "englishExplanation": "A device that automatically regulates temperature.",
+      "kannadaExplanation": "ತಾಪಮಾನವನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ನಿಯಂತ್ರಿಸುವ ಸಾಧನ.",
+      "englishExample": "The thermostat in the air conditioner keeps the room at a steady temperature.",
+      "kannadaExample": "ಹವಾನಿಯಂತ್ರಣದಲ್ಲಿರುವ ತಾಪನಿಯಂತ್ರಕವು ಕೋಣೆಯನ್ನು ಸ್ಥಿರ ತಾಪಮಾನದಲ್ಲಿಡುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Exoskeleton",
+      "kannadaMeaning": "ಬಾಹ್ಯ ಅಸ್ಥಿಪಂಜರ (ಎಕ್ಸೋಸ್ಕೆಲಿಟನ್)",
+      "englishExplanation": "A rigid external covering for the body in some invertebrate animals.",
+      "kannadaExplanation": "ಕೆಲವು ಬೆನ್ನುಮೂಳೆಯಿಲ್ಲದ ಪ್ರಾಣಿಗಳ ದೇಹದ ಮೇಲಿರುವ ಗಟ್ಟಿಯಾದ ರಕ್ಷಣಾ ಕವಚ.",
+      "englishExample": "Crabs and insects have an exoskeleton instead of internal bones.",
+      "kannadaExample": "ಏಡಿಗಳು ಮತ್ತು ಕೀಟಗಳು ಆಂತರಿಕ ಮೂಳೆಗಳ ಬದಲಿಗೆ ಬಾಹ್ಯ ಅಸ್ಥಿಪಂಜರವನ್ನು ಹೊಂದಿರುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Public Interest Litigation (PIL)",
+      "kannadaMeaning": "ಸಾರ್ವಜನಿಕ ಹಿತಾಸಕ್ತಿ ಅರ್ಜಿ (ಪಿಐಎಲ್)",
+      "englishExplanation": "Legal action initiated in a court of law for the enforcement of public interest.",
+      "kannadaExplanation": "ಸಾರ್ವಜನಿಕ ಹಿತಾಸಕ್ತಿಗಾಗಿ ನ್ಯಾಯಾಲಯದಲ್ಲಿ ಸಲ್ಲಿಸಲಾಗುವ ಕಾನೂನು ಅರ್ಜಿ.",
+      "englishExample": "A PIL was filed to address the issue of air pollution in the city.",
+      "kannadaExample": "ನಗರದಲ್ಲಿನ ವಾಯು ಮಾಲಿನ್ಯದ ಸಮಸ್ಯೆಯನ್ನು ಪರಿಹರಿಸಲು ಸಾರ್ವಜನಿಕ ಹಿತಾಸಕ್ತಿ ಅರ್ಜಿಯನ್ನು ಸಲ್ಲಿಸಲಾಯಿತು."
+    },
+    {
+      "englishWord": "Neutralization",
+      "kannadaMeaning": "ತಟಸ್ಥೀಕರಣ (ನ್ಯೂಟ್ರಲೈಸೇಶನ್)",
+      "englishExplanation": "A chemical reaction in which an acid and a base react quantitatively with each other to form salt and water.",
+      "kannadaExplanation": "ಆಮ್ಲ ಮತ್ತು ಪ್ರತ್ಯಾಮ್ಲಗಳು ಪರಸ್ಪರ ವರ್ತಿಸಿ ಉಪ್ಪು ಮತ್ತು ನೀರನ್ನು ಉಂಟುಮಾಡುವ ಕ್ರಿಯೆ.",
+      "englishExample": "Antacids work by the neutralization of excess stomach acid.",
+      "kannadaExample": "ಹೊಟ್ಟೆಯಲ್ಲಿನ ಅತಿಯಾದ ಆಮ್ಲವನ್ನು ತಟಸ್ಥೀಕರಣಗೊಳಿಸುವ ಮೂಲಕ ಆಂಟಾಸಿಡ್‌ಗಳು ಕೆಲಸ ಮಾಡುತ್ತವೆ."
+    },
+    {
+      "englishWord": "Seismograph",
+      "kannadaMeaning": "ಭೂಕಂಪನ ಮಾಪಕ (ಸೀಸ್ಮೋಗ್ರಾಫ್)",
+      "englishExplanation": "An instrument that measures and records details of earthquakes.",
+      "kannadaExplanation": "ಭೂಕಂಪದ ತೀವ್ರತೆ ಮತ್ತು ವಿವರಗಳನ್ನು ಅಳೆಯುವ ಮತ್ತು ದಾಖಲಿಸುವ ಸಾಧನ.",
+      "englishExample": "The seismograph recorded a tremor of magnitude 5.0 on the Richter scale.",
+      "kannadaExample": "ಭೂಕಂಪನ ಮಾಪಕವು ರಿಕ್ಟರ್ ಮಾಪಕದಲ್ಲಿ 5.0 ತೀವ್ರತೆಯ ಭೂಕಂಪನವನ್ನು ದಾಖಲಿಸಿದೆ."
+    },
+    {
+      "englishWord": "Sovereignty",
+      "kannadaMeaning": "ಸಾರ್ವಭೌಮತ್ವ (ಸೊವರನಿಟಿ)",
+      "englishExplanation": "The authority of a state to govern itself or another state.",
+      "kannadaExplanation": "ಯಾವುದೇ ಬಾಹ್ಯ ಹಸ್ತಕ್ಷೇಪವಿಲ್ಲದೆ ತನ್ನನ್ನು ತಾನು ಆಳಿಕೊಳ್ಳುವ ದೇಶದ ಪರಮ ಅಧಿಕಾರ.",
+      "englishExample": "The constitution protects the sovereignty and integrity of the nation.",
+      "kannadaExample": "ಸಂವಿಧಾನವು ದೇಶದ ಸಾರ್ವಭೌಮತ್ವ ಮತ್ತು ಸಮಗ್ರತೆಯನ್ನು ರಕ್ಷಿಸುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Polymerization",
+      "kannadaMeaning": "ಬಹುಅಣುಘಟಕೀಕರಣ (ಪಾಲಿಮರೈಸೇಶನ್)",
+      "englishExplanation": "A process of reacting monomer molecules together in a chemical reaction to form polymer chains.",
+      "kannadaExplanation": "ಸಣ್ಣ ಅಣುಗಳು ಸೇರಿ ಉದ್ದವಾದ ಸರಪಳಿಯಂತಹ ಬೃಹತ್ ಅಣುಗಳನ್ನು (ಪಾಲಿಮರ್) ರೂಪಿಸುವ ಪ್ರಕ್ರಿಯೆ.",
+      "englishExample": "Polymerization is used to create materials like plastic and nylon.",
+      "kannadaExample": "ಪ್ಲಾಸ್ಟಿಕ್ ಮತ್ತು ನೈಲಾನ್‌ನಂತಹ ವಸ್ತುಗಳನ್ನು ತಯಾರಿಸಲು ಈ ಪ್ರಕ್ರಿಯೆಯನ್ನು ಬಳಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Allergy",
+      "kannadaMeaning": "ಅಲರ್ಜಿ / ಅತಿಸೂಕ್ಷ್ಮತೆ",
+      "englishExplanation": "A damaging immune response by the body to a substance to which it has become hypersensitive.",
+      "kannadaExplanation": "ಕೆಲವು ವಸ್ತುಗಳಿಗೆ ದೇಹದ ರೋಗನಿರೋಧಕ ಶಕ್ತಿಯು ತೋರುವ ಅತಿಯಾದ ಪ್ರತಿಕ್ರಿಯೆ.",
+      "englishExample": "Dust and pollen are common causes of nasal allergy.",
+      "kannadaExample": "ಧೂಳು ಮತ್ತು ಪರಾಗದ ಹೂವುಗಳು ಮೂಗಿನ ಅಲರ್ಜಿಗೆ ಸಾಮಾನ್ಯ ಕಾರಣಗಳಾಗಿವೆ."
+    },
+    {
+      "englishWord": "Centrifugal Force",
+      "kannadaMeaning": "ಕೇಂದ್ರಾಪಗಾಮಿ ಬಲ (ಸೆಂಟ್ರಿಫ್ಯುಗಲ್ ಫೋರ್ಸ್)",
+      "englishExplanation": "An apparent force that acts outward on a body moving around a center.",
+      "kannadaExplanation": "ವೃತ್ತಾಕಾರದ ಚಲನೆಯಲ್ಲಿರುವ ವಸ್ತುವಿನ ಮೇಲೆ ಕೇಂದ್ರದಿಂದ ಹೊರಮುಖವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುವ ಬಲ.",
+      "englishExample": "The centrifugal force pushes passengers outward when a car turns sharply.",
+      "kannadaExample": "ಕಾರು ವೇಗವಾಗಿ ತಿರುಗಿದಾಗ ಕೇಂದ್ರಾಪಗಾಮಿ ಬಲವು ಪ್ರಯಾಣಿಕರನ್ನು ಹೊರಕ್ಕೆ ತಳ್ಳುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Audit",
+      "kannadaMeaning": "ಲೆಕ್ಕಪರಿಶೋಧನೆ (ಆಡಿಟ್)",
+      "englishExplanation": "An official inspection of an individual's or organization's accounts, typically by an independent body.",
+      "kannadaExplanation": "ವ್ಯಕ್ತಿ ಅಥವಾ ಸಂಸ್ಥೆಯ ಹಣಕಾಸಿನ ಲೆಕ್ಕಪತ್ರಗಳ ಅಧಿಕೃತ ತಪಾಸಣೆ.",
+      "englishExample": "The company conducts an annual audit to ensure financial transparency.",
+      "kannadaExample": "ಹಣಕಾಸಿನ ಪಾರದರ್ಶಕತೆಯನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಲು ಕಂಪನಿಯು ವಾರ್ಷಿಕ ಲೆಕ್ಕಪರಿಶೋಧನೆಯನ್ನು ನಡೆಸುತ್ತದೆ."
+    },
+    {
+      "englishWord": "Catalyst",
+      "kannadaMeaning": "ಉತ್ಪ್ರೇರಕ (ಕ್ಯಾಟಲಿಸ್ಟ್)",
+      "englishExplanation": "A substance that increases the rate of a chemical reaction without itself undergoing any permanent chemical change.",
+      "kannadaExplanation": "ತಾನು ಯಾವುದೇ ಬದಲಾವಣೆಗೆ ಒಳಗಾಗದೆ ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಯ ವೇಗವನ್ನು ಹೆಚ್ಚಿಸುವ ವಸ್ತು.",
+      "englishExample": "Enzymes are biological catalysts that speed up reactions in our body.",
+      "kannadaExample": "ಕಿಣ್ವಗಳು ನಮ್ಮ ದೇಹದಲ್ಲಿನ ಕ್ರಿಯೆಗಳನ್ನು ವೇಗಗೊಳಿಸುವ ಜೈವಿಕ ಉತ್ಪ್ರೇರಕಗಳಾಗಿವೆ."
+    },
+    {
+      "englishWord": "Infrastructure",
+      "kannadaMeaning": "ಮೂಲಸೌಕರ್ಯ (ಇನ್ಫ್ರಾಸ್ಟ್ರಕ್ಚರ್)",
+      "englishExplanation": "The basic physical and organizational structures needed for the operation of a society.",
+      "kannadaExplanation": "ಸಮಾಜ ಅಥವಾ ಉದ್ಯಮದ ಸುಗಮ ಕಾರ್ಯನಿರ್ವಹಣೆಗೆ ಅಗತ್ಯವಿರುವ ರಸ್ತೆ, ನೀರು, ವಿದ್ಯುತ್ ಮುಂತಾದ ಮೂಲ ಸೌಲಭ್ಯಗಳು.",
+      "englishExample": "The government is investing heavily in rural infrastructure.",
+      "kannadaExample": "ಸರ್ಕಾರವು ಗ್ರಾಮೀಣ ಮೂಲಸೌಕರ್ಯಗಳಲ್ಲಿ ಹೆಚ್ಚಿನ ಹೂಡಿಕೆ ಮಾಡುತ್ತಿದೆ."
+    },
+    {
+      "englishWord": "Velocity",
+      "kannadaMeaning": "ವೇಗೋತ್ಕರ್ಷ / ಜವ (ವೆಲಾಸಿಟಿ)",
+      "englishExplanation": "The speed of something in a given direction.",
+      "kannadaExplanation": "ನಿರ್ದಿಷ್ಟ ದಿಕ್ಕಿನಲ್ಲಿ ವಸ್ತುವಿನ ಚಲನೆಯ ವೇಗ.",
+      "englishExample": "The plane was flying at a constant velocity toward the north.",
+      "kannadaExample": "ವಿಮಾನವು ಉತ್ತರ ದಿಕ್ಕಿಗೆ ಸ್ಥಿರವಾದ ವೇಗದಲ್ಲಿ ಹಾರುತ್ತಿತ್ತು."
+    }
 
 ]

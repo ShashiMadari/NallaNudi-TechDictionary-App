@@ -3,11 +3,16 @@ package com.example.nallanudibridgedictionaryfortechnicalterms
 import android.os.Bundle
 import android.util.Log
 import androidx.activity.ComponentActivity
+import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.ExperimentalAnimationApi
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideOutHorizontally
+import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.lifecycle.lifecycleScope
@@ -23,10 +28,15 @@ class MainActivity : ComponentActivity() {
 
     private lateinit var db: AppDatabase
 
+    @OptIn(ExperimentalAnimationApi::class)
     override fun onCreate(savedInstanceState: Bundle?) {
+
         super.onCreate(savedInstanceState)
+
+        // 🔥 Edge-to-edge UI
         enableEdgeToEdge()
 
+        // 🔥 Room Database
         db = Room.databaseBuilder(
             applicationContext,
             AppDatabase::class.java,
@@ -35,51 +45,123 @@ class MainActivity : ComponentActivity() {
             .fallbackToDestructiveMigration()
             .build()
 
-        // ✅ FIX: Insert only if DB is empty
+        // 🔥 Insert JSON only once
         lifecycleScope.launch {
+
             try {
-                Log.d("DB_DEBUG", "Step 1: Coroutine started")
 
-                val existing = db.termDao().getAllTerms()   // 🔥 ADD THIS
+                Log.d(
+                    "DB_DEBUG",
+                    "Step 1: Coroutine started"
+                )
 
-                if (existing.isEmpty()) {                   // 🔥 ADD THIS
+                val existing =
+                    db.termDao().getAllTerms()
 
-                    val terms = loadTermsFromJson(applicationContext)
+                // 🔥 Insert only if DB empty
+                if (existing.isEmpty()) {
 
-                    Log.d("DB_DEBUG", "Step 2: Loaded size = ${terms.size}")
+                    val terms =
+                        loadTermsFromJson(applicationContext)
+
+                    Log.d(
+                        "DB_DEBUG",
+                        "Step 2: Loaded size = ${terms.size}"
+                    )
 
                     db.termDao().insertAll(terms)
 
-                    Log.d("DB_DEBUG", "Step 3: Inserted into DB")
+                    Log.d(
+                        "DB_DEBUG",
+                        "Step 3: Inserted into DB"
+                    )
+
                 } else {
-                    Log.d("DB_DEBUG", "DB already has data, skipping insert")
+
+                    Log.d(
+                        "DB_DEBUG",
+                        "DB already has data, skipping insert"
+                    )
                 }
 
             } catch (e: Exception) {
-                Log.e("DB_ERROR", "FAILED", e)
+
+                Log.e(
+                    "DB_ERROR",
+                    "FAILED",
+                    e
+                )
             }
         }
 
         setContent {
+
             NallaNudiBridgeDictionaryForTechnicalTermsTheme {
 
-                var showSaved by remember { mutableStateOf(false) }
+                var showSaved by remember {
+                    mutableStateOf(false)
+                }
 
-                Scaffold(
-                    modifier = Modifier.fillMaxSize()
-                ) { innerPadding ->
+                // 🔥 Handle system back gesture
+                BackHandler(enabled = showSaved) {
+                    showSaved = false
+                }
 
-                    if (showSaved) {
+                // 🔥 Animated Screen Transition
+                AnimatedContent(
+                    targetState = showSaved,
+
+                    transitionSpec = {
+
+                        if (targetState) {
+
+                            // 👉 Home → Saved
+                            slideInHorizontally(
+                                animationSpec = tween(350),
+                                initialOffsetX = { it }
+                            ) togetherWith
+
+                                    slideOutHorizontally(
+                                        animationSpec = tween(350),
+                                        targetOffsetX = { -it / 3 }
+                                    )
+
+                        } else {
+
+                            // 👉 Saved → Home
+                            slideInHorizontally(
+                                animationSpec = tween(350),
+                                initialOffsetX = { -it }
+                            ) togetherWith
+
+                                    slideOutHorizontally(
+                                        animationSpec = tween(350),
+                                        targetOffsetX = { it / 3 }
+                                    )
+                        }
+                    },
+
+                    label = "screen_animation"
+                ) { isSavedScreen ->
+
+                    if (isSavedScreen) {
+
                         SavedScreen(
                             db = db,
-                            onBack = { showSaved = false },
-                            modifier = Modifier.padding(innerPadding)
+                            onBack = {
+                                showSaved = false
+                            },
+                            modifier = Modifier.fillMaxSize()
                         )
+
                     } else {
+
                         HomeScreen(
                             db = db,
-                            modifier = Modifier.padding(innerPadding),
-                            onViewSaved = { showSaved = true }
+                            modifier = Modifier.fillMaxSize(),
+                            onViewSaved = {
+                                showSaved = true
+                            }
                         )
                     }
                 }
