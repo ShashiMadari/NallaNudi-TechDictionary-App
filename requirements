@@ -1,0 +1,67 @@
+Development Environment
+Android Studio Hedgehog or above
+JDK 11+
+Android SDK 24+
+Gradle
+Kotlin Gradle Plugin
+Git
+GitHub
+
+Programming Language
+Kotlin
+
+UI Framework
+Jetpack Compose
+Material 3
+
+Database
+Room Database
+Libraries:
+androidx.room:room-runtime
+androidx.room:room-ktx
+androidx.room:room-compiler
+
+AI Integration
+Google Gemini Generative AI API
+Library:
+com.google.ai.client.generativeai:generativeai
+Networking
+OkHttp
+Library:
+com.squareup.okhttp3:okhttp
+
+Image & GIF Loading
+Coil Compose
+Coil GIF
+Libraries:
+io.coil-kt:coil-compose
+io.coil-kt:coil-gif
+
+Asynchronous Programming
+Kotlin Coroutines
+Library:
+org.jetbrains.kotlinx:kotlinx-coroutines-android
+
+Core Android Libraries
+androidx.core:core-ktx
+androidx.lifecycle:lifecycle-runtime-ktx
+androidx.activity:activity-compose
+
+Jetpack Compose Libraries
+androidx.compose.ui:ui
+androidx.compose.material3:material3
+androidx.compose.ui:ui-tooling-preview
+androidx.navigation:navigation-compose
+
+Build Tools
+Gradle Kotlin DSL
+KSP (Kotlin Symbol Processing)
+
+Hardware Requirements
+Minimum RAM: 4 GB
+Recommended RAM: 8 GB
+Storage: 200 MB Free Space
+Stable Internet Connection Required
+
+Supported Platforms
+Android 7.0 (API 24) and above
